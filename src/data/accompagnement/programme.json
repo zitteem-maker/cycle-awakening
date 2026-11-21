@@ -641,7 +641,7 @@
    "day": "Jeudi",
    "moment": "Soir",
    "title": "Repas plaisir : burger commandé pour eux, mini tatin et frites de patate douce pour toi",
-   "method": "Batch du jeudi soir : la rouelle part au four pendant que le burger arrive (voir vendredi midi). Ta mini tatin, dans un moule à tartelette de 12 cm. Pâte : 40 g de farine de sarrasin, 1 c. à soupe d'œuf battu, 1 c. à café d'huile d'olive, environ 20 ml d'eau, sel. Au fond du moule huilé : aubergine en tranches fines, saucisse en rondelles, tomates cerises coupées, parmesan, origan. Couvre de pâte, 25 min à 190 °C, puis retourne. Frites : 75 g de patate douce en bâtonnets, 1 c. à café d'huile, 20 min à 220 °C sur la même plaque.",
+   "method": "Batch du jeudi soir : le poulet et la plaque 1 partent au four pendant que le burger arrive (voir vendredi midi). Ta mini tatin, dans un moule à tartelette de 12 cm. Pâte : 40 g de farine de sarrasin, 1 c. à soupe d'œuf battu, 1 c. à café d'huile d'olive, environ 20 ml d'eau, sel. Au fond du moule huilé : aubergine en tranches fines, saucisse en rondelles, tomates cerises coupées, parmesan, origan. Couvre de pâte, 25 min à 190 °C, puis retourne. Frites : 75 g de patate douce en bâtonnets, 1 c. à café d'huile, 20 min à 220 °C sur la même plaque.",
    "items": [
     {
      "item": "Farine de sarrasin",
@@ -698,11 +698,11 @@
    "courseLabel": "Jeudi",
    "day": "Vendredi",
    "moment": "Midi",
-   "title": "Rouelle de porc confite (1/2), pommes de terre et légumes rôtis",
-   "method": "Batch du jeudi soir : rouelle dans un plat couvert avec 200 ml d'eau, thym, laurier et 1 c. à soupe d'huile infusée à l'ail, 2 h 30 à 160 °C. Sors-la, laisse-la reposer couverte, monte le four à 200 °C et rôtis la plaque 1 pendant 35 à 40 min : pommes de terre, carottes, panais, courgettes, aubergines et poivron rouge, huile d'olive, sel, herbes. Elle sert vendredi midi, vendredi soir et samedi midi. Retire l'os et partage la viande : vendredi midi, samedi midi, et une portion congelée pour le sandwich de mardi midi. Vendredi : 15 min au four.",
+   "title": "Poulet rôti, pommes de terre et légumes rôtis",
+   "method": "Batch du jeudi soir : poulet 1 h 45 à 190 °C ; la plaque 1 le rejoint pour les 40 dernières minutes : pommes de terre, carottes, panais, courgettes et aubergines, huile d'olive, sel, herbes. Elle sert vendredi midi, vendredi soir et samedi midi. Effiloche le poulet une fois tiède et range-le en trois boîtes : vendredi midi, vendredi soir (blancs) et samedi midi. Vendredi : 15 min au four. Poids du poulet en cuit, sans peau.",
    "items": [
     {
-     "item": "Rouelle de porc (≈ 1,5 kg avec os)",
+     "item": "Poulet entier (≈ 2,4 kg)",
      "toi": 0,
      "vous": 0,
      "fils": 0,
@@ -710,10 +710,10 @@
      "unit": "pièce"
     },
     {
-     "item": "Rouelle de porc (cuite, sans os)",
-     "toi": 100,
-     "vous": 140,
-     "fils": 70,
+     "item": "Poulet rôti (cuit, sans peau)",
+     "toi": 110,
+     "vous": 160,
+     "fils": 80,
      "plat": 0,
      "unit": "g"
     },
@@ -748,61 +748,45 @@
    "courseLabel": "Jeudi",
    "day": "Vendredi",
    "moment": "Soir",
-   "title": "Frittata aux légumes rôtis et à la feta",
-   "method": "Vendredi, jour de batch : bats les œufs avec un peu de sel, ajoute les légumes rôtis de la plaque 1 et les tomates cerises coupées, verse dans un plat huilé, émiette la feta, 20 min à 180 °C. Poivron pour toi et Gabriel, courgettes pour Grégoire : fais deux côtés dans le plat. Pain au levain grillé à côté.",
+   "title": "Pâtes complètes carbonara au poulet, courgettes",
+   "method": "Blancs de poulet en dés, réchauffés avec les courgettes de la plaque 1. Œufs et parmesan battus, mélangés hors du feu aux pâtes avec un peu d'eau de cuisson, poivre, sans crème.",
    "items": [
     {
+     "item": "Pâtes complètes",
+     "toi": 40,
+     "vous": 100,
+     "fils": 60,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
+     "item": "Poulet rôti (cuit, sans peau)",
+     "toi": 80,
+     "vous": 120,
+     "fils": 60,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
      "item": "Œufs",
-     "toi": 2,
-     "vous": 3,
-     "fils": 2,
+     "toi": 1,
+     "vous": 2,
+     "fils": 1,
      "plat": 0,
      "unit": "pièce"
     },
     {
-     "item": "Feta",
-     "toi": 25,
-     "vous": 30,
-     "fils": 15,
-     "plat": 0,
-     "unit": "g"
-    },
-    {
-     "item": "Aubergines",
-     "toi": 60,
-     "vous": 60,
-     "fils": 40,
-     "plat": 0,
-     "unit": "g"
-    },
-    {
-     "item": "Poivron rouge",
-     "toi": 40,
-     "vous": 0,
-     "fils": 30,
+     "item": "Parmesan",
+     "toi": 10,
+     "vous": 20,
+     "fils": 10,
      "plat": 0,
      "unit": "g"
     },
     {
      "item": "Courgettes",
-     "toi": 0,
+     "toi": 60,
      "vous": 60,
-     "fils": 0,
-     "plat": 0,
-     "unit": "g"
-    },
-    {
-     "item": "Tomates cerises",
-     "toi": 40,
-     "vous": 40,
-     "fils": 30,
-     "plat": 0,
-     "unit": "g"
-    },
-    {
-     "item": "Pain au levain",
-     "toi": 30,
-     "vous": 80,
      "fils": 40,
      "plat": 0,
      "unit": "g"
@@ -814,14 +798,14 @@
    "courseLabel": "Jeudi",
    "day": "Samedi",
    "moment": "Midi",
-   "title": "Rouelle (2/2), quinoa, légumes rôtis, yaourt aux herbes",
-   "method": "Dernier jour de la plaque 1, réchauffée 10 min au four avec la rouelle. Quinoa cuit en 12 min. Yaourt mélangé à la menthe, au citron et au sel.",
+   "title": "Poulet yaourt-curcuma-gingembre, quinoa, légumes rôtis",
+   "method": "Dernier jour de la plaque 1 et du poulet : poulet réchauffé dans le yaourt au curcuma et au gingembre, quinoa cuit en 12 min.",
    "items": [
     {
-     "item": "Rouelle de porc (cuite, sans os)",
-     "toi": 100,
-     "vous": 140,
-     "fils": 70,
+     "item": "Poulet rôti (cuit, sans peau)",
+     "toi": 110,
+     "vous": 160,
+     "fils": 80,
      "plat": 0,
      "unit": "g"
     },
@@ -859,10 +843,10 @@
     },
     {
      "item": "Yaourt sans lactose",
-     "toi": 50,
-     "vous": 50,
-     "fils": 50,
-     "plat": 0,
+     "toi": 0,
+     "vous": 0,
+     "fils": 0,
+     "plat": 100,
      "unit": "g"
     }
    ]
@@ -930,11 +914,11 @@
    "courseLabel": "Jeudi, viande le samedi",
    "day": "Dimanche",
    "moment": "Midi",
-   "title": "Poulet rôti, pommes de terre, carottes et haricots verts rôtis",
-   "method": "Batch du dimanche : poulet 1 h 45 à 190 °C. Sur la plaque 2, pommes de terre, carottes, haricots verts, brocoli et courgettes, 35 à 40 min : elle sert dimanche midi, lundi soir, mardi soir et mercredi midi. Sur une autre plaque, les patates douces de lundi midi. Pendant la cuisson : quinoa pour les rouleaux et pour mercredi, œufs durs, rouleaux de printemps (voir lundi midi), pâte à pizza du soir. Poids du poulet en cuit, sans peau.",
+   "title": "Rouelle de porc confite (1/2), pommes de terre, carottes et haricots verts rôtis",
+   "method": "Batch du dimanche : rouelle dans un plat couvert avec 200 ml d'eau, thym, laurier et 1 c. à soupe d'huile infusée à l'ail, 2 h 30 à 160 °C. Sors-la, laisse-la reposer couverte, monte le four à 200 °C et rôtis la plaque 2 pendant 35 à 40 min : pommes de terre, carottes, haricots verts, brocoli, aubergines et poivron rouge. Elle sert dimanche midi, lundi soir, mardi soir et mercredi midi. Sur une autre plaque, les patates douces de lundi midi. Pendant la cuisson : quinoa pour les rouleaux et pour mercredi, œufs durs, rouleaux de printemps (voir lundi midi), pâte à pizza du soir. Retire l'os et partage la viande : dimanche midi, lundi soir et le sandwich de mardi midi.",
    "items": [
     {
-     "item": "Poulet entier (≈ 2,4 kg)",
+     "item": "Rouelle de porc (≈ 1,5 kg avec os)",
      "toi": 0,
      "vous": 0,
      "fils": 0,
@@ -942,10 +926,10 @@
      "unit": "pièce"
     },
     {
-     "item": "Poulet rôti (cuit, sans peau)",
+     "item": "Rouelle de porc (cuite, sans os)",
      "toi": 100,
-     "vous": 150,
-     "fils": 80,
+     "vous": 140,
+     "fils": 70,
      "plat": 0,
      "unit": "g"
     },
@@ -1144,14 +1128,14 @@
    "courseLabel": "Jeudi",
    "day": "Lundi",
    "moment": "Soir",
-   "title": "Poulet yaourt-curcuma-gingembre, riz, brocoli et haricots verts rôtis",
-   "method": "Rien à cuisiner sauf le riz (12 min) : poulet effiloché réchauffé dans le yaourt au curcuma et au gingembre, légumes de la plaque 2.",
+   "title": "Rouelle (2/2), riz, brocoli et haricots verts rôtis, yaourt aux herbes",
+   "method": "Rien à cuisiner sauf le riz (12 min) : rouelle et légumes de la plaque 2 réchauffés 10 min au four. Yaourt mélangé à la menthe, au citron et au sel.",
    "items": [
     {
-     "item": "Poulet rôti (cuit, sans peau)",
+     "item": "Rouelle de porc (cuite, sans os)",
      "toi": 100,
-     "vous": 150,
-     "fils": 80,
+     "vous": 140,
+     "fils": 70,
      "plat": 0,
      "unit": "g"
     },
@@ -1181,10 +1165,10 @@
     },
     {
      "item": "Yaourt sans lactose",
-     "toi": 0,
-     "vous": 0,
-     "fils": 0,
-     "plat": 100,
+     "toi": 50,
+     "vous": 50,
+     "fils": 50,
+     "plat": 0,
      "unit": "g"
     }
    ]
@@ -1195,7 +1179,7 @@
    "day": "Mardi",
    "moment": "Midi",
    "title": "Sandwich de la semaine : porc confit, tomates, concombre et sauce yaourt",
-   "method": "Le jour de la course : pain au choix (pita, focaccia, baguette ou bagel). Rouelle décongelée la veille au frigo, tranchée finement et tiédie 1 min à la poêle. Sauce : yaourt, moutarde, citron, herbes. Tomates en tranches, concombre, carottes râpées. Pour toi : 60 g de pain, soit une pita ou un petit bagel.",
+   "method": "Le jour de la course : pain au choix (pita, focaccia, baguette ou bagel). Dernière part de la rouelle de dimanche, tranchée finement et tiédie 1 min à la poêle. Sauce : yaourt, moutarde, citron, herbes. Tomates en tranches, concombre, carottes râpées. Pour toi : 60 g de pain, soit une pita ou un petit bagel.",
    "items": [
     {
      "item": "Pain du sandwich (pita, focaccia, baguette ou bagel)",
@@ -1252,45 +1236,53 @@
    "courseLabel": "Jeudi",
    "day": "Mardi",
    "moment": "Soir",
-   "title": "Pâtes complètes carbonara au poulet, courgettes",
-   "method": "Blanc de poulet restant en dés, réchauffé avec les courgettes de la plaque 2. Œufs et parmesan battus, mélangés hors du feu aux pâtes avec un peu d'eau de cuisson, poivre, sans crème.",
+   "title": "Frittata aux légumes rôtis et à la feta",
+   "method": "20 min, peu de cuisine : bats les œufs avec un peu de sel, ajoute les légumes rôtis de la plaque 2 et les tomates cerises coupées, verse dans un plat huilé, émiette la feta, 20 min à 180 °C. Poivron pour toi et Gabriel, aubergines pour Grégoire : fais deux côtés dans le plat. Pain au levain grillé à côté.",
    "items": [
     {
-     "item": "Pâtes complètes",
-     "toi": 40,
-     "vous": 100,
-     "fils": 60,
-     "plat": 0,
-     "unit": "g"
-    },
-    {
-     "item": "Poulet rôti (cuit, sans peau)",
-     "toi": 70,
-     "vous": 100,
-     "fils": 50,
-     "plat": 0,
-     "unit": "g"
-    },
-    {
      "item": "Œufs",
-     "toi": 1,
-     "vous": 2,
-     "fils": 1,
+     "toi": 2,
+     "vous": 3,
+     "fils": 2,
      "plat": 0,
      "unit": "pièce"
     },
     {
-     "item": "Parmesan",
-     "toi": 10,
-     "vous": 20,
-     "fils": 10,
+     "item": "Feta",
+     "toi": 25,
+     "vous": 30,
+     "fils": 15,
      "plat": 0,
      "unit": "g"
     },
     {
-     "item": "Courgettes",
+     "item": "Aubergines",
      "toi": 60,
      "vous": 60,
+     "fils": 40,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
+     "item": "Poivron rouge",
+     "toi": 40,
+     "vous": 0,
+     "fils": 30,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
+     "item": "Tomates cerises",
+     "toi": 40,
+     "vous": 40,
+     "fils": 30,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
+     "item": "Pain au levain",
+     "toi": 30,
+     "vous": 80,
      "fils": 40,
      "plat": 0,
      "unit": "g"
@@ -1302,13 +1294,13 @@
    "courseLabel": "Jeudi",
    "day": "Mercredi",
    "moment": "Midi",
-   "title": "Bowl quinoa, poulet, carottes et haricots verts rôtis, concombre, sauce yaourt-citron",
-   "method": "Le dernier poulet et le dernier jour de la plaque 2. Quinoa cuit dimanche.",
+   "title": "Bowl quinoa, tofu grillé, carottes et haricots verts rôtis, concombre, sauce tahini",
+   "method": "Dernier jour de la plaque 2. Quinoa cuit dimanche. Tofu pressé 10 min, en cubes, mariné dans la sauce soja et le paprika, doré 8 min à la poêle. Sauce : tahini, citron, sauce soja, un peu d'eau.",
    "items": [
     {
-     "item": "Poulet rôti (cuit, sans peau)",
-     "toi": 90,
-     "vous": 130,
+     "item": "Tofu ferme",
+     "toi": 100,
+     "vous": 150,
      "fils": 70,
      "plat": 0,
      "unit": "g"
@@ -1346,11 +1338,11 @@
      "unit": "g"
     },
     {
-     "item": "Yaourt sans lactose",
-     "toi": 40,
-     "vous": 40,
-     "fils": 30,
-     "plat": 0,
+     "item": "Tahini",
+     "toi": 0,
+     "vous": 0,
+     "fils": 0,
+     "plat": 30,
      "unit": "g"
     }
    ]
@@ -2351,7 +2343,7 @@
   {
    "label": "Jeudi",
    "covers": "Jeudi soir → mercredi midi",
-   "note": "Plaques de légumes : la plaque 1 (jeudi soir) sert jusqu'à samedi midi, la plaque 2 (dimanche) jusqu'à mercredi midi. Batch du jeudi soir : rouelle et plaque 1. Batch du dimanche : poulet, plaque 2, patates douces, quinoa, œufs durs, rouleaux de printemps et pizza.",
+   "note": "Plaques de légumes : la plaque 1 (jeudi soir) sert jusqu'à samedi midi, la plaque 2 (dimanche) jusqu'à mercredi midi. Batch du jeudi soir : poulet et plaque 1. Batch du dimanche : rouelle, plaque 2, patates douces, quinoa, œufs durs, rouleaux de printemps et pizza.",
    "groups": [
     {
      "name": "Fruits et légumes",
@@ -2393,7 +2385,7 @@
       ],
       [
        "Courgettes",
-       580,
+       520,
        "g",
        "",
        null
@@ -2488,10 +2480,10 @@
        null
       ],
       [
-       "Rouelle de porc (≈ 1,5 kg avec os)",
+       "Poulet entier (≈ 2,4 kg)",
        1,
        "pièce",
-       "Cuite jeudi soir",
+       "Rôti jeudi soir",
        null
       ],
       [
@@ -2523,13 +2515,13 @@
   {
    "label": "Samedi (optionnel)",
    "covers": "Viande et œufs pour dimanche",
-   "note": "Pas de course samedi ? Ajoute cette liste à celle du jeudi : le poulet tient jusqu'à dimanche s'il a une date assez longue, sinon congèle-le et décongèle-le au frigo dès vendredi soir.",
+   "note": "Pas de course samedi ? Ajoute cette liste à celle du jeudi : la rouelle tient jusqu'à dimanche si sa date le permet, sinon congèle-la et décongèle-la au frigo dès vendredi soir.",
    "groups": [
     {
      "name": "Viande et œufs",
      "items": [
       [
-       "Poulet entier (≈ 2,4 kg)",
+       "Rouelle de porc (≈ 1,5 kg avec os)",
        1,
        "pièce",
        "Pour le batch du dimanche",
@@ -2840,8 +2832,22 @@
        null
       ],
       [
+       "Tahini",
+       30,
+       "g",
+       "Un petit pot",
+       null
+      ],
+      [
+       "Tofu ferme",
+       320,
+       "g",
+       "Pour mercredi midi",
+       null
+      ],
+      [
        "Yaourt sans lactose",
-       1140,
+       1030,
        "g",
        "Introuvable ? Yaourt grec + comprimé de lactase",
        null
