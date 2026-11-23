@@ -915,7 +915,7 @@
    "day": "Dimanche",
    "moment": "Midi",
    "title": "Rouelle de porc confite (1/2), pommes de terre, carottes et haricots verts rôtis",
-   "method": "Batch du dimanche : rouelle dans un plat couvert avec 200 ml d'eau, thym, laurier et 1 c. à soupe d'huile infusée à l'ail, 2 h 30 à 160 °C. Sors-la, laisse-la reposer couverte, monte le four à 200 °C et rôtis la plaque 2 pendant 35 à 40 min : pommes de terre, carottes, haricots verts, brocoli, aubergines et poivron rouge. Elle sert dimanche midi, lundi soir, mardi soir et mercredi midi. Sur une autre plaque, les patates douces de lundi midi. Pendant la cuisson : quinoa pour les rouleaux et pour mercredi, œufs durs, rouleaux de printemps (voir lundi midi), pâte à pizza du soir. Retire l'os et partage la viande : dimanche midi, lundi soir et le sandwich de mardi midi.",
+   "method": "Batch du dimanche : rouelle dans un plat couvert avec 200 ml d'eau, thym, laurier et 1 c. à soupe d'huile infusée à l'ail, 2 h 30 à 160 °C. Sors-la, laisse-la reposer couverte, monte le four à 200 °C et rôtis la plaque 2 pendant 35 à 40 min : pommes de terre, carottes, haricots verts, brocoli, courgettes et aubergines. Elle sert dimanche midi, lundi soir, mardi midi et mardi soir. Sur une autre plaque, les patates douces de lundi midi. Pendant la cuisson : riz pour les rouleaux, quinoa pour mardi soir, œufs durs, rouleaux de printemps (voir lundi midi), pâte à pizza du soir. Retire l'os et partage la viande : dimanche midi, mardi soir et le sandwich de mercredi midi.",
    "items": [
     {
      "item": "Rouelle de porc (≈ 1,5 kg avec os)",
@@ -1046,8 +1046,8 @@
    "courseLabel": "Jeudi",
    "day": "Lundi",
    "moment": "Midi",
-   "title": "Rouleaux de printemps au saumon, quinoa, carottes et concombre, patates douces rôties",
-   "method": "Préparés dimanche (batch) : trempe chaque galette 5 secondes dans l'eau tiède, garnis de quinoa, carotte et concombre en bâtonnets, saumon fumé, menthe, puis roule serré. Garde-les au frais sous un torchon humide, dans une boîte. Patates douces rôties dimanche, servies tièdes. Sauce : sauce soja, citron vert, gingembre, sésame. Deux œufs durs à côté pour toi.",
+   "title": "Rouleaux de printemps au saumon, riz, carottes et concombre, patates douces rôties",
+   "method": "Préparés dimanche (batch) : trempe chaque galette 5 secondes dans l'eau tiède, garnis de riz, carotte et concombre en bâtonnets, saumon fumé, menthe, puis roule serré. Garde-les au frais sous un torchon humide, dans une boîte. Patates douces rôties dimanche, servies tièdes. Sauce : sauce soja, citron vert, gingembre, sésame. Deux œufs durs à côté pour toi.",
    "items": [
     {
      "item": "Galettes de riz (feuilles)",
@@ -1058,7 +1058,7 @@
      "unit": "pièce"
     },
     {
-     "item": "Quinoa",
+     "item": "Riz basmati",
      "toi": 30,
      "vous": 55,
      "fils": 35,
@@ -1124,18 +1124,60 @@
    ]
   },
   {
-   "cuisine": "Jeudi",
-   "courseLabel": "Jeudi",
+   "cuisine": "Lundi",
+   "courseLabel": "Lundi",
    "day": "Lundi",
    "moment": "Soir",
-   "title": "Rouelle (2/2), riz, brocoli et haricots verts rôtis, yaourt aux herbes",
-   "method": "Rien à cuisiner sauf le riz (12 min) : rouelle et légumes de la plaque 2 réchauffés 10 min au four. Yaourt mélangé à la menthe, au citron et au sel.",
+   "title": "Steak de bœuf, pommes de terre, carottes et brocoli rôtis",
+   "method": "Bœuf acheté le jour même. Rien de long : steaks saisis 2 à 3 min par face à la poêle très chaude, reposés 5 min ; plaque 2 réchauffée 10 min au four. Cuis les deux steaks ce soir et garde le second saignant pour demain midi, ou cuis-le demain en 3 min.",
    "items": [
     {
-     "item": "Rouelle de porc (cuite, sans os)",
+     "item": "Steak de bœuf",
      "toi": 100,
      "vous": 140,
-     "fils": 70,
+     "fils": 60,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
+     "item": "Pommes de terre",
+     "toi": 110,
+     "vous": 170,
+     "fils": 100,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
+     "item": "Carottes",
+     "toi": 60,
+     "vous": 60,
+     "fils": 40,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
+     "item": "Brocoli",
+     "toi": 60,
+     "vous": 60,
+     "fils": 40,
+     "plat": 0,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "cuisine": "Lundi",
+   "courseLabel": "Lundi",
+   "day": "Mardi",
+   "moment": "Midi",
+   "title": "Tigre qui pleure : bœuf tranché, riz, concombre et légumes rôtis, sauce citron vert",
+   "method": "Le second steak, en tranches fines. Sauce : 2 c. à soupe de nuoc-mâm, le jus d'un citron vert, 1 c. à café de sirop d'érable, piment, vert d'oignon nouveau, menthe et coriandre, et 1 c. à soupe de riz grillé à sec puis moulu. Gabriel prend la sauce sans piment. Riz cuit en 12 min, légumes de la plaque 2.",
+   "items": [
+    {
+     "item": "Steak de bœuf",
+     "toi": 100,
+     "vous": 140,
+     "fils": 60,
      "plat": 0,
      "unit": "g"
     },
@@ -1148,10 +1190,10 @@
      "unit": "g"
     },
     {
-     "item": "Brocoli",
-     "toi": 75,
-     "vous": 75,
-     "fils": 50,
+     "item": "Concombre",
+     "toi": 60,
+     "vous": 60,
+     "fils": 40,
      "plat": 0,
      "unit": "g"
     },
@@ -1160,6 +1202,80 @@
      "toi": 50,
      "vous": 50,
      "fils": 30,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
+     "item": "Courgettes",
+     "toi": 50,
+     "vous": 50,
+     "fils": 40,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
+     "item": "Oignon nouveau (vert seulement)",
+     "toi": 10,
+     "vous": 10,
+     "fils": 5,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
+     "item": "Nuoc-mâm",
+     "toi": 0,
+     "vous": 0,
+     "fils": 0,
+     "plat": 30,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "cuisine": "Jeudi",
+   "courseLabel": "Jeudi",
+   "day": "Mardi",
+   "moment": "Soir",
+   "title": "Rouelle (2/2), quinoa, légumes rôtis, yaourt aux herbes",
+   "method": "Rien à cuisiner : rouelle et dernier jour de la plaque 2, réchauffés 10 min au four, quinoa cuit dimanche. Yaourt mélangé à la menthe, au citron et au sel.",
+   "items": [
+    {
+     "item": "Rouelle de porc (cuite, sans os)",
+     "toi": 100,
+     "vous": 140,
+     "fils": 70,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
+     "item": "Quinoa",
+     "toi": 30,
+     "vous": 55,
+     "fils": 35,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
+     "item": "Carottes",
+     "toi": 60,
+     "vous": 60,
+     "fils": 40,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
+     "item": "Haricots verts",
+     "toi": 50,
+     "vous": 50,
+     "fils": 30,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
+     "item": "Aubergines",
+     "toi": 50,
+     "vous": 50,
+     "fils": 40,
      "plat": 0,
      "unit": "g"
     },
@@ -1174,12 +1290,12 @@
    ]
   },
   {
-   "cuisine": "Mardi",
-   "courseLabel": "Mardi (ou lundi)",
-   "day": "Mardi",
+   "cuisine": "Lundi",
+   "courseLabel": "Lundi",
+   "day": "Mercredi",
    "moment": "Midi",
    "title": "Sandwich de la semaine : porc confit, tomates, concombre et sauce yaourt",
-   "method": "Le jour de la course : pain au choix (pita, focaccia, baguette ou bagel). Dernière part de la rouelle de dimanche, tranchée finement et tiédie 1 min à la poêle. Sauce : yaourt, moutarde, citron, herbes. Tomates en tranches, concombre, carottes râpées. Pour toi : 60 g de pain, soit une pita ou un petit bagel.",
+   "method": "Pain acheté lundi, au choix : pita, bagel, focaccia ou baguette (la baguette se congèle et se réchauffe 5 min au four). Dernière part de la rouelle de dimanche, tranchée finement et tiédie 1 min à la poêle. Sauce : yaourt, moutarde, citron, herbes. Tomates en tranches, concombre, carottes râpées. Pour toi : 60 g de pain, soit une pita ou un petit bagel.",
    "items": [
     {
      "item": "Pain du sandwich (pita, focaccia, baguette ou bagel)",
@@ -1232,47 +1348,23 @@
    ]
   },
   {
-   "cuisine": "Jeudi",
-   "courseLabel": "Jeudi",
-   "day": "Mardi",
+   "cuisine": "Lundi",
+   "courseLabel": "Lundi",
+   "day": "Mercredi",
    "moment": "Soir",
-   "title": "Frittata aux légumes rôtis et à la feta",
-   "method": "20 min, peu de cuisine : bats les œufs avec un peu de sel, ajoute les légumes rôtis de la plaque 2 et les tomates cerises coupées, verse dans un plat huilé, émiette la feta, 20 min à 180 °C. Poivron pour toi et Gabriel, aubergines pour Grégoire : fais deux côtés dans le plat. Pain au levain grillé à côté.",
+   "title": "Tofu sauté au gingembre et à la sauce soja, riz, légumes rôtis",
+   "method": "Batch du mercredi : plaque 3 au four 35 à 40 min (carottes, poivron rouge, courgettes, aubergines, haricots verts) pour ce soir et demain midi, le riz de ce soir et le quinoa de demain. Tofu (la moitié du bloc de 500 g) pressé 10 min, en cubes, roulé dans 1 c. à soupe de fécule de maïs, doré 8 min, puis laqué 1 min avec 2 c. à soupe de sauce soja, 1 c. à café de gingembre râpé et 1 c. à café de sirop d'érable. Edamame 4 min dans l'eau bouillante. Sésame à la fin.",
    "items": [
     {
-     "item": "Œufs",
-     "toi": 2,
-     "vous": 3,
-     "fils": 2,
-     "plat": 0,
-     "unit": "pièce"
-    },
-    {
-     "item": "Feta",
-     "toi": 25,
-     "vous": 30,
-     "fils": 15,
+     "item": "Tofu ferme",
+     "toi": 100,
+     "vous": 120,
+     "fils": 60,
      "plat": 0,
      "unit": "g"
     },
     {
-     "item": "Aubergines",
-     "toi": 60,
-     "vous": 60,
-     "fils": 40,
-     "plat": 0,
-     "unit": "g"
-    },
-    {
-     "item": "Poivron rouge",
-     "toi": 40,
-     "vous": 0,
-     "fils": 30,
-     "plat": 0,
-     "unit": "g"
-    },
-    {
-     "item": "Tomates cerises",
+     "item": "Edamame surgelés",
      "toi": 40,
      "vous": 40,
      "fils": 30,
@@ -1280,94 +1372,10 @@
      "unit": "g"
     },
     {
-     "item": "Pain au levain",
-     "toi": 30,
-     "vous": 80,
-     "fils": 40,
-     "plat": 0,
-     "unit": "g"
-    }
-   ]
-  },
-  {
-   "cuisine": "Jeudi",
-   "courseLabel": "Jeudi",
-   "day": "Mercredi",
-   "moment": "Midi",
-   "title": "Bowl quinoa, tofu grillé, carottes et haricots verts rôtis, concombre, sauce tahini",
-   "method": "Dernier jour de la plaque 2. Quinoa cuit dimanche. Tofu pressé 10 min, en cubes, mariné dans la sauce soja et le paprika, doré 8 min à la poêle. Sauce : tahini, citron, sauce soja, un peu d'eau.",
-   "items": [
-    {
-     "item": "Tofu ferme",
-     "toi": 100,
-     "vous": 150,
-     "fils": 70,
-     "plat": 0,
-     "unit": "g"
-    },
-    {
-     "item": "Quinoa",
+     "item": "Riz basmati",
      "toi": 30,
      "vous": 55,
      "fils": 35,
-     "plat": 0,
-     "unit": "g"
-    },
-    {
-     "item": "Carottes",
-     "toi": 60,
-     "vous": 60,
-     "fils": 40,
-     "plat": 0,
-     "unit": "g"
-    },
-    {
-     "item": "Haricots verts",
-     "toi": 50,
-     "vous": 50,
-     "fils": 30,
-     "plat": 0,
-     "unit": "g"
-    },
-    {
-     "item": "Concombre",
-     "toi": 50,
-     "vous": 50,
-     "fils": 30,
-     "plat": 0,
-     "unit": "g"
-    },
-    {
-     "item": "Tahini",
-     "toi": 0,
-     "vous": 0,
-     "fils": 0,
-     "plat": 30,
-     "unit": "g"
-    }
-   ]
-  },
-  {
-   "cuisine": "Mardi",
-   "courseLabel": "Mardi (ou lundi)",
-   "day": "Mercredi",
-   "moment": "Soir",
-   "title": "Steak de bœuf, pommes de terre et légumes rôtis",
-   "method": "Batch du mercredi : plaque 3 au four 35 à 40 min (pommes de terre, carottes, poivron rouge, courgettes, aubergines, haricots verts) pour ce soir et demain midi, et le riz de demain. Steaks saisis 2 à 3 min par face à la poêle très chaude, reposés 5 min. Grille les deux steaks ce soir et garde le second saignant pour le tigre qui pleure, ou cuis-le demain en 3 min.",
-   "items": [
-    {
-     "item": "Steak de bœuf",
-     "toi": 100,
-     "vous": 140,
-     "fils": 60,
-     "plat": 0,
-     "unit": "g"
-    },
-    {
-     "item": "Pommes de terre",
-     "toi": 120,
-     "vous": 180,
-     "fils": 100,
      "plat": 0,
      "unit": "g"
     },
@@ -1389,48 +1397,6 @@
     },
     {
      "item": "Carottes",
-     "toi": 50,
-     "vous": 50,
-     "fils": 40,
-     "plat": 0,
-     "unit": "g"
-    }
-   ]
-  },
-  {
-   "cuisine": "Mardi",
-   "courseLabel": "Mardi (ou lundi)",
-   "day": "Jeudi",
-   "moment": "Midi",
-   "title": "Tigre qui pleure : bœuf tranché, riz, concombre et légumes rôtis, sauce citron vert",
-   "method": "Le second steak, en tranches fines. Sauce : 2 c. à soupe de nuoc-mâm, le jus d'un citron vert, 1 c. à café de sirop d'érable, piment, vert d'oignon nouveau, menthe et coriandre, et 1 c. à soupe de riz grillé à sec puis moulu. Gabriel prend la sauce sans piment. Riz cuit mercredi, légumes de la plaque 3.",
-   "items": [
-    {
-     "item": "Steak de bœuf",
-     "toi": 100,
-     "vous": 140,
-     "fils": 60,
-     "plat": 0,
-     "unit": "g"
-    },
-    {
-     "item": "Riz basmati",
-     "toi": 30,
-     "vous": 55,
-     "fils": 35,
-     "plat": 0,
-     "unit": "g"
-    },
-    {
-     "item": "Concombre",
-     "toi": 60,
-     "vous": 60,
-     "fils": 40,
-     "plat": 0,
-     "unit": "g"
-    },
-    {
-     "item": "Aubergines",
      "toi": 60,
      "vous": 60,
      "fils": 40,
@@ -1446,20 +1412,86 @@
      "unit": "g"
     },
     {
-     "item": "Oignon nouveau (vert seulement)",
-     "toi": 10,
-     "vous": 10,
-     "fils": 5,
-     "plat": 0,
-     "unit": "g"
-    },
-    {
-     "item": "Nuoc-mâm",
+     "item": "Sauce soja",
      "toi": 0,
      "vous": 0,
      "fils": 0,
      "plat": 30,
      "unit": "ml"
+    },
+    {
+     "item": "Graines de sésame",
+     "toi": 0,
+     "vous": 0,
+     "fils": 0,
+     "plat": 10,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "cuisine": "Lundi",
+   "courseLabel": "Lundi",
+   "day": "Jeudi",
+   "moment": "Midi",
+   "title": "Bowl quinoa, tofu grillé, edamame, carottes et aubergines rôties, concombre, sauce tahini",
+   "method": "Le reste du bloc de tofu, doré 8 min à la poêle avec un peu de sauce soja et de paprika. Quinoa cuit mercredi, dernier jour de la plaque 3. Sauce : tahini, citron, sauce soja, un peu d'eau.",
+   "items": [
+    {
+     "item": "Tofu ferme",
+     "toi": 80,
+     "vous": 100,
+     "fils": 40,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
+     "item": "Edamame surgelés",
+     "toi": 40,
+     "vous": 40,
+     "fils": 30,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
+     "item": "Quinoa",
+     "toi": 30,
+     "vous": 55,
+     "fils": 35,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
+     "item": "Carottes",
+     "toi": 60,
+     "vous": 60,
+     "fils": 40,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
+     "item": "Aubergines",
+     "toi": 60,
+     "vous": 60,
+     "fils": 40,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
+     "item": "Concombre",
+     "toi": 50,
+     "vous": 50,
+     "fils": 30,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
+     "item": "Tahini",
+     "toi": 0,
+     "vous": 0,
+     "fils": 0,
+     "plat": 30,
+     "unit": "g"
     }
    ]
   }
@@ -2341,51 +2373,181 @@
  ],
  "courses": [
   {
-   "label": "Jeudi",
-   "covers": "Jeudi soir → mercredi midi",
-   "note": "Plaques de légumes : la plaque 1 (jeudi soir) sert jusqu'à samedi midi, la plaque 2 (dimanche) jusqu'à mercredi midi. Batch du jeudi soir : poulet et plaque 1. Batch du dimanche : rouelle, plaque 2, patates douces, quinoa, œufs durs, rouleaux de printemps et pizza.",
+   "label": "Lundi",
+   "covers": "Lundi soir → jeudi midi",
+   "note": "Bœuf du lundi soir et du mardi midi, pain du sandwich de mercredi, légumes de la plaque 3. Batch du mercredi : plaque 3 pour mercredi soir et jeudi midi, riz et quinoa.",
    "groups": [
     {
      "name": "Fruits et légumes",
      "items": [
       [
        "Aubergines",
-       380,
+       160,
        "g",
        "",
        null
       ],
       [
        "Bananes",
-       10,
+       6,
        "pièce",
-       "Dont 4 fermes (bout encore vert)",
+       "Dont 3 fermes (bout encore vert)",
        null
       ],
       [
-       "Brocoli",
-       1,
-       "pièce",
-       "≈ 200 g de têtes",
-       "1 brocoli"
-      ],
-      [
        "Carottes",
-       770,
+       430,
        "g",
        "",
        null
       ],
       [
        "Concombre",
-       260,
+       420,
        "g",
        "",
        null
       ],
       [
        "Courgettes",
-       520,
+       60,
+       "g",
+       "",
+       null
+      ],
+      [
+       "Haricots verts",
+       130,
+       "g",
+       "",
+       null
+      ],
+      [
+       "Kiwis",
+       6,
+       "pièce",
+       "",
+       null
+      ],
+      [
+       "Oignon nouveau (vert seulement)",
+       20,
+       "g",
+       "",
+       null
+      ],
+      [
+       "Oranges",
+       3,
+       "pièce",
+       "",
+       null
+      ],
+      [
+       "Poivron rouge",
+       80,
+       "g",
+       "Pour toi et Gabriel",
+       null
+      ],
+      [
+       "Pommes (Grégoire et Gabriel)",
+       4,
+       "pièce",
+       "À éviter pour toi pendant l'éviction",
+       null
+      ],
+      [
+       "Raisin noir",
+       180,
+       "g",
+       "",
+       null
+      ],
+      [
+       "Tomates",
+       310,
+       "g",
+       "",
+       null
+      ]
+     ]
+    },
+    {
+     "name": "Viande, poisson et frais",
+     "items": [
+      [
+       "Pain du sandwich (pita, focaccia, baguette ou bagel)",
+       250,
+       "g",
+       "Pour mercredi midi",
+       null
+      ],
+      [
+       "Steak de bœuf",
+       600,
+       "g",
+       "600 g pour lundi soir et mardi midi",
+       null
+      ],
+      [
+       "Œufs",
+       15,
+       "pièce",
+       "Une boîte de 15",
+       null
+      ]
+     ]
+    }
+   ],
+   "cost": 0
+  },
+  {
+   "label": "Jeudi",
+   "covers": "Jeudi soir → mardi soir",
+   "note": "Plaques de légumes : la plaque 1 (jeudi soir) sert jusqu'à samedi midi, la plaque 2 (dimanche) jusqu'à mardi soir. Batch du jeudi soir : poulet et plaque 1. Batch du dimanche : rouelle, plaque 2, patates douces, quinoa, œufs durs, rouleaux de printemps et pizza.",
+   "groups": [
+    {
+     "name": "Fruits et légumes",
+     "items": [
+      [
+       "Aubergines",
+       360,
+       "g",
+       "",
+       null
+      ],
+      [
+       "Bananes",
+       8,
+       "pièce",
+       "Dont 3 fermes (bout encore vert)",
+       null
+      ],
+      [
+       "Brocoli",
+       1,
+       "pièce",
+       "≈ 160 g de têtes",
+       "1 brocoli"
+      ],
+      [
+       "Carottes",
+       930,
+       "g",
+       "",
+       null
+      ],
+      [
+       "Concombre",
+       130,
+       "g",
+       "",
+       null
+      ],
+      [
+       "Courgettes",
+       660,
        "g",
        "",
        null
@@ -2399,14 +2561,14 @@
       ],
       [
        "Kiwis",
-       10,
+       8,
        "pièce",
        "",
        null
       ],
       [
        "Oranges",
-       5,
+       4,
        "pièce",
        "",
        null
@@ -2427,42 +2589,42 @@
       ],
       [
        "Poivron rouge",
-       150,
+       80,
        "g",
        "Pour toi et Gabriel",
        null
       ],
       [
        "Pommes (Grégoire et Gabriel)",
-       8,
+       4,
        "pièce",
        "À éviter pour toi pendant l'éviction",
        null
       ],
       [
        "Pommes de terre",
-       800,
+       1180,
        "g",
        "",
        null
       ],
       [
        "Raisin noir",
-       380,
+       240,
        "g",
        "",
        null
       ],
       [
        "Tomates",
-       200,
+       160,
        "g",
        "",
        null
       ],
       [
        "Tomates cerises",
-       150,
+       40,
        "g",
        "",
        null
@@ -2515,7 +2677,7 @@
   {
    "label": "Samedi (optionnel)",
    "covers": "Viande et œufs pour dimanche",
-   "note": "Pas de course samedi ? Ajoute cette liste à celle du jeudi : la rouelle tient jusqu'à dimanche si sa date le permet, sinon congèle-la et décongèle-la au frigo dès vendredi soir.",
+   "note": "Œufs seulement s'il en manque. Pas de course samedi ? Ajoute cette liste à celle du jeudi : la rouelle tient jusqu'à dimanche si sa date le permet, sinon congèle-la et décongèle-la au frigo dès vendredi soir.",
    "groups": [
     {
      "name": "Viande et œufs",
@@ -2532,150 +2694,6 @@
        260,
        "g",
        "Repas joker ; sans ail ni oignon si possible",
-       null
-      ],
-      [
-       "Œufs",
-       15,
-       "pièce",
-       "Une boîte de 15 si besoin",
-       null
-      ]
-     ]
-    }
-   ],
-   "cost": 0
-  },
-  {
-   "label": "Mardi (ou lundi)",
-   "covers": "Mardi midi → jeudi midi",
-   "note": "Batch du mercredi : plaque 3 pour mercredi soir et jeudi midi, riz du jeudi, et les deux steaks.",
-   "groups": [
-    {
-     "name": "Fruits et légumes",
-     "items": [
-      [
-       "Aubergines",
-       160,
-       "g",
-       "",
-       null
-      ],
-      [
-       "Bananes",
-       4,
-       "pièce",
-       "Dont 3 fermes (bout encore vert)",
-       null
-      ],
-      [
-       "Carottes",
-       250,
-       "g",
-       "",
-       null
-      ],
-      [
-       "Concombre",
-       290,
-       "g",
-       "",
-       null
-      ],
-      [
-       "Courgettes",
-       60,
-       "g",
-       "",
-       null
-      ],
-      [
-       "Haricots verts",
-       130,
-       "g",
-       "",
-       null
-      ],
-      [
-       "Kiwis",
-       4,
-       "pièce",
-       "",
-       null
-      ],
-      [
-       "Oignon nouveau (vert seulement)",
-       20,
-       "g",
-       "",
-       null
-      ],
-      [
-       "Oranges",
-       2,
-       "pièce",
-       "",
-       null
-      ],
-      [
-       "Poivron rouge",
-       80,
-       "g",
-       "Pour toi et Gabriel",
-       null
-      ],
-      [
-       "Pommes (Grégoire et Gabriel)",
-       4,
-       "pièce",
-       "À éviter pour toi pendant l'éviction",
-       null
-      ],
-      [
-       "Pommes de terre",
-       400,
-       "g",
-       "",
-       null
-      ],
-      [
-       "Raisin noir",
-       150,
-       "g",
-       "",
-       null
-      ],
-      [
-       "Tomates",
-       270,
-       "g",
-       "",
-       null
-      ]
-     ]
-    },
-    {
-     "name": "Viande, poisson et frais",
-     "items": [
-      [
-       "Pain du sandwich (pita, focaccia, baguette ou bagel)",
-       250,
-       "g",
-       "Pour mardi midi",
-       null
-      ],
-      [
-       "Steak de bœuf",
-       600,
-       "g",
-       "600 g pour mercredi soir et jeudi midi",
-       null
-      ],
-      [
-       "Œufs",
-       15,
-       "pièce",
-       "Une boîte de 15",
        null
       ]
      ]
@@ -2713,6 +2731,13 @@
        null
       ],
       [
+       "Edamame surgelés",
+       220,
+       "g",
+       "",
+       null
+      ],
+      [
        "Farine d'avoine",
        110,
        "g",
@@ -2734,13 +2759,6 @@
        null
       ],
       [
-       "Feta",
-       70,
-       "g",
-       "",
-       null
-      ],
-      [
        "Fromage blanc sans lactose",
        100,
        "g",
@@ -2756,7 +2774,7 @@
       ],
       [
        "Graines de sésame",
-       10,
+       20,
        "g",
        "",
        null
@@ -2784,7 +2802,7 @@
       ],
       [
        "Pain au levain",
-       570,
+       420,
        "g",
        "",
        null
@@ -2819,14 +2837,14 @@
       ],
       [
        "Riz basmati",
-       240,
+       360,
        "g",
        "",
        null
       ],
       [
        "Sauce soja",
-       30,
+       60,
        "ml",
        "",
        null
@@ -2840,9 +2858,9 @@
       ],
       [
        "Tofu ferme",
-       320,
+       500,
        "g",
-       "Pour mercredi midi",
+       "Un bloc de 500 g : mercredi soir et jeudi midi",
        null
       ],
       [
