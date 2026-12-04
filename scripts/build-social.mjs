@@ -1,5 +1,5 @@
 // Visuels réseaux sociaux (Instagram 1080×1350). Usage : node scripts/build-social.mjs
-// Sortie : social/launch-soon-fr.png et social/launch-soon-en.png
+// Sortie : social/launch-soon-{fr,en}.png (post 4:5) et social/story-launch-soon-{fr,en}.png (story 9:16)
 import { chromium } from 'playwright-core';
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
@@ -44,6 +44,35 @@ h1 em{color:#E0257A;font-style:italic}
 <div class="bas"><span class="cta">${t.cta}</span><span class="lien">${t.lien}</span></div>
 </div>`;
 
+
+// Story 1080×1920 : zones de sécurité d'Instagram (≈250 px en haut, ≈340 px en bas) laissées libres.
+const histoire = (t) => `<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:Cormorant;font-weight:500;src:url(${f('cormorant-garamond/files/cormorant-garamond-latin-500-normal.woff2')})}
+@font-face{font-family:Cormorant;font-weight:500;font-style:italic;src:url(${f('cormorant-garamond/files/cormorant-garamond-latin-500-italic.woff2')})}
+@font-face{font-family:Inter;font-weight:500;src:url(${f('inter/files/inter-latin-500-normal.woff2')})}
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1920px;position:relative;overflow:hidden;color:#F7F4EF;font-family:Inter,sans-serif;background:linear-gradient(165deg,#1A3028 0%,#122219 100%)}
+.halo{position:absolute;border-radius:50%;filter:blur(100px)}
+.h1{width:800px;height:800px;left:-300px;top:-100px;background:#2D4A3E;opacity:.7}
+.h2{width:600px;height:600px;right:-220px;top:900px;background:#E0257A;opacity:.16}
+.h3{width:560px;height:560px;left:60px;bottom:-160px;background:#9FC0B0;opacity:.14}
+.in{position:relative;height:100%;padding:270px 96px 360px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.logo{width:320px}
+.arche{width:420px;height:520px;object-fit:cover;border-radius:210px 210px 10px 10px;margin-top:70px;box-shadow:0 40px 70px -24px rgba(0,0,0,.6)}
+.eyebrow{margin-top:70px;font-size:28px;letter-spacing:.34em;text-transform:uppercase;color:#9FC0B0}
+h1{font-family:Cormorant;font-weight:500;font-size:${t.taille}px;line-height:1.04;margin-top:26px;text-shadow:0 2px 0 rgba(255,255,255,.12),0 18px 40px rgba(0,0,0,.25)}
+h1 em{color:#E0257A;font-style:italic}
+.sous{font-size:34px;line-height:1.45;max-width:700px;margin-top:36px;opacity:.92}
+</style>
+<div class="halo h1"></div><div class="halo h2"></div><div class="halo h3"></div>
+<div class="in">
+<img class="logo" src="${logo}">
+<img class="arche" src="${couv}">
+<p class="eyebrow">${t.eyebrow}</p>
+<h1>${t.titre}</h1>
+<p class="sous">${t.sous}</p>
+</div>`;
+
 mkdirSync(root + 'social', { recursive: true });
 const nav = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium', args: ['--no-sandbox'] });
 for (const [l, t] of Object.entries(textes)) {
@@ -54,5 +83,13 @@ for (const [l, t] of Object.entries(textes)) {
   await p.goto(pathToFileURL(tmp).href);
   await p.evaluate(() => document.fonts.ready);
   await p.screenshot({ path: `${root}social/launch-soon-${l}.png` });
+}
+for (const [l, t] of Object.entries(textes)) {
+  const p = await nav.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
+  const tmp = `${root}node_modules/.cache/story-${l}.html`;
+  writeFileSync(tmp, histoire({ ...t, taille: l === 'en' ? 100 : 118 }));
+  await p.goto(pathToFileURL(tmp).href);
+  await p.evaluate(() => document.fonts.ready);
+  await p.screenshot({ path: `${root}social/story-launch-soon-${l}.png` });
 }
 await nav.close();
