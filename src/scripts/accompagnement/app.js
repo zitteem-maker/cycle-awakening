@@ -254,7 +254,7 @@ const norm = s => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,""
 const fmt = (v,u) => u==="pièce" ? (v===1?"1":v+"") : v+" g";
 
 /* ---------- views ---------- */
-const VIEWS=["semaine","seances","assiette","matin","courses"];
+const VIEWS=["semaine","seances","assiette","matin","batch","courses"];
 function showView(v){
   if(!VIEWS.includes(v)) v="semaine";
   document.querySelectorAll("[data-view-panel]").forEach(p=>p.hidden = p.dataset.viewPanel!==v);
@@ -429,6 +429,14 @@ function renderCourses(){
 }
 $("#creset").addEventListener("click",()=>{document.querySelectorAll("#courses input").forEach(i=>{i.checked=false;store.set(i.id,"0");});});
 renderCourses();
+
+/* ---------- batch ---------- */
+function renderBatch(){
+  const el=$("#batch"); if(!el||!DATA.batch) return;
+  el.innerHTML = DATA.batch.map((b,bi)=>`<details class="acc"${bi===0?" open":""}><summary><span class="st">${esc(b.title)}</span><span class="sm">${esc(b.sub)}</span></summary><div class="accbody">${b.sessions.map((s,si)=>`<h3 style="font-size:21px;margin:18px 0 2px">${esc(s.name)}</h3><p class="note" style="margin:0 0 8px">${esc(s.when)}</p>${s.groups.map(g=>`<div class="ctag">${esc(g.label)}</div>${g.items.map(it=>{const id=`bt-${bi}-${si}-${norm(g.label+it[0]).replace(/[^a-z0-9]/g,"").slice(0,48)}`;const on=store.get(id)==="1";return `<label class="citem" for="${id}"><input type="checkbox" id="${id}" ${on?"checked":""}><span>${esc(it[0])}${it[2]?`<span class="d" style="display:block;font-size:12.5px;color:var(--muted)">${esc(it[2])}</span>`:""}</span><span class="cq">${esc(it[1])}</span></label>`;}).join("")}`).join("")}<div class="ctag">Dans l'ordre</div><ol style="margin:6px 0 0 18px;padding:0">${s.steps.map(x=>`<li style="margin:4px 0">${esc(x)}</li>`).join("")}</ol>`).join("")}</div></details>`).join("");
+  el.querySelectorAll("input").forEach(i=>i.addEventListener("change",()=>store.set(i.id,i.checked?"1":"0")));
+}
+renderBatch();
 
 
 /* ---------- frigo → recette ---------- */

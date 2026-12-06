@@ -37,6 +37,7 @@ import '../styles/accompagnement.css';
     <button class="tab" role="tab" id="t-seances" data-view="seances">Séances</button>
     <button class="tab" role="tab" id="t-assiette" data-view="assiette">Assiette</button>
     <button class="tab" role="tab" id="t-matin" data-view="matin">Encas</button>
+    <button class="tab" role="tab" id="t-batch" data-view="batch">Batch</button>
     <button class="tab" role="tab" id="t-courses" data-view="courses">Courses</button>
   </div>
 </nav>
@@ -173,8 +174,13 @@ import '../styles/accompagnement.css';
     </div>
   </section>
 
+  <section id="v-batch" data-view-panel="batch" hidden>
+    <p class="note" style="margin-bottom:14px">Ce qu'il faut préparer à chaque session de batch. Quantités pour vous trois, pour toute la durée de la plaque. Coche au fur et à mesure.</p>
+    <div class="accs" id="batch"></div>
+  </section>
+
   <section id="v-courses" data-view-panel="courses" hidden>
-    <p class="note" style="margin-bottom:14px">Fruits et légumes, protéines et frais : 3 courses. Autres : une commande par semaine, poissons inclus. Les quantités incluent les petits-déjeuners et les collations.</p>
+    <p class="note" style="margin-bottom:14px">Deux courses : jeudi (jusqu'au mardi midi) et mardi (boucher, et légumes de fin de semaine), samedi en option. Autres : une commande par semaine, livrée le jeudi. Les quantités incluent les petits-déjeuners et les collations.</p>
     <div class="accs" id="courses"></div>
     <button class="fbtn" id="creset" style="margin-top:16px">Tout décocher</button>
   </section>

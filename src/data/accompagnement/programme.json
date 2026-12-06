@@ -1001,9 +1001,9 @@
     },
     {
      "item": "Haricots verts",
-     "toi": 50,
-     "vous": 50,
-     "fils": 30,
+     "toi": 75,
+     "vous": 100,
+     "fils": 60,
      "plat": 0,
      "unit": "g"
     }
@@ -1207,9 +1207,9 @@
     },
     {
      "item": "Haricots verts",
-     "toi": 50,
-     "vous": 50,
-     "fils": 30,
+     "toi": 75,
+     "vous": 100,
+     "fils": 60,
      "plat": 0,
      "unit": "g"
     },
@@ -1407,9 +1407,9 @@
     },
     {
      "item": "Haricots verts",
-     "toi": 50,
-     "vous": 50,
-     "fils": 30,
+     "toi": 75,
+     "vous": 100,
+     "fils": 60,
      "plat": 0,
      "unit": "g"
     },
@@ -2414,10 +2414,10 @@
       ],
       [
        "Brocoli",
-       2,
+       1,
        "pièce",
-       "≈ 360 g de têtes",
-       "2 brocolis"
+       "Une belle tête pour la plaque",
+       "1 brocoli"
       ],
       [
        "Carottes",
@@ -2442,9 +2442,9 @@
       ],
       [
        "Haricots verts",
-       260,
+       470,
        "g",
-       "",
+       "Pas d'haricots verts ? Même poids de carottes, ou moitié carottes, moitié courgettes",
        null
       ],
       [
@@ -2627,9 +2627,9 @@
       ],
       [
        "Haricots verts",
-       130,
+       240,
        "g",
-       "",
+       "Pas d'haricots verts ? Même poids de carottes, ou moitié carottes, moitié courgettes",
        null
       ],
       [
@@ -2885,6 +2885,307 @@
     }
    ],
    "cost": 0
+  }
+ ],
+ "batch": [
+  {
+   "title": "Batch lundi → mercredi",
+   "sub": "Dimanche, puis mercredi",
+   "sessions": [
+    {
+     "name": "Dimanche",
+     "when": "Pour dimanche, lundi et mardi ; le poulet va jusqu'à mercredi midi",
+     "groups": [
+      {
+       "label": "Viande",
+       "items": [
+        [
+         "Poulet entier (≈ 2,4 kg)",
+         "1",
+         "1 h 45 à 190 °C. Effiloché tiède, en boîtes : lundi soir et mercredi midi"
+        ]
+       ]
+      },
+      {
+       "label": "Plaque 2 · rôtie 35 à 40 min à 200 °C",
+       "items": [
+        [
+         "Pommes de terre",
+         "780 g",
+         ""
+        ],
+        [
+         "Carottes",
+         "320 g",
+         ""
+        ],
+        [
+         "Haricots verts",
+         "470 g",
+         "Pas d'haricots verts ? Même poids de carottes, ou moitié carottes, moitié courgettes (pour toi, 65 g de courgettes maximum par repas)."
+        ],
+        [
+         "Brocoli",
+         "1 tête",
+         "Une belle tête par plaque, têtes seulement pour toi"
+        ]
+       ]
+      },
+      {
+       "label": "Plaque à part · patates douces des rouleaux",
+       "items": [
+        [
+         "Patate douce",
+         "200 g",
+         ""
+        ]
+       ]
+      },
+      {
+       "label": "Rouleaux de printemps pour lundi midi",
+       "items": [
+        [
+         "Carottes",
+         "130 g",
+         ""
+        ],
+        [
+         "Concombre",
+         "130 g",
+         ""
+        ],
+        [
+         "Galettes de riz (feuilles)",
+         "13",
+         ""
+        ],
+        [
+         "Riz basmati",
+         "120 g",
+         ""
+        ],
+        [
+         "Saumon fumé",
+         "100 g",
+         ""
+        ],
+        [
+         "Œufs durs",
+         "5",
+         "2 pour toi, 2 pour Grégoire, 1 pour Gabriel ; 10 min"
+        ]
+       ]
+      },
+      {
+       "label": "Pizza du soir",
+       "items": [
+        [
+         "Patate douce",
+         "240 g",
+         ""
+        ],
+        [
+         "Courgettes",
+         "140 g",
+         ""
+        ],
+        [
+         "Pâte",
+         "1 plaque",
+         "Patate douce, farines d'avoine et de riz, 1 œuf, levure chimique"
+        ]
+       ]
+      }
+     ],
+     "steps": [
+      "Four à 190 °C : le poulet entre en premier (1 h 45).",
+      "Pendant ce temps : riz des rouleaux, œufs durs, patates douces de la pizza cuites et écrasées, légumes épluchés et coupés.",
+      "Les 40 dernières minutes : plaque 2 et plaque de patates douces sous le poulet.",
+      "Poulet sorti : monte à 200 °C, pâte à pizza précuite 15 min.",
+      "Rouleaux montés avant le repas de midi, rangés sous un torchon humide. Légumes refroidis et rangés en boîtes."
+     ]
+    },
+    {
+     "name": "Mercredi",
+     "when": "Pour mercredi et jeudi midi (le bœuf est acheté mardi)",
+     "groups": [
+      {
+       "label": "Plaque 3 · rôtie 35 à 40 min à 200 °C",
+       "items": [
+        [
+         "Courgettes",
+         "160 g",
+         ""
+        ],
+        [
+         "Aubergines",
+         "320 g",
+         ""
+        ],
+        [
+         "Haricots verts",
+         "240 g",
+         "Pas d'haricots verts ? Même poids de carottes, ou moitié carottes, moitié courgettes (pour toi, 65 g de courgettes maximum par repas)."
+        ],
+        [
+         "Carottes",
+         "320 g",
+         ""
+        ]
+       ]
+      },
+      {
+       "label": "À l'eau · 15 min",
+       "items": [
+        [
+         "Pommes de terre",
+         "250 g",
+         ""
+        ],
+        [
+         "Patate douce",
+         "140 g",
+         ""
+        ]
+       ]
+      },
+      {
+       "label": "Féculents",
+       "items": [
+        [
+         "Riz basmati",
+         "120 g",
+         ""
+        ],
+        [
+         "Quinoa",
+         "120 g",
+         ""
+        ]
+       ]
+      },
+      {
+       "label": "Crudités à couper au moment",
+       "items": [
+        [
+         "Concombre",
+         "290 g",
+         ""
+        ],
+        [
+         "Oignon nouveau (vert seulement)",
+         "20 g",
+         ""
+        ]
+       ]
+      }
+     ],
+     "steps": [
+      "Plaque 3 au four, pommes de terre et patates douces dans l'eau, riz et quinoa en même temps : 40 min en tout.",
+      "Le second steak a été cuit mardi soir, ou se saisit 3 min ce soir.",
+      "Jeudi midi : tofu doré 8 min, edamame 4 min."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Batch jeudi → dimanche",
+   "sub": "Jeudi soir",
+   "sessions": [
+    {
+     "name": "Jeudi soir",
+     "when": "Pour vendredi et samedi : 4 repas de rouelle et de légumes",
+     "groups": [
+      {
+       "label": "Viande",
+       "items": [
+        [
+         "Rouelle de porc (≈ 2 kg avec os)",
+         "1",
+         "Plat couvert, 200 ml d'eau, thym, laurier, huile à l'ail, 2 h 30 à 160 °C. Désossée, en 4 boîtes"
+        ]
+       ]
+      },
+      {
+       "label": "Plaque 1 · rôtie 35 à 40 min à 200 °C",
+       "items": [
+        [
+         "Pommes de terre",
+         "590 g",
+         ""
+        ],
+        [
+         "Carottes",
+         "320 g",
+         ""
+        ],
+        [
+         "Courgettes",
+         "460 g",
+         ""
+        ],
+        [
+         "Panais",
+         "160 g",
+         ""
+        ],
+        [
+         "Aubergines",
+         "280 g",
+         ""
+        ],
+        [
+         "Patate douce",
+         "200 g",
+         ""
+        ]
+       ]
+      },
+      {
+       "label": "Ta mini tatin et tes frites, ce soir",
+       "items": [
+        [
+         "Aubergines",
+         "80 g",
+         ""
+        ],
+        [
+         "Tomates cerises",
+         "40 g",
+         ""
+        ],
+        [
+         "Patate douce",
+         "80 g",
+         ""
+        ]
+       ]
+      },
+      {
+       "label": "À la minute",
+       "items": [
+        [
+         "Pâtes complètes",
+         "200 g",
+         ""
+        ],
+        [
+         "Quinoa",
+         "120 g",
+         ""
+        ]
+       ]
+      }
+     ],
+     "steps": [
+      "La rouelle part au four dès le retour des courses (2 h 30 à 160 °C).",
+      "Pendant ce temps : légumes épluchés et coupés.",
+      "Rouelle sortie et couverte : four à 200 °C, plaque 1 pendant 35 à 40 min, avec tes frites de patate douce et ta tatin.",
+      "Rouelle désossée et partagée : vendredi midi, vendredi soir en dés, samedi midi, samedi soir.",
+      "Pâtes du vendredi soir et quinoa du samedi : 12 min au moment."
+     ]
+    }
+   ]
   }
  ]
 }
