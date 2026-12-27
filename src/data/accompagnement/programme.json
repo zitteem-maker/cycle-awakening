@@ -632,6 +632,267 @@
     "Cuis dans une poêle chaude légèrement huilée, 1 min par face."
    ],
    "tip": "Garnitures : banane ferme et 10 g de chocolat noir, sirop d'érable et citron, yaourt sans lactose et kiwi, ou en salé œuf, lountza et 20 g de comté. 2 crêpes + une garniture protéinée = un petit-déjeuner complet."
+  },
+  {
+   "title": "Brownie chocolat noir et marc de café",
+   "parts": 12,
+   "label": "carrés",
+   "bake": "Four 180 °C · 20 à 22 min · moule de 20 × 20 cm",
+   "why": "Le marc de café renforce le goût du chocolat sans donner un goût de café marqué. Farine de riz pour rester doux pour le ventre.",
+   "ings": [
+    [
+     "Chocolat noir 70 %",
+     200,
+     "g"
+    ],
+    [
+     "Beurre",
+     120,
+     "g"
+    ],
+    [
+     "Œufs",
+     3,
+     "pièce"
+    ],
+    [
+     "Sucre complet ou cassonade",
+     120,
+     "g"
+    ],
+    [
+     "Farine de riz",
+     50,
+     "g"
+    ],
+    [
+     "Cacao non sucré",
+     15,
+     "g"
+    ],
+    [
+     "Marc de café, bien égoutté",
+     2,
+     "c. à soupe"
+    ],
+    [
+     "Fleur de sel",
+     1,
+     "pincée"
+    ]
+   ],
+   "steps": [
+    "Préchauffe le four à 180 °C et chemise le moule de papier cuisson.",
+    "Fais fondre le chocolat et le beurre au bain-marie ou 1 min 30 au micro-ondes, en remuant toutes les 30 secondes.",
+    "Fouette les œufs et le sucre 1 min, juste pour les mélanger, sans les faire mousser : c'est ce qui donne un brownie fondant.",
+    "Ajoute le chocolat fondu, puis le marc de café, la farine, le cacao et la fleur de sel. Mélange juste assez.",
+    "Verse dans le moule et cuis 20 à 22 min : le centre doit encore trembler un peu.",
+    "Laisse refroidir complètement, puis 1 h au frigo avant de couper en 12 carrés."
+   ],
+   "tip": "Utilise le marc d'un café du jour, pressé dans une passoire fine. Pour toi : un carré, avec un yaourt ou une poignée d'amandes."
+  },
+  {
+   "title": "Langues de chat",
+   "parts": 30,
+   "label": "biscuits",
+   "bake": "Four 200 °C · 6 à 8 min · plaque avec papier cuisson",
+   "why": "Le biscuit idéal pour finir des blancs d'œufs, par exemple ceux du crémeux de la tarte. Farine de riz à la place du blé, elle donne des biscuits encore plus croustillants.",
+   "ings": [
+    [
+     "Beurre mou",
+     60,
+     "g"
+    ],
+    [
+     "Sucre glace",
+     60,
+     "g"
+    ],
+    [
+     "Blancs d'œufs",
+     2,
+     "pièce"
+    ],
+    [
+     "Farine de riz",
+     60,
+     "g"
+    ],
+    [
+     "Vanille",
+     1,
+     "c. à café"
+    ],
+    [
+     "Sel",
+     1,
+     "pincée"
+    ]
+   ],
+   "steps": [
+    "Préchauffe le four à 200 °C.",
+    "Fouette le beurre mou et le sucre glace jusqu'à obtenir une crème.",
+    "Ajoute les blancs un à un, non montés, en fouettant, puis la vanille et le sel.",
+    "Incorpore la farine sans trop travailler la pâte.",
+    "Mets la pâte dans une poche (ou un sac congélation coupé) et forme des bâtonnets de 6 cm bien espacés.",
+    "Cuis 6 à 8 min, jusqu'à ce que les bords soient dorés et le centre encore blond.",
+    "Décolle-les tout de suite et laisse-les refroidir sur une grille."
+   ],
+   "tip": "Ils se gardent une semaine dans une boîte en fer. Parfaits avec une infusion ou une boule de glace."
+  },
+  {
+   "title": "Moelleux au chocolat",
+   "parts": 10,
+   "label": "parts",
+   "bake": "Four 180 °C · 25 min · moule de 23 cm",
+   "why": "La recette de ta capture d'écran, avec 180 g de sucre au lieu de 200. La farine de riz remplace la farine de blé sans rien changer à la texture.",
+   "ings": [
+    [
+     "Beurre",
+     250,
+     "g"
+    ],
+    [
+     "Chocolat noir",
+     250,
+     "g"
+    ],
+    [
+     "Sucre",
+     180,
+     "g"
+    ],
+    [
+     "Œufs",
+     4,
+     "pièce"
+    ],
+    [
+     "Farine de riz (ou farine)",
+     70,
+     "g"
+    ],
+    [
+     "Fleur de sel",
+     1,
+     "pincée"
+    ]
+   ],
+   "steps": [
+    "Préchauffe le four à 180 °C et beurre le moule.",
+    "Fouette les œufs avec le sucre jusqu'à ce que le mélange blanchisse.",
+    "Fais fondre le chocolat avec le beurre, puis ajoute-le au mélange.",
+    "Incorpore la farine tamisée et la fleur de sel.",
+    "Verse dans le moule et cuis 25 min à 180 °C. Le centre reste fondant.",
+    "Laisse tiédir avant de démouler, ou sers dans le plat."
+   ],
+   "tip": "Très riche : une petite part suffit. Il est encore meilleur le lendemain, sorti du frigo 30 min avant."
+  },
+  {
+   "title": "Tarte clémentines rôties, caramel au sarrasin et crémeux chocolat",
+   "parts": 8,
+   "label": "parts",
+   "bake": "Four 180 °C · fond 25 min · moule de 22 cm, puis 30 à 40 min au congélateur",
+   "why": "La tarte de Noël : fond sablé au sarrasin, caramel au sarrasin grillé, clémentines rôties au miel et crémeux au chocolat avec 2 jaunes.",
+   "ings": [
+    [
+     "Pâte · farine de sarrasin",
+     120,
+     "g"
+    ],
+    [
+     "Pâte · farine de riz",
+     60,
+     "g"
+    ],
+    [
+     "Pâte · sucre",
+     30,
+     "g"
+    ],
+    [
+     "Pâte · beurre froid",
+     100,
+     "g"
+    ],
+    [
+     "Pâte · œuf",
+     1,
+     "pièce"
+    ],
+    [
+     "Clémentines",
+     4,
+     "pièce"
+    ],
+    [
+     "Miel",
+     1,
+     "c. à soupe"
+    ],
+    [
+     "Huile d'olive",
+     1,
+     "c. à soupe"
+    ],
+    [
+     "Caramel · graines de sarrasin",
+     3,
+     "c. à soupe"
+    ],
+    [
+     "Caramel · sucre",
+     80,
+     "g"
+    ],
+    [
+     "Caramel · beurre demi-sel",
+     40,
+     "g"
+    ],
+    [
+     "Caramel · lait chaud",
+     60,
+     "ml"
+    ],
+    [
+     "Crémeux · lait",
+     125,
+     "ml"
+    ],
+    [
+     "Crémeux · jaunes d'œufs",
+     2,
+     "pièce"
+    ],
+    [
+     "Crémeux · sucre",
+     15,
+     "g"
+    ],
+    [
+     "Crémeux · chocolat noir",
+     90,
+     "g"
+    ],
+    [
+     "Fleur de sel",
+     1,
+     "pincée"
+    ]
+   ],
+   "steps": [
+    "Pâte : sable les farines, le sucre, une pincée de sel et le beurre froid du bout des doigts. Ajoute l'œuf, forme une boule sans pétrir et laisse 30 min au frigo.",
+    "Étale la pâte, fonce le moule et pique le fond. Couvre de papier cuisson et de légumes secs, cuis 15 min à 180 °C, retire le papier et prolonge de 8 à 10 min. Laisse refroidir.",
+    "Clémentines : coupe-les en quartiers ou en rondelles fines, mélange avec le miel et l'huile, rôtis 15 à 20 min à 200 °C. Laisse refroidir.",
+    "Fais griller le sarrasin à sec 3 à 4 min, jusqu'à ce qu'il sente la noisette.",
+    "Caramel : fais fondre le sucre à sec jusqu'à ce qu'il soit ambré. Hors du feu, ajoute le beurre en morceaux, puis le lait chaud en reculant, car ça mousse. Remets 1 à 2 min sur le feu, ajoute le sarrasin et la fleur de sel. Verse sur le fond et laisse tiédir 15 min.",
+    "Dispose les clémentines bien égouttées sur le caramel.",
+    "Crémeux : fouette les jaunes et le sucre. Verse dessus le lait frémissant en fouettant, remets dans la casserole à feu doux et remue sans arrêt 2 à 4 min, sans bouillir, jusqu'à ce que la crème nappe la spatule.",
+    "Verse aussitôt sur le chocolat haché, attends 1 min et mélange en petits cercles jusqu'à ce que ce soit lisse. Laisse tiédir 5 min et verse sur les clémentines.",
+    "30 à 40 min au congélateur, puis au frigo. Sors-la 15 min avant de servir et coupe au couteau passé sous l'eau chaude."
+   ],
+   "tip": "Sans beurre : 2 c. à soupe d'huile d'olive douce dans le caramel, comme à Noël, et une bonne pincée de fleur de sel. Les 2 blancs restants font une fournée de langues de chat."
   }
  ],
  "meals": [
