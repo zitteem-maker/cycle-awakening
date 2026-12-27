@@ -902,7 +902,7 @@
    "day": "Jeudi",
    "moment": "Soir",
    "title": "Repas plaisir : burger commandé pour eux, mini tatin et frites de patate douce pour toi",
-   "method": "Batch du jeudi soir : la rouelle part au four pendant que le burger arrive, puis la plaque d'accompagnements (voir vendredi midi). Ta mini tatin, dans un moule à tartelette de 12 cm. Pâte : 40 g de farine de sarrasin, 1 c. à soupe d'œuf battu, 1 c. à café d'huile d'olive, environ 20 ml d'eau, sel. Au fond du moule huilé : courgette en tranches fines, rouelle en petits dés (cuite le soir même, ou un reste de la veille), tomate coupée, parmesan, origan. Couvre de pâte, 25 min à 190 °C, puis retourne. Frites : 75 g de patate douce en bâtonnets, 1 c. à café d'huile, 20 min à 220 °C sur la même plaque.",
+   "method": "Batch du jeudi soir : la rouelle part au four pendant que le burger arrive, puis la plaque d'accompagnements et la purée de samedi (voir vendredi midi). Ta mini tatin, dans un moule à tartelette de 12 cm. Pâte : 40 g de farine de sarrasin, 1 c. à soupe d'œuf battu, 1 c. à café d'huile d'olive, environ 20 ml d'eau, sel. Au fond du moule huilé : courgette en tranches fines, rouelle en petits dés, tomate coupée, parmesan, origan. Couvre de pâte, 25 min à 190 °C, puis retourne. Frites : 75 g de patate douce en bâtonnets, 1 c. à café d'huile, 20 min à 220 °C sur la même plaque.",
    "items": [
     {
      "item": "Farine de sarrasin",
@@ -960,7 +960,7 @@
    "day": "Vendredi",
    "moment": "Midi",
    "title": "Rouelle de porc confite (1/4), pommes de terre, carottes et patates douces rôties, haricots verts",
-   "method": "Batch du jeudi soir : rouelle dans un plat couvert avec 200 ml d'eau, thym, laurier et 1 c. à soupe d'huile infusée à l'ail, 2 h 30 à 160 °C. Sors-la, laisse-la reposer couverte, monte le four à 200 °C et rôtis la plaque d'accompagnements pendant 35 à 40 min : pommes de terre, carottes et patates douces, huile d'olive, sel, herbes. Elle sert vendredi midi, samedi midi et samedi soir. Les légumes verts se cuisent le jour même : ici, haricots verts 8 min à la vapeur. Retire l'os et partage la viande en quatre boîtes : vendredi midi, vendredi soir (en dés), samedi midi et samedi soir. Vendredi : 15 min au four.",
+   "method": "Batch du jeudi soir : rouelle dans un plat couvert avec 200 ml d'eau, thym, laurier et 1 c. à soupe d'huile infusée à l'ail, 2 h 30 à 160 °C. Sors-la, laisse-la reposer couverte, monte le four à 200 °C et rôtis la plaque d'accompagnements 35 à 40 min (pommes de terre, carottes, patates douces). En même temps, la purée céleri-rave et pommes de terre de samedi soir. Retire l'os et partage la viande en quatre boîtes : vendredi midi, vendredi soir (en dés), samedi midi (effilochée) et samedi soir. Vendredi : 15 min au four, haricots verts 8 min à la vapeur.",
    "items": [
     {
      "item": "Rouelle de porc (≈ 2 kg avec os)",
@@ -1018,7 +1018,7 @@
    "day": "Vendredi",
    "moment": "Soir",
    "title": "Pâtes complètes carbonara à la rouelle, courgettes",
-   "method": "Rouelle en petits dés, dorée à sec comme des lardons, avec les courgettes en demi-rondelles, poêlées 6 min. Œufs et parmesan battus, mélangés hors du feu aux pâtes avec un peu d'eau de cuisson, poivre, sans crème.",
+   "method": "15 min. Rouelle en petits dés, dorée à sec comme des lardons, avec les courgettes en demi-rondelles, poêlées 6 min. Œufs et parmesan battus, mélangés hors du feu aux pâtes avec un peu d'eau de cuisson, poivre, sans crème.",
    "items": [
     {
      "item": "Pâtes complètes",
@@ -1067,35 +1067,35 @@
    "courseLabel": "Jeudi",
    "day": "Samedi",
    "moment": "Midi",
-   "title": "Rouelle (3/4), quinoa, carottes et patates douces rôties, brocoli, yaourt aux herbes",
-   "method": "Rouelle et accompagnements réchauffés 10 min au four, brocoli 6 min à la vapeur (les têtes), quinoa cuit en 12 min. Yaourt mélangé à la menthe, au citron et au sel.",
+   "title": "Salade de pois chiches, rouelle effilochée, concombre, tomates et feta",
+   "method": "Rien à cuire. Pois chiches rincés deux fois à l'eau froide : c'est ce qui les rend plus digestes. Rouelle effilochée, froide ou tiédie 1 min à la poêle. Concombre et tomates en dés, feta émiettée, menthe et persil, jus de citron, 1 c. à soupe d'huile d'olive, cumin, sel, poivre. Pour toi, 45 g de pois chiches : au-delà, ils risquent de te faire gonfler.",
    "items": [
     {
+     "item": "Pois chiches en conserve, égouttés",
+     "toi": 45,
+     "vous": 125,
+     "fils": 80,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
      "item": "Rouelle de porc (cuite, sans os)",
-     "toi": 100,
-     "vous": 140,
-     "fils": 70,
+     "toi": 80,
+     "vous": 120,
+     "fils": 60,
      "plat": 0,
      "unit": "g"
     },
     {
-     "item": "Quinoa",
+     "item": "Feta",
      "toi": 30,
-     "vous": 55,
-     "fils": 35,
+     "vous": 30,
+     "fils": 20,
      "plat": 0,
      "unit": "g"
     },
     {
-     "item": "Yaourt sans lactose",
-     "toi": 50,
-     "vous": 50,
-     "fils": 50,
-     "plat": 0,
-     "unit": "g"
-    },
-    {
-     "item": "Carottes",
+     "item": "Concombre",
      "toi": 60,
      "vous": 60,
      "fils": 40,
@@ -1103,18 +1103,10 @@
      "unit": "g"
     },
     {
-     "item": "Patate douce",
-     "toi": 50,
-     "vous": 60,
-     "fils": 40,
-     "plat": 0,
-     "unit": "g"
-    },
-    {
-     "item": "Brocoli",
-     "toi": 75,
-     "vous": 150,
-     "fils": 100,
+     "item": "Tomates",
+     "toi": 80,
+     "vous": 80,
+     "fils": 60,
      "plat": 0,
      "unit": "g"
     }
@@ -1125,8 +1117,8 @@
    "courseLabel": "Jeudi",
    "day": "Samedi",
    "moment": "Soir",
-   "title": "Rouelle effilochée (4/4), pommes de terre, carottes et patates douces rôties, courgettes poêlées",
-   "method": "Dernier jour de la rouelle et des accompagnements : rouelle effilochée, dorée 5 min à la poêle avec un peu de paprika fumé et de jus de cuisson, accompagnements réchauffés au four, courgettes poêlées 6 min.",
+   "title": "Rouelle (4/4), purée céleri-rave et pommes de terre, courgettes poêlées",
+   "method": "Purée faite jeudi (batch) : céleri-rave et pommes de terre en cubes, 20 min à l'eau salée, écrasés avec 1 c. à soupe d'huile d'olive ou une noisette de beurre, et de la muscade. Ce soir : purée et rouelle réchauffées, courgettes poêlées 6 min.",
    "items": [
     {
      "item": "Rouelle de porc (cuite, sans os)",
@@ -1137,26 +1129,18 @@
      "unit": "g"
     },
     {
+     "item": "Céleri-rave",
+     "toi": 75,
+     "vous": 100,
+     "fils": 60,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
      "item": "Pommes de terre",
      "toi": 80,
      "vous": 150,
      "fils": 80,
-     "plat": 0,
-     "unit": "g"
-    },
-    {
-     "item": "Carottes",
-     "toi": 60,
-     "vous": 60,
-     "fils": 40,
-     "plat": 0,
-     "unit": "g"
-    },
-    {
-     "item": "Patate douce",
-     "toi": 50,
-     "vous": 60,
-     "fils": 40,
      "plat": 0,
      "unit": "g"
     },
@@ -1234,7 +1218,7 @@
    "day": "Dimanche",
    "moment": "Midi",
    "title": "Poulet rôti, pommes de terre, carottes et patates douces rôties, haricots verts",
-   "method": "Batch du dimanche, pour lundi, mardi et mercredi : poulet 1 h 45 à 190 °C. Sur la plaque d'accompagnements, pommes de terre, carottes et patates douces, 35 à 40 min : elle sert dimanche midi, lundi midi (patates douces des rouleaux) et mardi soir. Haricots verts du jour, 8 min à la vapeur. Pendant la cuisson : riz des rouleaux, œufs durs, rouleaux de printemps (voir lundi midi), pâte à pizza du soir. Effiloche le poulet une fois tiède et range-le en boîtes : lundi soir et mercredi midi. Poids du poulet en cuit, sans peau.",
+   "method": "Batch du dimanche, pour lundi, mardi et mercredi : poulet 1 h 45 à 190 °C. Sur la plaque d'accompagnements, 35 à 40 min : pommes de terre, carottes et patates douces pour ce midi, et pommes de terre, carottes et céleri-rave en bâtonnets pour mardi soir. Haricots verts du jour, 8 min à la vapeur. Pendant la cuisson : pâtes, courgettes et œufs durs de la salade de lundi, pâte à pizza du soir. Effiloche le poulet une fois tiède et range-le en boîtes : lundi soir et mercredi midi. Poids du poulet en cuit, sans peau.",
    "items": [
     {
      "item": "Poulet entier (≈ 2,4 kg)",
@@ -1373,22 +1357,14 @@
    "courseLabel": "Jeudi",
    "day": "Lundi",
    "moment": "Midi",
-   "title": "Rouleaux de printemps au saumon, riz, carottes et concombre, patates douces rôties",
-   "method": "Préparés dimanche (batch) : trempe chaque galette 5 secondes dans l'eau tiède, garnis de riz, carotte et concombre en bâtonnets, saumon fumé, menthe, puis roule serré. Garde-les au frais sous un torchon humide, dans une boîte. Patates douces rôties dimanche, servies tièdes. Sauce : sauce soja, citron vert, gingembre, sésame. Deux œufs durs à côté pour toi.",
+   "title": "Salade de pâtes au saumon fumé, œufs durs, concombre, tomates et courgettes, sauce yaourt-aneth",
+   "method": "Préparée dimanche (batch) : pâtes cuites, rincées à l'eau froide et arrosées d'un filet d'huile d'olive ; courgettes poêlées 6 min et refroidies ; œufs durs 10 min. Lundi : ajoute le concombre et les tomates en dés, le saumon en lanières, les œufs en quartiers. Sauce : yaourt, citron, aneth ou ciboulette, 1 c. à café de câpres, sel, poivre.",
    "items": [
     {
-     "item": "Galettes de riz (feuilles)",
-     "toi": 4,
-     "vous": 6,
-     "fils": 3,
-     "plat": 0,
-     "unit": "pièce"
-    },
-    {
-     "item": "Riz basmati",
-     "toi": 30,
-     "vous": 55,
-     "fils": 35,
+     "item": "Pâtes complètes",
+     "toi": 40,
+     "vous": 90,
+     "fils": 60,
      "plat": 0,
      "unit": "g"
     },
@@ -1401,9 +1377,17 @@
      "unit": "g"
     },
     {
-     "item": "Carottes",
-     "toi": 50,
-     "vous": 50,
+     "item": "Œufs",
+     "toi": 2,
+     "vous": 2,
+     "fils": 1,
+     "plat": 0,
+     "unit": "pièce"
+    },
+    {
+     "item": "Yaourt sans lactose",
+     "toi": 40,
+     "vous": 40,
      "fils": 30,
      "plat": 0,
      "unit": "g"
@@ -1417,35 +1401,19 @@
      "unit": "g"
     },
     {
-     "item": "Patate douce",
-     "toi": 75,
-     "vous": 75,
-     "fils": 50,
+     "item": "Tomates",
+     "toi": 60,
+     "vous": 60,
+     "fils": 40,
      "plat": 0,
      "unit": "g"
     },
     {
-     "item": "Œufs",
-     "toi": 2,
-     "vous": 2,
-     "fils": 1,
+     "item": "Courgettes",
+     "toi": 50,
+     "vous": 60,
+     "fils": 40,
      "plat": 0,
-     "unit": "pièce"
-    },
-    {
-     "item": "Sauce soja",
-     "toi": 0,
-     "vous": 0,
-     "fils": 0,
-     "plat": 30,
-     "unit": "ml"
-    },
-    {
-     "item": "Graines de sésame",
-     "toi": 0,
-     "vous": 0,
-     "fils": 0,
-     "plat": 10,
      "unit": "g"
     }
    ]
@@ -1555,14 +1523,14 @@
    "courseLabel": "Mardi",
    "day": "Mardi",
    "moment": "Soir",
-   "title": "Steak de bœuf, pommes de terre, carottes et patates douces rôties, haricots verts",
-   "method": "Bœuf acheté le jour même chez le boucher. Steaks saisis 2 à 3 min par face à la poêle très chaude, reposés 5 min ; dernier jour des accompagnements de dimanche, réchauffés 10 min au four, haricots verts 8 min à la vapeur. Cuis les deux steaks ce soir et garde le second saignant pour demain soir, ou cuis-le demain en 3 min.",
+   "title": "Steak de bœuf, pommes de terre, carottes et céleri-rave rôtis, haricots verts",
+   "method": "Le bœuf de la semaine, acheté le jour même chez le boucher. Steaks saisis 2 à 3 min par face à la poêle très chaude, reposés 5 min. Accompagnements rôtis dimanche, réchauffés 10 min au four ; haricots verts 8 min à la vapeur.",
    "items": [
     {
      "item": "Steak de bœuf",
-     "toi": 100,
-     "vous": 140,
-     "fils": 60,
+     "toi": 110,
+     "vous": 150,
+     "fils": 70,
      "plat": 0,
      "unit": "g"
     },
@@ -1583,10 +1551,10 @@
      "unit": "g"
     },
     {
-     "item": "Patate douce",
-     "toi": 50,
-     "vous": 60,
-     "fils": 40,
+     "item": "Céleri-rave",
+     "toi": 75,
+     "vous": 100,
+     "fils": 60,
      "plat": 0,
      "unit": "g"
     },
@@ -1605,9 +1573,17 @@
    "courseLabel": "Mardi",
    "day": "Mercredi",
    "moment": "Midi",
-   "title": "Poulet, pommes de terre, carottes et patates douces rôties, courgettes poêlées",
-   "method": "Batch du mercredi : plaque d'accompagnements au four 35 à 40 min (pommes de terre, carottes, patates douces) pour ce midi, ce soir et demain midi. Le dernier poulet de dimanche, réchauffé ; courgettes poêlées 6 min. Le riz de ce soir et le quinoa de demain cuisent en même temps.",
+   "title": "Bun au poulet effiloché, sauce yaourt-moutarde, tomates et concombre, frites de patate douce",
+   "method": "Batch du mercredi : frites de patate douce pour ce midi, plaque de carottes et patates douces pour demain midi, 30 à 35 min à 210 °C ; le riz de ce soir et le quinoa de demain cuisent en même temps. Le dernier poulet de dimanche, réchauffé à la poêle avec un peu de paprika fumé. Buns toastés, sauce yaourt grec, moutarde et citron, tomates et concombre en tranches. Pour toi : un bun.",
    "items": [
+    {
+     "item": "Buns à burger",
+     "toi": 60,
+     "vous": 120,
+     "fils": 60,
+     "plat": 0,
+     "unit": "g"
+    },
     {
      "item": "Poulet rôti (cuit, sans peau)",
      "toi": 100,
@@ -1617,34 +1593,34 @@
      "unit": "g"
     },
     {
-     "item": "Pommes de terre",
-     "toi": 80,
-     "vous": 150,
-     "fils": 80,
+     "item": "Yaourt grec",
+     "toi": 30,
+     "vous": 30,
+     "fils": 20,
      "plat": 0,
      "unit": "g"
     },
     {
-     "item": "Carottes",
-     "toi": 60,
-     "vous": 60,
+     "item": "Tomates",
+     "toi": 50,
+     "vous": 50,
      "fils": 40,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
+     "item": "Concombre",
+     "toi": 30,
+     "vous": 30,
+     "fils": 20,
      "plat": 0,
      "unit": "g"
     },
     {
      "item": "Patate douce",
-     "toi": 50,
-     "vous": 60,
-     "fils": 40,
-     "plat": 0,
-     "unit": "g"
-    },
-    {
-     "item": "Courgettes",
-     "toi": 60,
-     "vous": 80,
-     "fils": 50,
+     "toi": 75,
+     "vous": 100,
+     "fils": 60,
      "plat": 0,
      "unit": "g"
     }
@@ -1655,14 +1631,22 @@
    "courseLabel": "Mardi",
    "day": "Mercredi",
    "moment": "Soir",
-   "title": "Tigre qui pleure : bœuf tranché, riz, concombre, carottes rôties et haricots verts, sauce citron vert",
-   "method": "Le second steak, en tranches fines. Sauce : 2 c. à soupe de nuoc-mâm, le jus d'un citron vert, 1 c. à café de sirop d'érable, piment, vert d'oignon nouveau, menthe et coriandre, et 1 c. à soupe de riz grillé à sec puis moulu. Gabriel prend la sauce sans piment. Riz cuit à midi, carottes de la plaque, haricots verts 8 min à la vapeur.",
+   "title": "Chili de haricots rouges et tofu, riz, yaourt",
+   "method": "25 min, une seule casserole. Fais revenir le tofu émietté 5 min dans 1 c. à soupe d'huile infusée à l'ail, avec cumin, paprika fumé et origan. Ajoute les carottes râpées, le poivron (pour toi et Gabriel) ou les courgettes (pour Grégoire), la passata et les haricots rouges rincés. Laisse mijoter 15 min. Sers avec le riz et une cuillère de yaourt grec. Pour toi, 80 g de haricots rouges : c'est la portion qui reste digeste.",
    "items": [
     {
-     "item": "Steak de bœuf",
-     "toi": 100,
-     "vous": 140,
+     "item": "Haricots rouges en conserve, égouttés",
+     "toi": 80,
+     "vous": 120,
      "fils": 60,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
+     "item": "Tofu ferme",
+     "toi": 100,
+     "vous": 70,
+     "fils": 30,
      "plat": 0,
      "unit": "g"
     },
@@ -1675,42 +1659,42 @@
      "unit": "g"
     },
     {
-     "item": "Nuoc-mâm",
-     "toi": 0,
-     "vous": 0,
-     "fils": 0,
-     "plat": 30,
-     "unit": "ml"
-    },
-    {
-     "item": "Concombre",
-     "toi": 60,
-     "vous": 60,
-     "fils": 40,
-     "plat": 0,
-     "unit": "g"
-    },
-    {
-     "item": "Carottes",
-     "toi": 60,
-     "vous": 60,
-     "fils": 40,
-     "plat": 0,
-     "unit": "g"
-    },
-    {
-     "item": "Haricots verts",
-     "toi": 75,
+     "item": "Passata",
+     "toi": 80,
      "vous": 100,
      "fils": 60,
      "plat": 0,
      "unit": "g"
     },
     {
-     "item": "Oignon nouveau (vert seulement)",
-     "toi": 10,
-     "vous": 10,
-     "fils": 5,
+     "item": "Yaourt grec",
+     "toi": 40,
+     "vous": 40,
+     "fils": 30,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
+     "item": "Carottes",
+     "toi": 50,
+     "vous": 50,
+     "fils": 30,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
+     "item": "Poivron rouge",
+     "toi": 40,
+     "vous": 0,
+     "fils": 40,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
+     "item": "Courgettes",
+     "toi": 0,
+     "vous": 80,
+     "fils": 0,
      "plat": 0,
      "unit": "g"
     }
@@ -1722,7 +1706,7 @@
    "day": "Jeudi",
    "moment": "Midi",
    "title": "Bowl quinoa, tofu grillé, edamame, carottes et patates douces rôties, courgettes, concombre, sauce tahini",
-   "method": "Tofu pressé 10 min, en cubes, doré 8 min à la poêle avec un peu de sauce soja et de paprika. Edamame 4 min dans l'eau bouillante. Quinoa cuit mercredi, dernier jour des accompagnements ; courgettes poêlées avec le tofu. Sauce : tahini, citron, sauce soja, un peu d'eau. Le reste du bloc de tofu se congèle (il devient encore plus ferme).",
+   "method": "Le reste du bloc de tofu, pressé 10 min, en cubes, doré 8 min à la poêle avec un peu de sauce soja et de paprika, avec les courgettes. Edamame 4 min dans l'eau bouillante. Quinoa et accompagnements cuits mercredi. Sauce : tahini, citron, sauce soja, un peu d'eau.",
    "items": [
     {
      "item": "Tofu ferme",
@@ -2678,7 +2662,7 @@
   {
    "label": "Fruits et légumes · la semaine",
    "covers": "Une seule liste, le jeudi",
-   "note": "Accompagnements (pommes de terre, carottes, patates douces) : rôtis en batch pour 3 repas à la fois, jeudi, dimanche et mercredi. Légumes verts (haricots verts, courgettes, brocoli) : cuits le jour même. Ils tiennent 5 à 6 jours au frigo ; si tu passes au marché mardi, prends-y ceux de mercredi et jeudi.",
+   "note": "Accompagnements (pommes de terre, carottes, patates douces, céleri-rave) : préparés en batch pour plusieurs repas, jeudi, dimanche et mercredi. Légumes verts (haricots verts, courgettes, brocoli) : cuits le jour même. Ils tiennent 5 à 6 jours au frigo ; si tu passes au marché mardi, prends-y ceux de mercredi et jeudi.",
    "groups": [
     {
      "name": "Fruits et légumes",
@@ -2692,50 +2676,50 @@
       ],
       [
        "Brocoli",
-       2,
+       1,
        "pièce",
        "Une tête par repas. Pas de brocoli ? Pak choi (4 min à la poêle) ou épinards frais, même poids",
-       "2 brocolis"
+       "1 brocoli"
       ],
       [
        "Carottes",
-       1410,
+       770,
        "g",
        "",
+       null
+      ],
+      [
+       "Céleri-rave",
+       470,
+       "g",
+       "Un céleri-rave moyen suffit, il en restera : purée de samedi et bâtonnets rôtis de mardi",
        null
       ],
       [
        "Concombre",
        500,
        "g",
-       "Rouleaux, tigre qui pleure, bowl",
+       "Salades, buns, bowl",
        null
       ],
       [
        "Courgettes",
-       960,
+       1000,
        "g",
        "",
        null
       ],
       [
        "Haricots verts",
-       940,
+       700,
        "g",
-       "Pas d'haricots verts ? Même poids de courgettes, ou de carottes",
+       "Pas d'haricots verts ? Même poids de courgettes (65 g maximum pour toi) ou de carottes",
        null
       ],
       [
        "Kiwis",
        14,
        "pièce",
-       "",
-       null
-      ],
-      [
-       "Oignon nouveau (vert seulement)",
-       20,
-       "g",
        "",
        null
       ],
@@ -2748,9 +2732,16 @@
       ],
       [
        "Patate douce",
-       1560,
+       1000,
        "g",
        "",
+       null
+      ],
+      [
+       "Poivron rouge",
+       80,
+       "g",
+       "Pour toi et Gabriel",
        null
       ],
       [
@@ -2762,7 +2753,7 @@
       ],
       [
        "Pommes de terre",
-       1550,
+       1240,
        "g",
        "",
        null
@@ -2778,7 +2769,7 @@
        "Tomates",
        1000,
        "g",
-       "Crudités, petit-déjeuner et croque",
+       "Crudités, petit-déjeuner, croque, buns",
        null
       ]
      ]
@@ -2789,7 +2780,7 @@
   {
    "label": "Jeudi · viande et frais",
    "covers": "Jeudi soir → mardi midi",
-   "note": "Batch du jeudi soir : rouelle (4 repas) et accompagnements. Batch du dimanche : poulet pour lundi à mercredi, accompagnements, œufs durs, rouleaux de printemps et pizza. Les fruits et légumes sont dans la liste de la semaine.",
+   "note": "Batch du jeudi soir : rouelle (4 repas), accompagnements et purée de céleri-rave. Batch du dimanche : poulet pour lundi à mercredi, accompagnements, salade de pâtes et pizza. Les fruits et légumes sont dans la liste de la semaine.",
    "groups": [
     {
      "name": "Viande, poisson et frais",
@@ -2826,7 +2817,7 @@
        "Saumon fumé",
        200,
        "g",
-       "Pizza de dimanche et rouleaux de lundi ; fumé, il se garde jusqu'à sa date",
+       "Pizza de dimanche et salade de pâtes de lundi",
        null
       ],
       [
@@ -2843,8 +2834,8 @@
   },
   {
    "label": "Samedi (optionnel)",
-   "covers": "Viande et œufs pour dimanche",
-   "note": "Œufs seulement s'il en manque. Pas de course samedi ? Ajoute le poulet à la liste du jeudi : il tient jusqu'à dimanche si sa date le permet, sinon congèle-le et décongèle-le au frigo dès vendredi soir. Repas joker (saucisses, poivron, passata) : seulement si besoin.",
+   "covers": "Le poulet de dimanche",
+   "note": "Pas de course samedi ? Ajoute le poulet à la liste du jeudi : il tient jusqu'à dimanche si sa date le permet, sinon congèle-le et décongèle-le au frigo dès vendredi soir. Repas joker (saucisses, poivron, passata) : seulement si besoin.",
    "groups": [
     {
      "name": "Viande et œufs",
@@ -2863,17 +2854,24 @@
   },
   {
    "label": "Mardi · boucher",
-   "covers": "Bœuf et œufs",
-   "note": "Bœuf de mardi soir et mercredi soir.",
+   "covers": "Bœuf, œufs et buns",
+   "note": "Le bœuf de la semaine, pour mardi soir, et les buns du mercredi midi.",
    "groups": [
     {
      "name": "Viande, poisson et frais",
      "items": [
       [
-       "Steak de bœuf",
-       600,
+       "Buns à burger",
+       240,
        "g",
-       "600 g chez le boucher : mardi soir et mercredi soir",
+       "≈ 4 buns, pour mercredi midi",
+       null
+      ],
+      [
+       "Steak de bœuf",
+       330,
+       "g",
+       "Le bœuf de la semaine, pour mardi soir",
        null
       ],
       [
@@ -2891,7 +2889,7 @@
   {
    "label": "Commande « Autres »",
    "covers": "Livrée le jeudi",
-   "note": "Placard à vérifier : huile d'olive, huile infusée à l'ail, citrons, citrons verts, herbes fraîches (persil, ciboulette, basilic, menthe, coriandre), gingembre frais, piment, curcuma, cumin, origan, thym, laurier, poivre, moutarde, levure chimique, riz pour la poudre de riz grillé, tisane menthe poivrée, sirop d'érable.",
+   "note": "Placard à vérifier : huile d'olive, huile infusée à l'ail, citrons, herbes fraîches (persil, ciboulette, aneth, basilic, menthe), gingembre frais, curcuma, cumin, paprika fumé, origan, thym, laurier, muscade, poivre, moutarde, câpres, levure chimique, tisane menthe poivrée, sirop d'érable.",
    "groups": [
     {
      "name": "Autres",
@@ -2946,6 +2944,13 @@
        null
       ],
       [
+       "Feta",
+       80,
+       "g",
+       "",
+       null
+      ],
+      [
        "Fromage blanc sans lactose",
        100,
        "g",
@@ -2953,17 +2958,10 @@
        null
       ],
       [
-       "Galettes de riz (feuilles)",
-       13,
-       "pièce",
-       "Un paquet, il en restera",
-       null
-      ],
-      [
-       "Graines de sésame",
-       10,
+       "Haricots rouges en conserve, égouttés",
+       260,
        "g",
-       "",
+       "Une boîte (≈ 250 g égouttés)",
        null
       ],
       [
@@ -2981,13 +2979,6 @@
        null
       ],
       [
-       "Nuoc-mâm",
-       30,
-       "ml",
-       "Une bouteille, elle dure des mois",
-       null
-      ],
-      [
        "Pain au levain",
        420,
        "g",
@@ -3002,29 +2993,43 @@
        null
       ],
       [
+       "Passata",
+       240,
+       "g",
+       "Une petite bouteille",
+       null
+      ],
+      [
+       "Pois chiches en conserve, égouttés",
+       250,
+       "g",
+       "Une petite boîte (≈ 250 g égouttés)",
+       null
+      ],
+      [
        "Pâtes complètes",
-       200,
+       390,
        "g",
        "",
        null
       ],
       [
        "Quinoa",
-       240,
+       120,
        "g",
        "",
        null
       ],
       [
        "Riz basmati",
-       360,
+       240,
        "g",
        "",
        null
       ],
       [
        "Sauce soja",
-       40,
+       20,
        "ml",
        "",
        null
@@ -3040,19 +3045,19 @@
        "Tofu ferme",
        500,
        "g",
-       "Un bloc de 500 g : 300 g jeudi midi, le reste se congèle",
+       "Un bloc de 500 g : chili de mercredi soir et bowl de jeudi midi",
        null
       ],
       [
        "Yaourt grec",
-       90,
+       280,
        "g",
-       "Remplace la béchamel du croque",
+       "Croque, buns et chili",
        null
       ],
       [
        "Yaourt sans lactose",
-       950,
+       910,
        "g",
        "Introuvable ? Yaourt grec + comprimé de lactase",
        null
@@ -3083,22 +3088,27 @@
        ]
       },
       {
-       "label": "Accompagnements pour 3 repas · rôtis 35 à 40 min à 200 °C",
+       "label": "Plaque d'accompagnements · 35 à 40 min à 200 °C",
        "items": [
         [
          "Pommes de terre",
          "620 g",
-         ""
+         "Pour dimanche midi et mardi soir"
         ],
         [
          "Carottes",
          "320 g",
-         ""
+         "Pour dimanche midi et mardi soir"
         ],
         [
          "Patate douce",
-         "500 g",
-         ""
+         "150 g",
+         "Pour dimanche midi et mardi soir"
+        ],
+        [
+         "Céleri-rave",
+         "240 g",
+         "Pour dimanche midi et mardi soir"
         ]
        ]
       },
@@ -3123,31 +3133,16 @@
        ]
       },
       {
-       "label": "Rouleaux de printemps pour lundi midi",
+       "label": "Salade de pâtes pour lundi midi",
        "items": [
         [
-         "Carottes",
-         "130 g",
+         "Pâtes complètes",
+         "190 g",
          ""
         ],
         [
-         "Concombre",
-         "130 g",
-         ""
-        ],
-        [
-         "Galettes de riz (feuilles)",
-         "13",
-         ""
-        ],
-        [
-         "Riz basmati",
-         "120 g",
-         ""
-        ],
-        [
-         "Saumon fumé",
-         "100 g",
+         "Courgettes",
+         "150 g",
          ""
         ],
         [
@@ -3180,59 +3175,64 @@
      ],
      "steps": [
       "Four à 190 °C : le poulet entre en premier (1 h 45).",
-      "Pendant ce temps : riz des rouleaux, œufs durs, patates douces de la pizza cuites et écrasées, accompagnements épluchés et coupés.",
+      "Pendant ce temps : pâtes de la salade, courgettes poêlées, œufs durs, patate douce de la pizza cuite et écrasée, accompagnements épluchés et coupés.",
       "Les 40 dernières minutes : plaque d'accompagnements sous le poulet.",
       "Poulet sorti : four à 200 °C, pâte à pizza précuite 15 min.",
-      "Rouleaux montés avant le repas de midi, rangés sous un torchon humide. Accompagnements refroidis et rangés en boîtes."
+      "Tout refroidi et rangé en boîtes : poulet, accompagnements de mardi, base de la salade de pâtes."
      ]
     },
     {
      "name": "Mercredi",
-     "when": "Pour mercredi et jeudi midi (le bœuf est acheté mardi)",
+     "when": "Pour mercredi et jeudi midi",
      "groups": [
       {
-       "label": "Accompagnements pour 3 repas · rôtis 35 à 40 min à 200 °C",
+       "label": "Plaque · 30 à 35 min à 210 °C",
        "items": [
         [
-         "Pommes de terre",
-         "310 g",
-         ""
+         "Patate douce",
+         "380 g",
+         "Frites de patate douce pour ce midi, carottes et patates douces pour le bowl de jeudi"
         ],
         [
          "Carottes",
-         "480 g",
-         ""
-        ],
-        [
-         "Patate douce",
-         "300 g",
-         ""
+         "160 g",
+         "Frites de patate douce pour ce midi, carottes et patates douces pour le bowl de jeudi"
         ]
        ]
       },
       {
-       "label": "Légumes verts, cuits le jour même",
+       "label": "Légumes verts et légumes du chili",
        "items": [
         [
-         "Mer. midi · courgettes",
-         "190 g",
+         "Mer. soir · courgettes",
+         "80 g",
          "Poêlées 6 min"
-        ],
-        [
-         "Mer. soir · haricots verts",
-         "240 g",
-         "8 min à la vapeur. Pas d'haricots verts ? Même poids de courgettes (65 g maximum pour toi) ou de carottes."
         ],
         [
          "Jeu. midi · courgettes",
          "190 g",
          "Poêlées 6 min"
+        ],
+        [
+         "Carottes",
+         "130 g",
+         "Pour le chili"
+        ],
+        [
+         "Poivron rouge",
+         "80 g",
+         "Pour le chili"
         ]
        ]
       },
       {
-       "label": "Féculents",
+       "label": "Féculents et légumineuses",
        "items": [
+        [
+         "Haricots rouges en conserve, égouttés",
+         "260 g",
+         ""
+        ],
         [
          "Riz basmati",
          "120 g",
@@ -3246,24 +3246,39 @@
        ]
       },
       {
+       "label": "Tofu (un bloc de 500 g)",
+       "items": [
+        [
+         "Tofu ferme",
+         "200 g",
+         "Émietté dans le chili"
+        ],
+        [
+         "Tofu ferme",
+         "300 g",
+         "En cubes, pour le bowl de jeudi"
+        ]
+       ]
+      },
+      {
        "label": "Crudités à couper au moment",
        "items": [
         [
-         "Concombre",
-         "290 g",
+         "Tomates",
+         "140 g",
          ""
         ],
         [
-         "Oignon nouveau (vert seulement)",
-         "20 g",
+         "Concombre",
+         "210 g",
          ""
         ]
        ]
       }
      ],
      "steps": [
-      "Plaque d'accompagnements au four, riz et quinoa en même temps : 40 min en tout.",
-      "Le second steak a été cuit mardi soir, ou se saisit 3 min ce soir.",
+      "Plaque au four, riz et quinoa en même temps : 35 min en tout.",
+      "Le chili cuit le soir en 25 min, dans une seule casserole.",
       "Jeudi midi : tofu doré 8 min avec les courgettes, edamame 4 min."
      ]
     }
@@ -3288,22 +3303,37 @@
        ]
       },
       {
-       "label": "Accompagnements pour 3 repas · rôtis 35 à 40 min à 200 °C",
+       "label": "Plaque d'accompagnements · 35 à 40 min à 200 °C",
        "items": [
         [
          "Pommes de terre",
-         "620 g",
-         ""
+         "310 g",
+         "Pour vendredi midi"
         ],
         [
          "Carottes",
-         "480 g",
-         ""
+         "160 g",
+         "Pour vendredi midi"
         ],
         [
          "Patate douce",
-         "450 g",
-         ""
+         "150 g",
+         "Pour vendredi midi"
+        ]
+       ]
+      },
+      {
+       "label": "Purée de samedi soir · 20 min à l'eau",
+       "items": [
+        [
+         "Céleri-rave",
+         "240 g",
+         "Écrasés avec un filet d'huile d'olive et de la muscade"
+        ],
+        [
+         "Pommes de terre",
+         "310 g",
+         "Écrasés avec un filet d'huile d'olive et de la muscade"
         ]
        ]
       },
@@ -3321,14 +3351,34 @@
          "Poêlées 6 min"
         ],
         [
-         "Sam. midi · brocoli",
-         "1 tête",
-         "Les têtes, 6 min à la vapeur. Pas de brocoli ? Pak choi (4 min à la poêle) ou épinards frais, même poids."
-        ],
-        [
          "Sam. soir · courgettes",
          "190 g",
          "Poêlées 6 min"
+        ]
+       ]
+      },
+      {
+       "label": "Salade de pois chiches de samedi midi, à couper au moment",
+       "items": [
+        [
+         "Pois chiches en conserve, égouttés",
+         "250 g",
+         ""
+        ],
+        [
+         "Feta",
+         "80 g",
+         ""
+        ],
+        [
+         "Concombre",
+         "160 g",
+         ""
+        ],
+        [
+         "Tomates",
+         "220 g",
+         ""
         ]
        ]
       },
@@ -3351,29 +3401,14 @@
          ""
         ]
        ]
-      },
-      {
-       "label": "À la minute",
-       "items": [
-        [
-         "Pâtes complètes",
-         "200 g",
-         ""
-        ],
-        [
-         "Quinoa",
-         "120 g",
-         ""
-        ]
-       ]
       }
      ],
      "steps": [
       "La rouelle part au four dès le retour des courses (2 h 30 à 160 °C).",
-      "Pendant ce temps : accompagnements épluchés et coupés.",
+      "Pendant ce temps : accompagnements épluchés et coupés, purée de céleri-rave et pommes de terre.",
       "Rouelle sortie et couverte : four à 200 °C, plaque d'accompagnements 35 à 40 min, avec tes frites de patate douce et ta tatin.",
-      "Rouelle désossée et partagée : vendredi midi, vendredi soir en dés, samedi midi, samedi soir.",
-      "Chaque jour : le légume vert du repas, et les pâtes ou le quinoa en 12 min."
+      "Rouelle désossée et partagée : vendredi midi, vendredi soir en dés, samedi midi effilochée, samedi soir.",
+      "Vendredi soir : carbonara en 15 min. Samedi midi : salade de pois chiches, rien à cuire."
      ]
     }
    ]
