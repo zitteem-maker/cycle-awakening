@@ -902,7 +902,7 @@
    "day": "Jeudi",
    "moment": "Soir",
    "title": "Repas plaisir : burger commandé pour eux, mini tatin et frites de patate douce pour toi",
-   "method": "Batch du jeudi soir : la rouelle part au four pendant que le burger arrive, puis la plaque d'accompagnements et la purée de samedi (voir vendredi midi). Ta mini tatin, dans un moule à tartelette de 12 cm. Pâte : 40 g de farine de sarrasin, 1 c. à soupe d'œuf battu, 1 c. à café d'huile d'olive, environ 20 ml d'eau, sel. Au fond du moule huilé : courgette en tranches fines, rouelle en petits dés, tomate coupée, parmesan, origan. Couvre de pâte, 25 min à 190 °C, puis retourne. Frites : 75 g de patate douce en bâtonnets, 1 c. à café d'huile, 20 min à 220 °C sur la même plaque.",
+   "method": "Batch du jeudi soir : la rouelle part au four pendant que le burger arrive, puis la plaque d'accompagnements et la purée de samedi (voir vendredi midi). Ta mini tatin, dans un moule à tartelette de 12 cm. Pâte : 40 g de farine de sarrasin, 1 c. à soupe d'œuf battu, 1 c. à café d'huile d'olive, environ 20 ml d'eau, sel. Au fond du moule huilé : carotte en tranches très fines, rouelle en petits dés, tomate coupée, parmesan, origan. Couvre de pâte, 25 min à 190 °C, puis retourne. Frites : 75 g de patate douce en bâtonnets, 1 c. à café d'huile, 20 min à 220 °C sur la même plaque.",
    "items": [
     {
      "item": "Farine de sarrasin",
@@ -929,7 +929,7 @@
      "unit": "g"
     },
     {
-     "item": "Courgettes",
+     "item": "Carottes",
      "toi": 65,
      "vous": 0,
      "fils": 0,
@@ -959,8 +959,8 @@
    "courseLabel": "Jeudi",
    "day": "Vendredi",
    "moment": "Midi",
-   "title": "Rouelle de porc confite (1/4), pommes de terre, carottes et patates douces rôties, haricots verts",
-   "method": "Batch du jeudi soir : rouelle dans un plat couvert avec 200 ml d'eau, thym, laurier et 1 c. à soupe d'huile infusée à l'ail, 2 h 30 à 160 °C. Sors-la, laisse-la reposer couverte, monte le four à 200 °C et rôtis la plaque d'accompagnements 35 à 40 min (pommes de terre, carottes, patates douces). En même temps, la purée céleri-rave et pommes de terre de samedi soir. Retire l'os et partage la viande en quatre boîtes : vendredi midi, vendredi soir (en dés), samedi midi (effilochée) et samedi soir. Vendredi : 15 min au four, haricots verts 8 min à la vapeur.",
+   "title": "Rouelle de porc confite (1/4), légumes rôtis (pommes de terre, patate douce, carottes, panais, céleri), haricots verts",
+   "method": "Batch du jeudi soir : rouelle dans un plat couvert avec 200 ml d'eau, thym, laurier et 1 c. à soupe d'huile infusée à l'ail, 2 h 30 à 160 °C. Sors-la, laisse-la reposer couverte, monte le four à 200 °C et rôtis la plaque d'accompagnements 35 à 40 min (pommes de terre, patates douces, carottes, panais et céleri-rave). En même temps, la purée céleri-rave et pommes de terre de samedi soir. Retire l'os et partage la viande en quatre boîtes : vendredi midi, vendredi soir (en dés), samedi midi (effilochée) et samedi soir. Vendredi : 15 min au four, haricots verts 8 min à la vapeur.",
    "items": [
     {
      "item": "Rouelle de porc (≈ 2 kg avec os)",
@@ -987,18 +987,34 @@
      "unit": "g"
     },
     {
-     "item": "Carottes",
-     "toi": 175,
+     "item": "Patate douce",
+     "toi": 65,
      "vous": 60,
      "fils": 40,
      "plat": 0,
      "unit": "g"
     },
     {
-     "item": "Patate douce",
-     "toi": 65,
+     "item": "Carottes",
+     "toi": 100,
      "vous": 60,
      "fils": 40,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
+     "item": "Panais",
+     "toi": 60,
+     "vous": 60,
+     "fils": 40,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
+     "item": "Céleri-rave",
+     "toi": 50,
+     "vous": 50,
+     "fils": 30,
      "plat": 0,
      "unit": "g"
     },
@@ -1017,8 +1033,8 @@
    "courseLabel": "Jeudi",
    "day": "Vendredi",
    "moment": "Soir",
-   "title": "Pâtes complètes carbonara à la rouelle, courgettes et épinards",
-   "method": "15 min. Rouelle en petits dés, dorée à sec comme des lardons, avec les courgettes en demi-rondelles, poêlées 6 min. 1 œuf entier + 1 jaune par personne et le parmesan, battus, mélangés hors du feu aux pâtes avec un peu d'eau de cuisson, poivre, sans crème. Pour toi : une poignée d'épinards tombés dans la poêle, et des carottes de la plaque à côté, pour arriver à 250 g de légumes.",
+   "title": "Pâtes complètes carbonara à la rouelle et aux rubans de courgette",
+   "method": "15 min. Rouelle en petits dés, dorée à sec comme des lardons, avec les courgettes taillées en rubans à l'éplucheur, poêlées 3 min pour qu'elles restent un peu croquantes. 1 œuf entier + 1 jaune par personne et le parmesan, battus, mélangés hors du feu aux pâtes avec un peu d'eau de cuisson, poivre, sans crème. Pour toi : 75 g de courgette (au-delà, elle peut faire gonfler), et des carottes et du panais de la plaque à côté.",
    "items": [
     {
      "item": "Pâtes complètes",
@@ -1054,23 +1070,23 @@
     },
     {
      "item": "Courgettes",
-     "toi": 60,
-     "vous": 80,
-     "fils": 50,
+     "toi": 75,
+     "vous": 150,
+     "fils": 80,
      "plat": 0,
      "unit": "g"
     },
     {
-     "item": "Épinards frais",
-     "toi": 75,
+     "item": "Carottes",
+     "toi": 100,
      "vous": 0,
      "fils": 0,
      "plat": 0,
      "unit": "g"
     },
     {
-     "item": "Carottes",
-     "toi": 115,
+     "item": "Panais",
+     "toi": 60,
      "vous": 0,
      "fils": 0,
      "plat": 0,
@@ -1141,8 +1157,8 @@
    "courseLabel": "Jeudi",
    "day": "Samedi",
    "moment": "Soir",
-   "title": "Rouelle (4/4), purée céleri-rave et pommes de terre, courgettes poêlées",
-   "method": "Purée faite jeudi (batch) : céleri-rave et pommes de terre en cubes, 20 min à l'eau salée, écrasés avec 1 c. à soupe d'huile d'olive ou une noisette de beurre, et de la muscade. Ce soir : purée et rouelle réchauffées, courgettes poêlées 6 min, et tes carottes rôties jeudi.",
+   "title": "Rouelle (4/4), purée de légumes : céleri-rave, pommes de terre, carottes et panais",
+   "method": "Purée faite jeudi (batch) : céleri-rave, pommes de terre, carottes et panais en cubes, 20 min à l'eau salée, écrasés avec 1 c. à soupe d'huile d'olive ou une noisette de beurre, et de la muscade. Ce soir : purée et rouelle réchauffées.",
    "items": [
     {
      "item": "Rouelle de porc (cuite, sans os)",
@@ -1169,18 +1185,18 @@
      "unit": "g"
     },
     {
-     "item": "Courgettes",
-     "toi": 60,
-     "vous": 80,
-     "fils": 50,
+     "item": "Carottes",
+     "toi": 100,
+     "vous": 60,
+     "fils": 40,
      "plat": 0,
      "unit": "g"
     },
     {
-     "item": "Carottes",
-     "toi": 115,
-     "vous": 0,
-     "fils": 0,
+     "item": "Panais",
+     "toi": 60,
+     "vous": 60,
+     "fils": 40,
      "plat": 0,
      "unit": "g"
     }
@@ -1249,8 +1265,8 @@
    "courseLabel": "Jeudi, poulet le samedi",
    "day": "Dimanche",
    "moment": "Midi",
-   "title": "Poulet rôti, pommes de terre, carottes et patates douces rôties, haricots verts",
-   "method": "Batch du dimanche, pour lundi, mardi et mercredi : poulet 1 h 45 à 190 °C. Sur la plaque d'accompagnements, 35 à 40 min : pommes de terre, carottes et patates douces pour ce midi, et pommes de terre, carottes et céleri-rave en bâtonnets pour mardi soir. Haricots verts du jour, 8 min à la vapeur. Pendant la cuisson : pâtes, courgettes et œufs durs de la salade de lundi, pâte à pizza du soir. Effiloche le poulet une fois tiède et range-le en boîtes : lundi soir et mercredi midi. Poids du poulet en cuit, sans peau.",
+   "title": "Poulet rôti, légumes rôtis (pommes de terre, patate douce, carottes, panais, céleri), haricots verts",
+   "method": "Batch du dimanche, pour lundi, mardi et mercredi : poulet 1 h 45 à 190 °C. Sur la plaque d'accompagnements, 35 à 40 min : pommes de terre, patates douces, carottes, panais et céleri-rave pour ce midi, lundi (salade de pâtes et ton assiette du soir) et mardi soir. Haricots verts du jour, 8 min à la vapeur. Pendant la cuisson : pâtes et œufs durs de la salade de lundi, pâte à pizza du soir. Effiloche le poulet une fois tiède et range-le en boîtes : lundi soir et mercredi midi. Poids du poulet en cuit, sans peau.",
    "items": [
     {
      "item": "Poulet entier (≈ 2,4 kg)",
@@ -1277,18 +1293,34 @@
      "unit": "g"
     },
     {
-     "item": "Carottes",
-     "toi": 175,
+     "item": "Patate douce",
+     "toi": 65,
      "vous": 60,
      "fils": 40,
      "plat": 0,
      "unit": "g"
     },
     {
-     "item": "Patate douce",
-     "toi": 65,
+     "item": "Carottes",
+     "toi": 100,
      "vous": 60,
      "fils": 40,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
+     "item": "Panais",
+     "toi": 60,
+     "vous": 60,
+     "fils": 40,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
+     "item": "Céleri-rave",
+     "toi": 50,
+     "vous": 50,
+     "fils": 30,
      "plat": 0,
      "unit": "g"
     },
@@ -1308,7 +1340,7 @@
    "day": "Dimanche",
    "moment": "Soir",
    "title": "Pizza express à la patate douce, saumon fumé, mozzarella et burrata",
-   "method": "Pâte sans levure : écrase la patate douce cuite, ajoute les farines d'avoine et de riz, 1 œuf, 8 g de levure chimique, sel et origan. Étale sur 1 cm sur une plaque avec papier cuisson, 15 min à 200 °C. Étale le fromage blanc citronné, les courgettes en fines lamelles et la mozzarella râpée, 10 min à 200 °C. À la sortie : burrata déchirée, saumon fumé, poivre, quelques feuilles de basilic. Rien à côté.",
+   "method": "Pâte sans levure : écrase la patate douce cuite, ajoute les farines d'avoine et de riz, 1 œuf, 8 g de levure chimique, sel et origan. Étale sur 1 cm sur une plaque avec papier cuisson, 15 min à 200 °C. Étale le fromage blanc citronné et la mozzarella râpée, 10 min à 200 °C. À la sortie : burrata déchirée, saumon fumé, poivre, quelques feuilles de basilic. Rien à côté.",
    "items": [
     {
      "item": "Patate douce",
@@ -1373,14 +1405,6 @@
      "fils": 20,
      "plat": 0,
      "unit": "g"
-    },
-    {
-     "item": "Courgettes",
-     "toi": 50,
-     "vous": 50,
-     "fils": 40,
-     "plat": 0,
-     "unit": "g"
     }
    ]
   },
@@ -1389,8 +1413,8 @@
    "courseLabel": "Jeudi",
    "day": "Lundi",
    "moment": "Midi",
-   "title": "Salade de pâtes au saumon fumé, œufs durs, concombre, tomates et courgettes, sauce yaourt-aneth",
-   "method": "Préparée dimanche (batch) : pâtes cuites, rincées à l'eau froide et arrosées d'un filet d'huile d'olive ; courgettes poêlées 6 min et refroidies ; œufs durs 10 min. Lundi : ajoute le concombre et les tomates en dés, le saumon en lanières, les œufs en quartiers. Sauce : yaourt, citron, aneth ou ciboulette, 1 c. à café de câpres, sel, poivre.",
+   "title": "Salade de pâtes au saumon fumé, œufs durs, carottes rôties, concombre et tomates, sauce yaourt-aneth",
+   "method": "Préparée dimanche (batch) : pâtes cuites, rincées à l'eau froide et arrosées d'un filet d'huile d'olive ; carottes rôties sur la plaque, refroidies ; œufs durs 10 min. Lundi : ajoute le concombre et les tomates en dés, le saumon en lanières, les œufs en quartiers. Sauce : yaourt, citron, aneth ou ciboulette, 1 c. à café de câpres, sel, poivre.",
    "items": [
     {
      "item": "Pâtes complètes",
@@ -1441,18 +1465,10 @@
      "unit": "g"
     },
     {
-     "item": "Courgettes",
-     "toi": 50,
+     "item": "Carottes",
+     "toi": 140,
      "vous": 60,
      "fils": 40,
-     "plat": 0,
-     "unit": "g"
-    },
-    {
-     "item": "Carottes",
-     "toi": 90,
-     "vous": 0,
-     "fils": 0,
      "plat": 0,
      "unit": "g"
     }
@@ -1464,7 +1480,7 @@
    "day": "Lundi",
    "moment": "Soir",
    "title": "Poulet yaourt-curcuma-gingembre, riz, brocoli",
-   "method": "Rien à cuisiner sauf le riz (12 min) : poulet effiloché réchauffé dans le yaourt au curcuma et au gingembre, brocoli 6 min à la vapeur (les têtes). Pour toi, des carottes rôties dimanche en plus.",
+   "method": "Rien à cuisiner sauf le riz (12 min) : poulet effiloché réchauffé dans le yaourt au curcuma et au gingembre, brocoli 6 min à la vapeur (les têtes). Pour toi, des carottes et du panais rôtis dimanche en plus.",
    "items": [
     {
      "item": "Poulet rôti (cuit, sans peau)",
@@ -1500,7 +1516,15 @@
     },
     {
      "item": "Carottes",
-     "toi": 175,
+     "toi": 100,
+     "vous": 0,
+     "fils": 0,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
+     "item": "Panais",
+     "toi": 60,
      "vous": 0,
      "fils": 0,
      "plat": 0,
@@ -1622,7 +1646,7 @@
    "day": "Mercredi",
    "moment": "Midi",
    "title": "Bun au poulet effiloché, sauce yaourt-moutarde, tomates et concombre, frites de patate douce",
-   "method": "Batch du mercredi : frites de patate douce pour ce midi, plaque de carottes et patates douces pour demain midi, 30 à 35 min à 210 °C ; le riz de ce soir et le quinoa de demain cuisent en même temps. Le dernier poulet de dimanche, réchauffé à la poêle avec un peu de paprika fumé. Buns toastés, sauce yaourt grec, moutarde et citron, tomates et concombre en tranches. Pour toi : un bun, et des carottes de la plaque à côté.",
+   "method": "Batch du mercredi : frites de patate douce pour ce midi, plaque de carottes et panais pour ton assiette et pour demain midi, 30 à 35 min à 210 °C ; le riz de ce soir et le quinoa de demain cuisent en même temps. Le dernier poulet de dimanche, réchauffé à la poêle avec un peu de paprika fumé. Buns toastés, sauce yaourt grec, moutarde et citron, tomates et concombre en tranches. Pour toi : un bun, et des carottes et du panais de la plaque à côté.",
    "items": [
     {
      "item": "Buns à burger",
@@ -1674,7 +1698,15 @@
     },
     {
      "item": "Carottes",
-     "toi": 170,
+     "toi": 100,
+     "vous": 0,
+     "fils": 0,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
+     "item": "Panais",
+     "toi": 60,
      "vous": 0,
      "fils": 0,
      "plat": 0,
@@ -1688,7 +1720,7 @@
    "day": "Mercredi",
    "moment": "Soir",
    "title": "Chili de haricots rouges et tofu, riz, yaourt",
-   "method": "25 min, une seule casserole. Fais revenir le tofu émietté (300 g du bloc ; congèle le reste pour la semaine suivante) 5 min dans 1 c. à soupe d'huile infusée à l'ail, avec cumin, paprika fumé et origan. Ajoute les carottes râpées, le poivron (pour toi et Gabriel) ou les courgettes (pour Grégoire), la passata et les haricots rouges rincés. Laisse mijoter 15 min. Sers avec le riz et une cuillère de yaourt grec. Pour toi, 80 g de haricots rouges : c'est la portion qui reste digeste.",
+   "method": "25 min, une seule casserole. Fais revenir le tofu émietté (300 g du bloc ; congèle le reste pour la semaine suivante) 5 min dans 1 c. à soupe d'huile infusée à l'ail, avec cumin, paprika fumé et origan. Ajoute les carottes râpées, le poivron (pour toi et Gabriel), la passata et les haricots rouges rincés. Laisse mijoter 15 min. Sers avec le riz et une cuillère de yaourt grec. Pour toi, 80 g de haricots rouges : c'est la portion qui reste digeste.",
    "items": [
     {
      "item": "Haricots rouges en conserve, égouttés",
@@ -1733,7 +1765,7 @@
     {
      "item": "Carottes",
      "toi": 210,
-     "vous": 50,
+     "vous": 130,
      "fils": 30,
      "plat": 0,
      "unit": "g"
@@ -1745,14 +1777,6 @@
      "fils": 40,
      "plat": 0,
      "unit": "g"
-    },
-    {
-     "item": "Courgettes",
-     "toi": 0,
-     "vous": 80,
-     "fils": 0,
-     "plat": 0,
-     "unit": "g"
     }
    ]
   },
@@ -1761,8 +1785,8 @@
    "courseLabel": "Mardi",
    "day": "Jeudi",
    "moment": "Midi",
-   "title": "Repas paresseux : tartines de maquereau, yaourt grec au citron, carottes rôties, courgettes et concombre",
-   "method": "Le repas du jour des courses, sans rien à préparer. Pain au levain grillé, maquereau en boîte égoutté et écrasé à la fourchette avec un peu de yaourt grec, de citron, de moutarde et de poivre. À côté : carottes de la plaque de mercredi, courgettes poêlées 6 min, concombre en rondelles. Pour toi : environ ¼ de baguette ou 2 tranches de pain.",
+   "title": "Repas paresseux : tartines de maquereau, yaourt grec au citron, carottes et panais rôtis, concombre",
+   "method": "Le repas du jour des courses, sans rien à préparer. Pain au levain grillé, maquereau en boîte égoutté et écrasé à la fourchette avec un peu de yaourt grec, de citron, de moutarde et de poivre. À côté : carottes et panais de la plaque de mercredi, concombre en rondelles. Pour toi : environ ¼ de baguette ou 2 tranches de pain.",
    "items": [
     {
      "item": "Pain au levain",
@@ -1790,17 +1814,17 @@
     },
     {
      "item": "Carottes",
-     "toi": 140,
+     "toi": 100,
      "vous": 60,
      "fils": 40,
      "plat": 0,
      "unit": "g"
     },
     {
-     "item": "Courgettes",
+     "item": "Panais",
      "toi": 60,
-     "vous": 80,
-     "fils": 50,
+     "vous": 60,
+     "fils": 40,
      "plat": 0,
      "unit": "g"
     },
@@ -2715,16 +2739,16 @@
       ],
       [
        "Carottes",
-       2060,
+       2080,
        "g",
        "",
        null
       ],
       [
        "Céleri-rave",
-       470,
+       730,
        "g",
-       "Un céleri-rave moyen suffit, il en restera : purée de samedi et bâtonnets rôtis de mardi",
+       "Un céleri-rave moyen (≈ 700 g à 1 kg) : légumes rôtis, purée de samedi et steak de mardi",
        null
       ],
       [
@@ -2743,23 +2767,16 @@
       ],
       [
        "Courgettes",
-       1000,
+       300,
        "g",
-       "",
-       null
-      ],
-      [
-       "Épinards frais",
-       80,
-       "g",
-       "Pour ta carbonara de vendredi",
+       "Seulement pour la carbonara de vendredi, en rubans",
        null
       ],
       [
        "Haricots verts",
        700,
        "g",
-       "Pas d'haricots verts ? Même poids de courgettes (65 g maximum pour toi) ou de carottes",
+       "Pas d'haricots verts ? Même poids de carottes ou de panais",
        null
       ],
       [
@@ -2774,6 +2791,13 @@
        7,
        "pièce",
        "",
+       null
+      ],
+      [
+       "Panais",
+       820,
+       "g",
+       "Dans les légumes rôtis et la purée",
        null
       ],
       [
@@ -3004,13 +3028,6 @@
        null
       ],
       [
-       "Galettes de riz",
-       1,
-       "pièce",
-       "Un paquet, en-cas",
-       null
-      ],
-      [
        "Haricots rouges en conserve, égouttés",
        260,
        "g",
@@ -3077,7 +3094,7 @@
        "Purée de cacahuète",
        1,
        "pièce",
-       "Un petit pot s'il n'en reste plus, 1 c. à café avec la galette",
+       "Un petit pot s'il n'en reste plus, 1 c. à café avec ½ banane",
        null
       ],
       [
@@ -3153,22 +3170,27 @@
         [
          "Pommes de terre",
          "680 g",
-         "Pour dimanche midi, lundi soir (tes carottes) et mardi soir"
-        ],
-        [
-         "Carottes",
-         "650 g",
-         "Pour dimanche midi, lundi soir (tes carottes) et mardi soir"
+         "Pour dimanche midi, la salade de lundi, ton assiette de lundi soir et mardi soir"
         ],
         [
          "Patate douce",
          "160 g",
-         "Pour dimanche midi, lundi soir (tes carottes) et mardi soir"
+         "Pour dimanche midi, la salade de lundi, ton assiette de lundi soir et mardi soir"
+        ],
+        [
+         "Carottes",
+         "740 g",
+         "Pour dimanche midi, la salade de lundi, ton assiette de lundi soir et mardi soir"
+        ],
+        [
+         "Panais",
+         "220 g",
+         "Pour dimanche midi, la salade de lundi, ton assiette de lundi soir et mardi soir"
         ],
         [
          "Céleri-rave",
-         "240 g",
-         "Pour dimanche midi, lundi soir (tes carottes) et mardi soir"
+         "360 g",
+         "Pour dimanche midi, la salade de lundi, ton assiette de lundi soir et mardi soir"
         ]
        ]
       },
@@ -3178,7 +3200,7 @@
         [
          "Dim. midi · haricots verts",
          "240 g",
-         "8 min à la vapeur. Pas d'haricots verts ? Même poids de courgettes (65 g maximum pour toi) ou de carottes."
+         "8 min à la vapeur. Pas d'haricots verts ? Même poids de carottes ou de panais."
         ],
         [
          "Lun. soir · brocoli",
@@ -3188,7 +3210,7 @@
         [
          "Mar. soir · haricots verts",
          "240 g",
-         "8 min à la vapeur. Pas d'haricots verts ? Même poids de courgettes (65 g maximum pour toi) ou de carottes."
+         "8 min à la vapeur. Pas d'haricots verts ? Même poids de carottes ou de panais."
         ]
        ]
       },
@@ -3198,11 +3220,6 @@
         [
          "Pâtes complètes",
          "220 g",
-         ""
-        ],
-        [
-         "Courgettes",
-         "150 g",
          ""
         ],
         [
@@ -3221,11 +3238,6 @@
          ""
         ],
         [
-         "Courgettes",
-         "140 g",
-         ""
-        ],
-        [
          "Pâte",
          "1 plaque",
          "Patate douce, farines d'avoine et de riz, 1 œuf, levure chimique"
@@ -3235,7 +3247,7 @@
      ],
      "steps": [
       "Four à 190 °C : le poulet entre en premier (1 h 45).",
-      "Pendant ce temps : pâtes de la salade, courgettes poêlées, œufs durs, patate douce de la pizza cuite et écrasée, accompagnements épluchés et coupés.",
+      "Pendant ce temps : pâtes de la salade, œufs durs, patate douce de la pizza cuite et écrasée, accompagnements épluchés et coupés.",
       "Les 40 dernières minutes : plaque d'accompagnements sous le poulet.",
       "Poulet sorti : four à 200 °C, pâte à pizza précuite 15 min.",
       "Tout refroidi et rangé en boîtes : poulet, accompagnements de mardi, base de la salade de pâtes."
@@ -3251,37 +3263,32 @@
         [
          "Patate douce",
          "240 g",
-         "Frites de patate douce et carottes pour ce midi, et pour le repas de jeudi midi"
+         "Frites de patate douce pour ce midi, carottes et panais pour ton assiette et pour jeudi midi"
         ],
         [
          "Carottes",
-         "410 g",
-         "Frites de patate douce et carottes pour ce midi, et pour le repas de jeudi midi"
+         "300 g",
+         "Frites de patate douce pour ce midi, carottes et panais pour ton assiette et pour jeudi midi"
+        ],
+        [
+         "Panais",
+         "220 g",
+         "Frites de patate douce pour ce midi, carottes et panais pour ton assiette et pour jeudi midi"
         ]
        ]
       },
       {
-       "label": "Légumes verts et légumes du chili",
+       "label": "Légumes du chili",
        "items": [
         [
-         "Mer. soir · courgettes",
-         "80 g",
-         "Poêlées 6 min"
-        ],
-        [
-         "Jeu. midi · courgettes",
-         "190 g",
-         "Poêlées 6 min"
-        ],
-        [
          "Carottes",
-         "290 g",
-         "Pour le chili"
+         "370 g",
+         "Carottes râpées et poivron, cuits dans le chili"
         ],
         [
          "Poivron rouge",
          "80 g",
-         "Pour le chili"
+         "Carottes râpées et poivron, cuits dans le chili"
         ]
        ]
       },
@@ -3306,7 +3313,7 @@
         [
          "Tofu ferme",
          "300 g",
-         "Émietté dans le chili"
+         "Émietté dans le chili ; le reste du bloc au congélateur"
         ]
        ]
       },
@@ -3327,9 +3334,9 @@
       }
      ],
      "steps": [
-      "Plaque au four, riz et quinoa en même temps : 35 min en tout.",
+      "Plaque au four et riz en même temps : 35 min en tout.",
       "Le chili cuit le soir en 25 min, dans une seule casserole.",
-      "Jeudi midi : tofu doré 8 min avec les courgettes, edamame 4 min."
+      "Jeudi midi : tartines de maquereau, rien à cuire."
      ]
     }
    ]
@@ -3358,22 +3365,32 @@
         [
          "Pommes de terre",
          "340 g",
-         "Pour vendredi midi, et tes carottes de vendredi soir et samedi soir"
-        ],
-        [
-         "Carottes",
-         "500 g",
-         "Pour vendredi midi, et tes carottes de vendredi soir et samedi soir"
+         "Pour vendredi midi, et tes légumes de vendredi soir"
         ],
         [
          "Patate douce",
          "160 g",
-         "Pour vendredi midi, et tes carottes de vendredi soir et samedi soir"
+         "Pour vendredi midi, et tes légumes de vendredi soir"
+        ],
+        [
+         "Carottes",
+         "300 g",
+         "Pour vendredi midi, et tes légumes de vendredi soir"
+        ],
+        [
+         "Panais",
+         "220 g",
+         "Pour vendredi midi, et tes légumes de vendredi soir"
+        ],
+        [
+         "Céleri-rave",
+         "130 g",
+         "Pour vendredi midi, et tes légumes de vendredi soir"
         ]
        ]
       },
       {
-       "label": "Purée de samedi soir · 20 min à l'eau",
+       "label": "Purée de légumes de samedi soir · 20 min à l'eau",
        "items": [
         [
          "Céleri-rave",
@@ -3384,6 +3401,16 @@
          "Pommes de terre",
          "380 g",
          "Écrasés avec un filet d'huile d'olive et de la muscade"
+        ],
+        [
+         "Carottes",
+         "200 g",
+         "Écrasés avec un filet d'huile d'olive et de la muscade"
+        ],
+        [
+         "Panais",
+         "160 g",
+         "Écrasés avec un filet d'huile d'olive et de la muscade"
         ]
        ]
       },
@@ -3393,16 +3420,11 @@
         [
          "Ven. midi · haricots verts",
          "240 g",
-         "8 min à la vapeur. Pas d'haricots verts ? Même poids de courgettes (65 g maximum pour toi) ou de carottes."
+         "8 min à la vapeur. Pas d'haricots verts ? Même poids de carottes ou de panais."
         ],
         [
          "Ven. soir · courgettes",
-         "190 g",
-         "Poêlées 6 min"
-        ],
-        [
-         "Sam. soir · courgettes",
-         "190 g",
+         "300 g",
          "Poêlées 6 min"
         ]
        ]
@@ -3441,7 +3463,7 @@
        "label": "Ta mini tatin et tes frites, ce soir",
        "items": [
         [
-         "Courgettes",
+         "Carottes",
          "60 g",
          ""
         ],
