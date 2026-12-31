@@ -980,7 +980,7 @@
     },
     {
      "item": "Pommes de terre",
-     "toi": 80,
+     "toi": 110,
      "vous": 150,
      "fils": 80,
      "plat": 0,
@@ -988,7 +988,7 @@
     },
     {
      "item": "Carottes",
-     "toi": 60,
+     "toi": 175,
      "vous": 60,
      "fils": 40,
      "plat": 0,
@@ -996,7 +996,7 @@
     },
     {
      "item": "Patate douce",
-     "toi": 50,
+     "toi": 65,
      "vous": 60,
      "fils": 40,
      "plat": 0,
@@ -1017,12 +1017,12 @@
    "courseLabel": "Jeudi",
    "day": "Vendredi",
    "moment": "Soir",
-   "title": "Pâtes complètes carbonara à la rouelle, courgettes",
-   "method": "15 min. Rouelle en petits dés, dorée à sec comme des lardons, avec les courgettes en demi-rondelles, poêlées 6 min. Œufs et parmesan battus, mélangés hors du feu aux pâtes avec un peu d'eau de cuisson, poivre, sans crème.",
+   "title": "Pâtes complètes carbonara à la rouelle, courgettes et épinards",
+   "method": "15 min. Rouelle en petits dés, dorée à sec comme des lardons, avec les courgettes en demi-rondelles, poêlées 6 min. 1 œuf entier + 1 jaune par personne et le parmesan, battus, mélangés hors du feu aux pâtes avec un peu d'eau de cuisson, poivre, sans crème. Pour toi : une poignée d'épinards tombés dans la poêle, et des carottes de la plaque à côté, pour arriver à 250 g de légumes.",
    "items": [
     {
      "item": "Pâtes complètes",
-     "toi": 40,
+     "toi": 65,
      "vous": 100,
      "fils": 60,
      "plat": 0,
@@ -1038,7 +1038,7 @@
     },
     {
      "item": "Œufs",
-     "toi": 1,
+     "toi": 2,
      "vous": 2,
      "fils": 1,
      "plat": 0,
@@ -1046,7 +1046,7 @@
     },
     {
      "item": "Parmesan",
-     "toi": 10,
+     "toi": 20,
      "vous": 20,
      "fils": 10,
      "plat": 0,
@@ -1059,6 +1059,22 @@
      "fils": 50,
      "plat": 0,
      "unit": "g"
+    },
+    {
+     "item": "Épinards frais",
+     "toi": 75,
+     "vous": 0,
+     "fils": 0,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
+     "item": "Carottes",
+     "toi": 115,
+     "vous": 0,
+     "fils": 0,
+     "plat": 0,
+     "unit": "g"
     }
    ]
   },
@@ -1068,7 +1084,7 @@
    "day": "Samedi",
    "moment": "Midi",
    "title": "Salade de pois chiches, rouelle effilochée, concombre, tomates et feta",
-   "method": "Rien à cuire. Pois chiches rincés deux fois à l'eau froide : c'est ce qui les rend plus digestes. Rouelle effilochée, froide ou tiédie 1 min à la poêle. Concombre et tomates en dés, feta émiettée, menthe et persil, jus de citron, 1 c. à soupe d'huile d'olive, cumin, sel, poivre. Pour toi, 45 g de pois chiches : au-delà, ils risquent de te faire gonfler.",
+   "method": "Rien à cuire. Pois chiches rincés deux fois à l'eau froide : c'est ce qui les rend plus digestes. Rouelle effilochée, froide ou tiédie 1 min à la poêle. Concombre et tomates en dés, feta émiettée, carottes râpées (surtout pour toi), menthe et persil, jus de citron, 1 c. à soupe d'huile d'olive, cumin, sel, poivre. Pour toi, 45 g de pois chiches : au-delà, ils risquent de te faire gonfler.",
    "items": [
     {
      "item": "Pois chiches en conserve, égouttés",
@@ -1080,7 +1096,7 @@
     },
     {
      "item": "Rouelle de porc (cuite, sans os)",
-     "toi": 80,
+     "toi": 100,
      "vous": 120,
      "fils": 60,
      "plat": 0,
@@ -1109,6 +1125,14 @@
      "fils": 60,
      "plat": 0,
      "unit": "g"
+    },
+    {
+     "item": "Carottes",
+     "toi": 110,
+     "vous": 0,
+     "fils": 0,
+     "plat": 0,
+     "unit": "g"
     }
    ]
   },
@@ -1118,7 +1142,7 @@
    "day": "Samedi",
    "moment": "Soir",
    "title": "Rouelle (4/4), purée céleri-rave et pommes de terre, courgettes poêlées",
-   "method": "Purée faite jeudi (batch) : céleri-rave et pommes de terre en cubes, 20 min à l'eau salée, écrasés avec 1 c. à soupe d'huile d'olive ou une noisette de beurre, et de la muscade. Ce soir : purée et rouelle réchauffées, courgettes poêlées 6 min.",
+   "method": "Purée faite jeudi (batch) : céleri-rave et pommes de terre en cubes, 20 min à l'eau salée, écrasés avec 1 c. à soupe d'huile d'olive ou une noisette de beurre, et de la muscade. Ce soir : purée et rouelle réchauffées, courgettes poêlées 6 min, et tes carottes rôties jeudi.",
    "items": [
     {
      "item": "Rouelle de porc (cuite, sans os)",
@@ -1138,7 +1162,7 @@
     },
     {
      "item": "Pommes de terre",
-     "toi": 80,
+     "toi": 150,
      "vous": 150,
      "fils": 80,
      "plat": 0,
@@ -1149,6 +1173,14 @@
      "toi": 60,
      "vous": 80,
      "fils": 50,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
+     "item": "Carottes",
+     "toi": 115,
+     "vous": 0,
+     "fils": 0,
      "plat": 0,
      "unit": "g"
     }
@@ -1238,7 +1270,7 @@
     },
     {
      "item": "Pommes de terre",
-     "toi": 80,
+     "toi": 110,
      "vous": 150,
      "fils": 80,
      "plat": 0,
@@ -1246,7 +1278,7 @@
     },
     {
      "item": "Carottes",
-     "toi": 60,
+     "toi": 175,
      "vous": 60,
      "fils": 40,
      "plat": 0,
@@ -1254,7 +1286,7 @@
     },
     {
      "item": "Patate douce",
-     "toi": 50,
+     "toi": 65,
      "vous": 60,
      "fils": 40,
      "plat": 0,
@@ -1336,7 +1368,7 @@
     },
     {
      "item": "Saumon fumé",
-     "toi": 40,
+     "toi": 50,
      "vous": 40,
      "fils": 20,
      "plat": 0,
@@ -1362,7 +1394,7 @@
    "items": [
     {
      "item": "Pâtes complètes",
-     "toi": 40,
+     "toi": 65,
      "vous": 90,
      "fils": 60,
      "plat": 0,
@@ -1370,7 +1402,7 @@
     },
     {
      "item": "Saumon fumé",
-     "toi": 40,
+     "toi": 50,
      "vous": 40,
      "fils": 20,
      "plat": 0,
@@ -1415,6 +1447,14 @@
      "fils": 40,
      "plat": 0,
      "unit": "g"
+    },
+    {
+     "item": "Carottes",
+     "toi": 90,
+     "vous": 0,
+     "fils": 0,
+     "plat": 0,
+     "unit": "g"
     }
    ]
   },
@@ -1424,7 +1464,7 @@
    "day": "Lundi",
    "moment": "Soir",
    "title": "Poulet yaourt-curcuma-gingembre, riz, brocoli",
-   "method": "Rien à cuisiner sauf le riz (12 min) : poulet effiloché réchauffé dans le yaourt au curcuma et au gingembre, brocoli 6 min à la vapeur (les têtes).",
+   "method": "Rien à cuisiner sauf le riz (12 min) : poulet effiloché réchauffé dans le yaourt au curcuma et au gingembre, brocoli 6 min à la vapeur (les têtes). Pour toi, des carottes rôties dimanche en plus.",
    "items": [
     {
      "item": "Poulet rôti (cuit, sans peau)",
@@ -1436,7 +1476,7 @@
     },
     {
      "item": "Riz basmati",
-     "toi": 30,
+     "toi": 40,
      "vous": 55,
      "fils": 35,
      "plat": 0,
@@ -1455,6 +1495,14 @@
      "toi": 75,
      "vous": 150,
      "fils": 100,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
+     "item": "Carottes",
+     "toi": 175,
+     "vous": 0,
+     "fils": 0,
      "plat": 0,
      "unit": "g"
     }
@@ -1536,7 +1584,7 @@
     },
     {
      "item": "Pommes de terre",
-     "toi": 80,
+     "toi": 110,
      "vous": 150,
      "fils": 80,
      "plat": 0,
@@ -1544,7 +1592,7 @@
     },
     {
      "item": "Carottes",
-     "toi": 60,
+     "toi": 100,
      "vous": 60,
      "fils": 40,
      "plat": 0,
@@ -1574,7 +1622,7 @@
    "day": "Mercredi",
    "moment": "Midi",
    "title": "Bun au poulet effiloché, sauce yaourt-moutarde, tomates et concombre, frites de patate douce",
-   "method": "Batch du mercredi : frites de patate douce pour ce midi, plaque de carottes et patates douces pour demain midi, 30 à 35 min à 210 °C ; le riz de ce soir et le quinoa de demain cuisent en même temps. Le dernier poulet de dimanche, réchauffé à la poêle avec un peu de paprika fumé. Buns toastés, sauce yaourt grec, moutarde et citron, tomates et concombre en tranches. Pour toi : un bun.",
+   "method": "Batch du mercredi : frites de patate douce pour ce midi, plaque de carottes et patates douces pour demain midi, 30 à 35 min à 210 °C ; le riz de ce soir et le quinoa de demain cuisent en même temps. Le dernier poulet de dimanche, réchauffé à la poêle avec un peu de paprika fumé. Buns toastés, sauce yaourt grec, moutarde et citron, tomates et concombre en tranches. Pour toi : un bun, et des carottes de la plaque à côté.",
    "items": [
     {
      "item": "Buns à burger",
@@ -1623,6 +1671,14 @@
      "fils": 60,
      "plat": 0,
      "unit": "g"
+    },
+    {
+     "item": "Carottes",
+     "toi": 170,
+     "vous": 0,
+     "fils": 0,
+     "plat": 0,
+     "unit": "g"
     }
    ]
   },
@@ -1632,7 +1688,7 @@
    "day": "Mercredi",
    "moment": "Soir",
    "title": "Chili de haricots rouges et tofu, riz, yaourt",
-   "method": "25 min, une seule casserole. Fais revenir le tofu émietté 5 min dans 1 c. à soupe d'huile infusée à l'ail, avec cumin, paprika fumé et origan. Ajoute les carottes râpées, le poivron (pour toi et Gabriel) ou les courgettes (pour Grégoire), la passata et les haricots rouges rincés. Laisse mijoter 15 min. Sers avec le riz et une cuillère de yaourt grec. Pour toi, 80 g de haricots rouges : c'est la portion qui reste digeste.",
+   "method": "25 min, une seule casserole. Fais revenir le tofu émietté (300 g du bloc ; congèle le reste pour la semaine suivante) 5 min dans 1 c. à soupe d'huile infusée à l'ail, avec cumin, paprika fumé et origan. Ajoute les carottes râpées, le poivron (pour toi et Gabriel) ou les courgettes (pour Grégoire), la passata et les haricots rouges rincés. Laisse mijoter 15 min. Sers avec le riz et une cuillère de yaourt grec. Pour toi, 80 g de haricots rouges : c'est la portion qui reste digeste.",
    "items": [
     {
      "item": "Haricots rouges en conserve, égouttés",
@@ -1645,14 +1701,14 @@
     {
      "item": "Tofu ferme",
      "toi": 100,
-     "vous": 70,
-     "fils": 30,
+     "vous": 140,
+     "fils": 60,
      "plat": 0,
      "unit": "g"
     },
     {
      "item": "Riz basmati",
-     "toi": 30,
+     "toi": 40,
      "vous": 55,
      "fils": 35,
      "plat": 0,
@@ -1676,7 +1732,7 @@
     },
     {
      "item": "Carottes",
-     "toi": 50,
+     "toi": 210,
      "vous": 50,
      "fils": 30,
      "plat": 0,
@@ -1705,60 +1761,36 @@
    "courseLabel": "Mardi",
    "day": "Jeudi",
    "moment": "Midi",
-   "title": "Bowl quinoa, tofu grillé, edamame, carottes et patates douces rôties, courgettes, concombre, sauce tahini",
-   "method": "Le reste du bloc de tofu, pressé 10 min, en cubes, doré 8 min à la poêle avec un peu de sauce soja et de paprika, avec les courgettes. Edamame 4 min dans l'eau bouillante. Quinoa et accompagnements cuits mercredi. Sauce : tahini, citron, sauce soja, un peu d'eau.",
+   "title": "Repas paresseux : tartines de maquereau, yaourt grec au citron, carottes rôties, courgettes et concombre",
+   "method": "Le repas du jour des courses, sans rien à préparer. Pain au levain grillé, maquereau en boîte égoutté et écrasé à la fourchette avec un peu de yaourt grec, de citron, de moutarde et de poivre. À côté : carottes de la plaque de mercredi, courgettes poêlées 6 min, concombre en rondelles. Pour toi : environ ¼ de baguette ou 2 tranches de pain.",
    "items": [
     {
-     "item": "Tofu ferme",
-     "toi": 100,
-     "vous": 140,
+     "item": "Pain au levain",
+     "toi": 70,
+     "vous": 120,
      "fils": 60,
      "plat": 0,
      "unit": "g"
     },
     {
-     "item": "Edamame surgelés",
+     "item": "Maquereau en boîte, égoutté",
+     "toi": 100,
+     "vous": 125,
+     "fils": 60,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
+     "item": "Yaourt grec",
      "toi": 40,
      "vous": 40,
-     "fils": 30,
+     "fils": 20,
      "plat": 0,
-     "unit": "g"
-    },
-    {
-     "item": "Quinoa",
-     "toi": 30,
-     "vous": 55,
-     "fils": 35,
-     "plat": 0,
-     "unit": "g"
-    },
-    {
-     "item": "Sauce soja",
-     "toi": 0,
-     "vous": 0,
-     "fils": 0,
-     "plat": 15,
-     "unit": "ml"
-    },
-    {
-     "item": "Tahini",
-     "toi": 0,
-     "vous": 0,
-     "fils": 0,
-     "plat": 30,
      "unit": "g"
     },
     {
      "item": "Carottes",
-     "toi": 60,
-     "vous": 60,
-     "fils": 40,
-     "plat": 0,
-     "unit": "g"
-    },
-    {
-     "item": "Patate douce",
-     "toi": 50,
+     "toi": 140,
      "vous": 60,
      "fils": 40,
      "plat": 0,
@@ -2683,7 +2715,7 @@
       ],
       [
        "Carottes",
-       770,
+       2060,
        "g",
        "",
        null
@@ -2693,6 +2725,13 @@
        470,
        "g",
        "Un céleri-rave moyen suffit, il en restera : purée de samedi et bâtonnets rôtis de mardi",
+       null
+      ],
+      [
+       "Clémentines",
+       7,
+       "pièce",
+       "Petit-déjeuner et en-cas",
        null
       ],
       [
@@ -2710,6 +2749,13 @@
        null
       ],
       [
+       "Épinards frais",
+       80,
+       "g",
+       "Pour ta carbonara de vendredi",
+       null
+      ],
+      [
        "Haricots verts",
        700,
        "g",
@@ -2718,9 +2764,9 @@
       ],
       [
        "Kiwis",
-       14,
+       7,
        "pièce",
-       "",
+       "Petit-déjeuner et en-cas",
        null
       ],
       [
@@ -2732,7 +2778,7 @@
       ],
       [
        "Patate douce",
-       1000,
+       880,
        "g",
        "",
        null
@@ -2753,7 +2799,7 @@
       ],
       [
        "Pommes de terre",
-       1240,
+       1400,
        "g",
        "",
        null
@@ -2815,16 +2861,16 @@
       ],
       [
        "Saumon fumé",
-       200,
+       220,
        "g",
        "Pizza de dimanche et salade de pâtes de lundi",
        null
       ],
       [
        "Œufs",
-       15,
+       30,
        "pièce",
-       "Une boîte de 15",
+       "Deux boîtes de 15 : repas, petit-déjeuner de Grégoire et le tien",
        null
       ]
      ]
@@ -2896,9 +2942,9 @@
      "items": [
       [
        "Amandes",
-       70,
+       150,
        "g",
-       "",
+       "En-cas",
        null
       ],
       [
@@ -2909,17 +2955,10 @@
        null
       ],
       [
-       "Chocolat noir",
-       60,
+       "Chocolat noir 70 %",
+       100,
        "g",
-       "",
-       null
-      ],
-      [
-       "Edamame surgelés",
-       110,
-       "g",
-       "",
+       "Une tablette pour la semaine",
        null
       ],
       [
@@ -2958,6 +2997,20 @@
        null
       ],
       [
+       "Fruits rouges surgelés",
+       500,
+       "g",
+       "Myrtilles et framboises, un mélange sans fraises",
+       null
+      ],
+      [
+       "Galettes de riz",
+       1,
+       "pièce",
+       "Un paquet, en-cas",
+       null
+      ],
+      [
        "Haricots rouges en conserve, égouttés",
        260,
        "g",
@@ -2972,6 +3025,20 @@
        null
       ],
       [
+       "Lait sans lactose",
+       1000,
+       "ml",
+       "Ton café du matin",
+       null
+      ],
+      [
+       "Maquereau en boîte, égoutté",
+       280,
+       "g",
+       "≈ 3 boîtes, pour le repas paresseux de jeudi midi",
+       null
+      ],
+      [
        "Mozzarella râpée",
        200,
        "g",
@@ -2980,14 +3047,14 @@
       ],
       [
        "Pain au levain",
-       420,
+       950,
        "g",
-       "",
+       "Petit-déjeuner de la famille, tes tranches du matin et les tartines de jeudi. Le pain de seigle fait souvent gonfler : levain de blé ou d'épeautre plutôt",
        null
       ],
       [
        "Parmesan",
-       50,
+       60,
        "g",
        "",
        null
@@ -3007,57 +3074,50 @@
        null
       ],
       [
-       "Pâtes complètes",
-       390,
-       "g",
-       "",
+       "Purée de cacahuète",
+       1,
+       "pièce",
+       "Un petit pot s'il n'en reste plus, 1 c. à café avec la galette",
        null
       ],
       [
-       "Quinoa",
-       120,
+       "Pâtes complètes",
+       440,
        "g",
        "",
        null
       ],
       [
        "Riz basmati",
-       240,
+       260,
        "g",
        "",
        null
       ],
       [
-       "Sauce soja",
-       20,
-       "ml",
-       "",
-       null
-      ],
-      [
-       "Tahini",
-       30,
+       "Skyr ou yaourt grec",
+       1800,
        "g",
-       "Un petit pot",
+       "Petit-déjeuner (100 à 150 g) et en-cas (150 à 200 g)",
        null
       ],
       [
        "Tofu ferme",
        500,
        "g",
-       "Un bloc de 500 g : chili de mercredi soir et bowl de jeudi midi",
+       "Un bloc de 500 g : 300 g pour le chili, le reste au congélateur",
        null
       ],
       [
        "Yaourt grec",
-       280,
+       380,
        "g",
        "Croque, buns et chili",
        null
       ],
       [
        "Yaourt sans lactose",
-       910,
+       210,
        "g",
        "Introuvable ? Yaourt grec + comprimé de lactase",
        null
@@ -3092,23 +3152,23 @@
        "items": [
         [
          "Pommes de terre",
-         "620 g",
-         "Pour dimanche midi et mardi soir"
+         "680 g",
+         "Pour dimanche midi, lundi soir (tes carottes) et mardi soir"
         ],
         [
          "Carottes",
-         "320 g",
-         "Pour dimanche midi et mardi soir"
+         "650 g",
+         "Pour dimanche midi, lundi soir (tes carottes) et mardi soir"
         ],
         [
          "Patate douce",
-         "150 g",
-         "Pour dimanche midi et mardi soir"
+         "160 g",
+         "Pour dimanche midi, lundi soir (tes carottes) et mardi soir"
         ],
         [
          "Céleri-rave",
          "240 g",
-         "Pour dimanche midi et mardi soir"
+         "Pour dimanche midi, lundi soir (tes carottes) et mardi soir"
         ]
        ]
       },
@@ -3137,7 +3197,7 @@
        "items": [
         [
          "Pâtes complètes",
-         "190 g",
+         "220 g",
          ""
         ],
         [
@@ -3190,13 +3250,13 @@
        "items": [
         [
          "Patate douce",
-         "380 g",
-         "Frites de patate douce pour ce midi, carottes et patates douces pour le bowl de jeudi"
+         "240 g",
+         "Frites de patate douce et carottes pour ce midi, et pour le repas de jeudi midi"
         ],
         [
          "Carottes",
-         "160 g",
-         "Frites de patate douce pour ce midi, carottes et patates douces pour le bowl de jeudi"
+         "410 g",
+         "Frites de patate douce et carottes pour ce midi, et pour le repas de jeudi midi"
         ]
        ]
       },
@@ -3215,7 +3275,7 @@
         ],
         [
          "Carottes",
-         "130 g",
+         "290 g",
          "Pour le chili"
         ],
         [
@@ -3235,12 +3295,7 @@
         ],
         [
          "Riz basmati",
-         "120 g",
-         ""
-        ],
-        [
-         "Quinoa",
-         "120 g",
+         "130 g",
          ""
         ]
        ]
@@ -3250,13 +3305,8 @@
        "items": [
         [
          "Tofu ferme",
-         "200 g",
-         "Émietté dans le chili"
-        ],
-        [
-         "Tofu ferme",
          "300 g",
-         "En cubes, pour le bowl de jeudi"
+         "Émietté dans le chili"
         ]
        ]
       },
@@ -3307,18 +3357,18 @@
        "items": [
         [
          "Pommes de terre",
-         "310 g",
-         "Pour vendredi midi"
+         "340 g",
+         "Pour vendredi midi, et tes carottes de vendredi soir et samedi soir"
         ],
         [
          "Carottes",
-         "160 g",
-         "Pour vendredi midi"
+         "500 g",
+         "Pour vendredi midi, et tes carottes de vendredi soir et samedi soir"
         ],
         [
          "Patate douce",
-         "150 g",
-         "Pour vendredi midi"
+         "160 g",
+         "Pour vendredi midi, et tes carottes de vendredi soir et samedi soir"
         ]
        ]
       },
@@ -3332,7 +3382,7 @@
         ],
         [
          "Pommes de terre",
-         "310 g",
+         "380 g",
          "Écrasés avec un filet d'huile d'olive et de la muscade"
         ]
        ]
@@ -3378,6 +3428,11 @@
         [
          "Tomates",
          "220 g",
+         ""
+        ],
+        [
+         "Carottes",
+         "110 g",
          ""
         ]
        ]
