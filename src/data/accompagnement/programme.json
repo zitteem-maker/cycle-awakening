@@ -893,6 +893,74 @@
     "30 à 40 min au congélateur, puis au frigo. Sors-la 15 min avant de servir et coupe au couteau passé sous l'eau chaude."
    ],
    "tip": "Sans beurre : 2 c. à soupe d'huile d'olive douce dans le caramel, comme à Noël, et une bonne pincée de fleur de sel. Les 2 blancs restants font une fournée de langues de chat."
+  },
+  {
+   "title": "Cookies avoine, sarrasin et pépites de chocolat (pâte à congeler)",
+   "parts": 20,
+   "label": "cookies",
+   "bake": "Four 180 °C · 11 à 13 min, boules cuites encore congelées",
+   "why": "L'en-cas de 17 h : une pâte faite une fois par semaine, portionnée et congelée. Chaque jour, tu en cuis 3 ou 4, un par personne. Avoine et sarrasin plutôt que blé, moins de sucre qu'un cookie classique : environ 110 kcal le cookie.",
+   "ings": [
+    [
+     "Beurre mou (ou 70 g d'huile d'olive douce)",
+     80,
+     "g"
+    ],
+    [
+     "Sucre complet ou cassonade",
+     70,
+     "g"
+    ],
+    [
+     "Œuf",
+     1,
+     "pièce"
+    ],
+    [
+     "Vanille",
+     1,
+     "c. à café"
+    ],
+    [
+     "Farine d'avoine",
+     100,
+     "g"
+    ],
+    [
+     "Farine de sarrasin",
+     60,
+     "g"
+    ],
+    [
+     "Levure chimique",
+     0.5,
+     "c. à café"
+    ],
+    [
+     "Sel",
+     1,
+     "pincée"
+    ],
+    [
+     "Pépites de chocolat noir",
+     70,
+     "g"
+    ],
+    [
+     "Graines de sarrasin grillées",
+     20,
+     "g"
+    ]
+   ],
+   "steps": [
+    "Fais griller les graines de sarrasin à sec 3 à 4 min, jusqu'à ce qu'elles sentent la noisette. Laisse refroidir.",
+    "Fouette le beurre et le sucre jusqu'à obtenir une crème, puis ajoute l'œuf et la vanille.",
+    "Ajoute les farines, la levure et le sel, mélange juste assez, puis incorpore les pépites et le sarrasin grillé.",
+    "30 min au frigo pour que la pâte se façonne mieux.",
+    "Forme 20 boules d'environ 25 g, 1 h au congélateur sur une plaque, puis range-les dans un sac congélation.",
+    "Chaque jour : 3 ou 4 boules encore congelées, légèrement aplaties, 11 à 13 min à 180 °C. Le centre doit paraître encore un peu mou, il se raffermit en refroidissant."
+   ],
+   "tip": "Version cacao : remplace 20 g de farine d'avoine par 20 g de cacao maigre. Pour toi : un cookie à 16-17 h avec 150 g de yaourt grec, c'est ton en-cas complet."
   }
  ],
  "meals": [
@@ -2979,6 +3047,13 @@
        null
       ],
       [
+       "Beurre",
+       80,
+       "g",
+       "Pâte à cookies",
+       null
+      ],
+      [
        "Chocolat noir 70 %",
        100,
        "g",
@@ -2987,7 +3062,7 @@
       ],
       [
        "Farine d'avoine",
-       110,
+       210,
        "g",
        "",
        null
@@ -3001,7 +3076,7 @@
       ],
       [
        "Farine de sarrasin",
-       40,
+       100,
        "g",
        "",
        null
@@ -3018,6 +3093,13 @@
        100,
        "g",
        "",
+       null
+      ],
+      [
+       "Graines de sarrasin",
+       20,
+       "g",
+       "Pâte à cookies",
        null
       ],
       [
@@ -3077,6 +3159,13 @@
        null
       ],
       [
+       "Pépites de chocolat noir",
+       70,
+       "g",
+       "Pâte à cookies de la semaine",
+       null
+      ],
+      [
        "Pois chiches en conserve, égouttés",
        250,
        "g",
@@ -3102,6 +3191,13 @@
        260,
        "g",
        "",
+       null
+      ],
+      [
+       "Sucre complet",
+       70,
+       "g",
+       "Pâte à cookies",
        null
       ],
       [
