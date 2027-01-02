@@ -254,7 +254,7 @@ const norm = s => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,""
 const fmt = (v,u) => u==="pièce" ? (v===1?"1":v+"") : v+" g";
 
 /* ---------- views ---------- */
-const VIEWS=["semaine","seances","assiette","matin","batch","courses"];
+const VIEWS=["recettes","semaine","seances","assiette","matin","batch","courses"];
 function showView(v){
   if(!VIEWS.includes(v)) v="semaine";
   document.querySelectorAll("[data-view-panel]").forEach(p=>p.hidden = p.dataset.viewPanel!==v);
@@ -437,6 +437,27 @@ function renderBatch(){
   el.querySelectorAll("input").forEach(i=>i.addEventListener("change",()=>store.set(i.id,i.checked?"1":"0")));
 }
 renderBatch();
+
+/* ---------- recettes de la semaine ---------- */
+function renderMenu(){
+  const el=$("#menu"); if(!el) return;
+  const order={"Midi":0,"Soir":1,"Option":2};
+  const who=[["toi","Toi"],["vous","Grégoire"],["fils","Gabriel"]];
+  const tot=x=>(x.toi||0)+(x.vous||0)+(x.fils||0)+(x.plat||0);
+  el.innerHTML = DAYS.map(d=>{
+    const ms=mealsOf(d.k).sort((a,b)=>(order[a.moment]??3)-(order[b.moment]??3));
+    if(!ms.length) return "";
+    return `<h2 style="font-size:24px;margin:22px 0 10px">${esc(d.k)}</h2><div style="display:flex;flex-direction:column;gap:10px">${ms.map(m=>{
+      const items=m.items.filter(x=>tot(x)>0);
+      const chips=items.map(x=>`<span class="chip">${esc(x.item)} · ${fmt(tot(x),x.unit)}</span>`).join("");
+      const rows=items.map(x=>`<tr><td style="padding:6px 8px 6px 0">${esc(x.item)}</td>${who.map(([k])=>`<td style="padding:6px 6px;text-align:right;white-space:nowrap">${x[k]?fmt(x[k],x.unit):"–"}</td>`).join("")}<td style="padding:6px 0 6px 6px;text-align:right;white-space:nowrap;font-weight:600">${fmt(tot(x),x.unit)}</td></tr>`).join("");
+      const steps=(m.steps||[m.method]).map(s=>`<li style="margin:5px 0">${esc(s)}</li>`).join("");
+      const chef=m.chef&&m.chef!=="Emeline"?` · ${esc(m.chef)} cuisine`:"";
+      return `<details class="acc"><summary style="display:block"><div class="label" style="margin:0 0 4px">${esc(m.moment)}${chef}</div><h3 style="font-size:17px;margin:0 0 8px;line-height:1.3">${esc(m.title)}</h3><div class="portions">${chips}</div></summary><div class="accbody"><div class="ctag">Part de chacun</div><div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums"><thead><tr style="text-align:right;color:var(--muted);font-size:12px"><th style="text-align:left;padding:4px 8px 4px 0;font-weight:600">Ingrédient</th>${who.map(([,n])=>`<th style="padding:4px 6px;font-weight:600">${n}</th>`).join("")}<th style="padding:4px 0 4px 6px;font-weight:600">Total</th></tr></thead><tbody>${rows}</tbody></table></div><div class="ctag">Préparation</div><ol style="margin:6px 0 0 18px;padding:0">${steps}</ol></div></details>`;
+    }).join("")}</div>`;
+  }).join("");
+}
+renderMenu();
 
 
 /* ---------- frigo → recette ---------- */

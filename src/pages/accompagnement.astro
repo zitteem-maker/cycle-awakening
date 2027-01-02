@@ -33,6 +33,7 @@ import '../styles/accompagnement.css';
 <div id="app" hidden>
 <nav class="tabs" aria-label="Sections">
   <div class="wrap" role="tablist">
+    <button class="tab" role="tab" id="t-recettes" data-view="recettes">Recettes</button>
     <button class="tab" role="tab" id="t-semaine" data-view="semaine">Semaine</button>
     <button class="tab" role="tab" id="t-seances" data-view="seances">Séances</button>
     <button class="tab" role="tab" id="t-assiette" data-view="assiette">Assiette</button>
@@ -43,6 +44,11 @@ import '../styles/accompagnement.css';
 </nav>
 
 <main class="wrap" id="contenu">
+  <section id="v-recettes" data-view-panel="recettes" hidden>
+    <p class="note" style="margin-bottom:16px">Ce qu'on mange chaque jour, midi et soir. Quantités pour vous trois ; touche une recette pour voir la part de chacun et la préparation.</p>
+    <div id="menu"></div>
+  </section>
+
   <section id="v-semaine" data-view-panel="semaine">
     <div class="days" role="tablist" aria-label="Jours" id="days"></div>
     <div id="dayview"></div>

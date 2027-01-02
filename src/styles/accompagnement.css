@@ -182,3 +182,6 @@ ol.steps{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;m
 .acc-btn{min-height:var(--size-tap-target);border:0;border-radius:var(--radius-pill);background:var(--semantic-cta-bg);color:var(--semantic-cta-text);padding:0 var(--space-6);font:inherit;font-size:var(--font-size-sm);font-weight:var(--font-weight-semibold);letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
 .acc-btn:hover{background:var(--semantic-cta-bg-hover)}
 .acc-gate-msg{margin-top:var(--space-3);color:var(--semantic-text-muted);min-height:1.5em}
+
+#menu details.acc > summary::after{display:none}
+#menu details.acc > summary{display:block}
