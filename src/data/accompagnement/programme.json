@@ -970,10 +970,10 @@
    "day": "Dimanche",
    "moment": "Midi",
    "title": "Poulet rôti, pommes de terre, carottes et brocoli",
-   "method": "Batch du dimanche : poulet 1 h 45 à 190 °C, huile d'olive, thym, sel. Sur la plaque, les 40 dernières minutes : pommes de terre, carottes, patates douces et céleri-rave en morceaux, pour ce midi, lundi (sandwich et ton assiette du soir), mardi soir et mercredi midi. Brocoli du jour : les têtes, 6 min à la vapeur. Poulet effiloché tiède et rangé en boîtes : sandwich de lundi, ta part de lundi soir, mercredi midi et ta part de mercredi soir. Poids en cuit, sans peau.",
+   "method": "Batch du dimanche : poulet 1 h 45 à 190 °C, huile d'olive, thym, sel. Sur la plaque, les 40 dernières minutes : pommes de terre, carottes, panais, patates douces et céleri-rave en morceaux, pour ce midi, lundi (sandwich et ton assiette du soir), mardi soir, mercredi midi et les pâtes de jeudi midi. Brocoli du jour : les têtes, 6 min à la vapeur. Poulet effiloché tiède et rangé en boîtes : sandwich de lundi, ta part de lundi soir, mercredi midi et ta part de mercredi soir. Poids en cuit, sans peau.",
    "steps": [
     "Batch du dimanche : poulet 1 h 45 à 190 °C, huile d'olive, thym, sel.",
-    "Sur la plaque, les 40 dernières minutes : pommes de terre, carottes, patates douces et céleri-rave en morceaux, pour ce midi, lundi (sandwich et ton assiette du soir), mardi soir et mercredi midi.",
+    "Sur la plaque, les 40 dernières minutes : pommes de terre, carottes, panais, patates douces et céleri-rave en morceaux, pour ce midi, lundi (sandwich et ton assiette du soir), mardi soir, mercredi midi et les pâtes de jeudi midi.",
     "Brocoli du jour : les têtes, 6 min à la vapeur.",
     "Poulet effiloché tiède et rangé en boîtes : sandwich de lundi, ta part de lundi soir, mercredi midi et ta part de mercredi soir. Poids en cuit, sans peau."
    ],
@@ -998,16 +998,24 @@
     {
      "item": "Pommes de terre",
      "toi": 150,
-     "vous": 250,
-     "fils": 150,
+     "vous": 220,
+     "fils": 130,
      "plat": 0,
      "unit": "g"
     },
     {
      "item": "Carottes",
+     "toi": 80,
+     "vous": 60,
+     "fils": 40,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
+     "item": "Panais",
      "toi": 100,
-     "vous": 100,
-     "fils": 60,
+     "vous": 120,
+     "fils": 80,
      "plat": 0,
      "unit": "g"
     },
@@ -1018,6 +1026,14 @@
      "fils": 100,
      "plat": 0,
      "unit": "g"
+    },
+    {
+     "item": "Persil plat",
+     "toi": 0,
+     "vous": 0,
+     "fils": 0,
+     "plat": 2,
+     "unit": "c. à soupe"
     }
    ]
   },
@@ -1108,9 +1124,9 @@
    "day": "Lundi",
    "moment": "Midi",
    "title": "Sandwich au poulet rôti, carottes rôties et moutarde, crudités à croquer",
-   "method": "Préparé le matin, il s'emporte à l'école : pain ouvert, fine couche de yaourt grec et de moutarde, poulet effiloché, carottes rôties de dimanche, poivre. Emballé serré dans du papier cuisson, à garder au frais. À côté, dans une boîte : concombre et tomates en bâtonnets. Pour toi : ¼ de baguette (ou un petit pain).",
+   "method": "Préparé le matin, il s'emporte à l'école : pain ouvert, fine couche de yaourt grec et de moutarde, poulet effiloché, carottes rôties de dimanche, vert d'oignon ciselé, poivre. Emballé serré dans du papier cuisson, à garder au frais. À côté, dans une boîte : concombre et tomates en bâtonnets. Pour toi : ¼ de baguette (ou un petit pain).",
    "steps": [
-    "Préparé le matin, il s'emporte à l'école : pain ouvert, fine couche de yaourt grec et de moutarde, poulet effiloché, carottes rôties de dimanche, poivre.",
+    "Préparé le matin, il s'emporte à l'école : pain ouvert, fine couche de yaourt grec et de moutarde, poulet effiloché, carottes rôties de dimanche, vert d'oignon ciselé, poivre.",
     "Emballé serré dans du papier cuisson, à garder au frais.",
     "À côté, dans une boîte : concombre et tomates en bâtonnets.",
     "Pour toi : ¼ de baguette (ou un petit pain)."
@@ -1143,7 +1159,7 @@
     },
     {
      "item": "Carottes",
-     "toi": 60,
+     "toi": 40,
      "vous": 60,
      "fils": 40,
      "plat": 0,
@@ -1164,6 +1180,14 @@
      "fils": 40,
      "plat": 0,
      "unit": "g"
+    },
+    {
+     "item": "Oignons verts (vert seulement)",
+     "toi": 0,
+     "vous": 0,
+     "fils": 0,
+     "plat": 1,
+     "unit": "c. à soupe"
     }
    ]
   },
@@ -1286,6 +1310,14 @@
      "fils": 40,
      "plat": 0,
      "unit": "g"
+    },
+    {
+     "item": "Aneth",
+     "toi": 0,
+     "vous": 0,
+     "fils": 0,
+     "plat": 2,
+     "unit": "c. à soupe"
     }
    ]
   },
@@ -1352,11 +1384,12 @@
    "courseLabel": "Jeudi",
    "day": "Mercredi",
    "moment": "Midi",
-   "title": "Poulet, céleri-rave, carottes et patates douces rôtis, sauce yaourt-citron",
-   "method": "Le dernier poulet de dimanche et les légumes rôtis, réchauffés 10 min au four. Sauce : yaourt grec, citron, herbes, sel.",
+   "title": "Poulet, céleri-rave, carottes et patates douces rôtis, haricots verts, sauce yaourt aux herbes",
+   "method": "Le dernier poulet de dimanche et les légumes rôtis, réchauffés 10 min au four. Haricots verts 8 min à la vapeur. Sauce : yaourt grec, citron, persil et vert d'oignon ciselés, sel.",
    "steps": [
     "Le dernier poulet de dimanche et les légumes rôtis, réchauffés 10 min au four.",
-    "Sauce : yaourt grec, citron, herbes, sel."
+    "Haricots verts 8 min à la vapeur.",
+    "Sauce : yaourt grec, citron, persil et vert d'oignon ciselés, sel."
    ],
    "chef": "Emeline",
    "items": [
@@ -1371,8 +1404,8 @@
     {
      "item": "Céleri-rave",
      "toi": 75,
-     "vous": 100,
-     "fils": 60,
+     "vous": 150,
+     "fils": 90,
      "plat": 0,
      "unit": "g"
     },
@@ -1393,12 +1426,36 @@
      "unit": "g"
     },
     {
+     "item": "Haricots verts",
+     "toi": 75,
+     "vous": 70,
+     "fils": 30,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
      "item": "Yaourt grec",
      "toi": 40,
      "vous": 30,
      "fils": 20,
      "plat": 0,
      "unit": "g"
+    },
+    {
+     "item": "Persil plat",
+     "toi": 0,
+     "vous": 0,
+     "fils": 0,
+     "plat": 2,
+     "unit": "c. à soupe"
+    },
+    {
+     "item": "Oignons verts (vert seulement)",
+     "toi": 0,
+     "vous": 0,
+     "fils": 0,
+     "plat": 1,
+     "unit": "c. à soupe"
     }
    ]
   },
@@ -1408,11 +1465,11 @@
    "day": "Mercredi",
    "moment": "Soir",
    "title": "Chili sin carne : haricots rouges, tomates et maïs",
-   "method": "Fais chauffer l'huile d'olive à feu doux avec l'ail écrasé et l'oignon émincé 3 à 5 min, puis retire-les : l'huile garde le goût sans ce qui fait gonfler. Ajoute cumin, paprika et origan, puis les tomates concassées, les haricots rouges rincés et le maïs égoutté. Laisse mijoter 20 min, sale et poivre. Sans riz. Pour toi : 80 g de haricots rouges et 2 à 3 c. à soupe de maïs, 100 g de poulet de dimanche émietté dans ton assiette, une cuillère de yaourt grec et des carottes rôties à côté.",
+   "method": "Fais chauffer l'huile d'olive à feu doux avec l'ail écrasé 3 à 5 min, puis retire-le : l'huile garde le goût sans ce qui fait gonfler. Pas d'oignon : le vert d'oignon et le persil le remplacent à la fin. Ajoute cumin, paprika et origan, puis les tomates concassées, les haricots rouges rincés et le maïs égoutté. Laisse mijoter 20 min, sale et poivre. Vert d'oignon et persil ciselés au moment de servir. Sans riz. Pour toi : 80 g de haricots rouges et 2 à 3 c. à soupe de maïs, 100 g de poulet de dimanche émietté dans ton assiette, une cuillère de yaourt grec et des carottes rôties à côté.",
    "steps": [
-    "Fais chauffer l'huile d'olive à feu doux avec l'ail écrasé et l'oignon émincé 3 à 5 min, puis retire-les : l'huile garde le goût sans ce qui fait gonfler.",
+    "Fais chauffer l'huile d'olive à feu doux avec l'ail écrasé 3 à 5 min, puis retire-le : l'huile garde le goût sans ce qui fait gonfler. Pas d'oignon : le vert d'oignon et le persil le remplacent à la fin.",
     "Ajoute cumin, paprika et origan, puis les tomates concassées, les haricots rouges rincés et le maïs égoutté.",
-    "Laisse mijoter 20 min, sale et poivre. Sans riz.",
+    "Laisse mijoter 20 min, sale et poivre. Vert d'oignon et persil ciselés au moment de servir. Sans riz.",
     "Pour toi : 80 g de haricots rouges et 2 à 3 c. à soupe de maïs, 100 g de poulet de dimanche émietté dans ton assiette, une cuillère de yaourt grec et des carottes rôties à côté."
    ],
    "chef": "Grégoire",
@@ -1442,12 +1499,20 @@
      "unit": "g"
     },
     {
-     "item": "Oignon",
+     "item": "Oignons verts (vert seulement)",
      "toi": 0,
      "vous": 0,
      "fils": 0,
-     "plat": 1,
-     "unit": "pièce"
+     "plat": 3,
+     "unit": "c. à soupe"
+    },
+    {
+     "item": "Persil plat",
+     "toi": 0,
+     "vous": 0,
+     "fils": 0,
+     "plat": 2,
+     "unit": "c. à soupe"
     },
     {
      "item": "Ail",
@@ -1484,67 +1549,84 @@
    ]
   },
   {
-   "cuisine": "Jeudi",
-   "courseLabel": "Jeudi",
+   "cuisine": "Mardi",
+   "courseLabel": "Mardi",
    "day": "Jeudi",
    "moment": "Midi",
-   "title": "Repas paresseux : tartines de maquereau, yaourt grec au citron, crudités",
-   "method": "Le repas du jour des courses, sans rien à cuire. Pain au levain grillé, maquereau égoutté écrasé avec un peu de yaourt grec, de citron, de moutarde et de poivre. À côté : carottes râpées, concombre et tomates. Pour toi : environ ¼ de baguette ou 2 tranches de pain.",
+   "title": "Repas paresseux : pâtes à la patate douce et au panais rôtis, jambon, parmesan et persil",
+   "method": "Le repas du jour des courses : les légumes sont rôtis depuis dimanche, il n'y a que les pâtes à cuire. Pâtes 10 min à l'eau salée. Pendant ce temps, patates douces, panais et carottes de dimanche réchauffés 5 min à la poêle avec un filet d'huile infusée à l'ail. Mélange les pâtes égouttées et les légumes, avec un peu d'eau de cuisson, le parmesan, le persil et le vert d'oignon ciselés, du poivre. Jambon en lanières par-dessus. Se mange aussi froid, en boîte. Pour toi : 60 g de pâtes, 2 à 3 tranches de jambon (100 g). Envie d'autre chose ? Même base en gratin : légumes rôtis et pâtes dans un plat, parmesan dessus, 15 min à 200 °C.",
    "steps": [
-    "Le repas du jour des courses, sans rien à cuire.",
-    "Pain au levain grillé, maquereau égoutté écrasé avec un peu de yaourt grec, de citron, de moutarde et de poivre.",
-    "À côté : carottes râpées, concombre et tomates.",
-    "Pour toi : environ ¼ de baguette ou 2 tranches de pain."
+    "Le repas du jour des courses : les légumes sont rôtis depuis dimanche, il n'y a que les pâtes à cuire.",
+    "Pâtes 10 min à l'eau salée. Pendant ce temps, patates douces, panais et carottes de dimanche réchauffés 5 min à la poêle avec un filet d'huile infusée à l'ail.",
+    "Mélange les pâtes égouttées et les légumes, avec un peu d'eau de cuisson, le parmesan, le persil et le vert d'oignon ciselés, du poivre.",
+    "Jambon en lanières par-dessus. Se mange aussi froid, en boîte.",
+    "Pour toi : 60 g de pâtes, 2 à 3 tranches de jambon (100 g). Envie d'autre chose ? Même base en gratin : légumes rôtis et pâtes dans un plat, parmesan dessus, 15 min à 200 °C."
    ],
    "chef": "Emeline",
    "items": [
     {
-     "item": "Pain au levain",
-     "toi": 70,
-     "vous": 120,
+     "item": "Pâtes complètes",
+     "toi": 60,
+     "vous": 100,
      "fils": 60,
      "plat": 0,
      "unit": "g"
     },
     {
-     "item": "Maquereau en boîte, égoutté",
+     "item": "Jambon blanc",
      "toi": 100,
-     "vous": 125,
-     "fils": 60,
+     "vous": 100,
+     "fils": 50,
      "plat": 0,
      "unit": "g"
     },
     {
-     "item": "Yaourt grec",
-     "toi": 40,
-     "vous": 40,
-     "fils": 20,
+     "item": "Patate douce",
+     "toi": 75,
+     "vous": 120,
+     "fils": 80,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
+     "item": "Panais",
+     "toi": 100,
+     "vous": 150,
+     "fils": 100,
      "plat": 0,
      "unit": "g"
     },
     {
      "item": "Carottes",
-     "toi": 120,
-     "vous": 60,
-     "fils": 40,
+     "toi": 80,
+     "vous": 0,
+     "fils": 0,
      "plat": 0,
      "unit": "g"
     },
     {
-     "item": "Concombre",
-     "toi": 60,
-     "vous": 60,
-     "fils": 40,
+     "item": "Parmesan",
+     "toi": 15,
+     "vous": 15,
+     "fils": 10,
      "plat": 0,
      "unit": "g"
     },
     {
-     "item": "Tomates",
-     "toi": 60,
-     "vous": 60,
-     "fils": 40,
-     "plat": 0,
-     "unit": "g"
+     "item": "Persil plat",
+     "toi": 0,
+     "vous": 0,
+     "fils": 0,
+     "plat": 2,
+     "unit": "c. à soupe"
+    },
+    {
+     "item": "Oignons verts (vert seulement)",
+     "toi": 0,
+     "vous": 0,
+     "fils": 0,
+     "plat": 2,
+     "unit": "c. à soupe"
     }
    ]
   },
@@ -1554,12 +1636,12 @@
    "day": "Jeudi",
    "moment": "Soir",
    "title": "Couscous veggie : semoule, carottes, courgettes et pois chiches",
-   "method": "Légumes : carottes et courgettes en gros morceaux, revenus dans l'huile d'olive à l'ail, puis 20 min à couvert avec ras el hanout, un peu d'eau et le bouillon (sans ail ni oignon si possible). Ajoute les pois chiches rincés les 5 dernières minutes. Semoule : même volume d'eau bouillante salée, 5 min à couvert, puis égrainée à la fourchette avec un filet d'huile d'olive. Citron, coriandre ou persil au moment de servir. Pour toi : 40 g de semoule, 45 g de pois chiches, 65 g de courgette, et 80 g du rôti de porc qui sort du four.",
+   "method": "Légumes : carottes et courgettes en gros morceaux, revenus dans l'huile d'olive à l'ail, puis 20 min à couvert avec ras el hanout, un peu d'eau et le bouillon (sans ail ni oignon si possible). Ajoute les pois chiches rincés les 5 dernières minutes. Semoule : même volume d'eau bouillante salée, 5 min à couvert, puis égrainée à la fourchette avec un filet d'huile d'olive. Citron et persil au moment de servir. Pour toi : 40 g de semoule, 45 g de pois chiches, 65 g de courgette, et 80 g du rôti de porc qui sort du four.",
    "steps": [
     "Légumes : carottes et courgettes en gros morceaux, revenus dans l'huile d'olive à l'ail, puis 20 min à couvert avec ras el hanout, un peu d'eau et le bouillon (sans ail ni oignon si possible).",
     "Ajoute les pois chiches rincés les 5 dernières minutes.",
     "Semoule : même volume d'eau bouillante salée, 5 min à couvert, puis égrainée à la fourchette avec un filet d'huile d'olive.",
-    "Citron, coriandre ou persil au moment de servir.",
+    "Citron et persil au moment de servir.",
     "Pour toi : 40 g de semoule, 45 g de pois chiches, 65 g de courgette, et 80 g du rôti de porc qui sort du four."
    ],
    "chef": "Grégoire",
@@ -1619,6 +1701,14 @@
      "fils": 0,
      "plat": 0,
      "unit": "g"
+    },
+    {
+     "item": "Persil plat",
+     "toi": 0,
+     "vous": 0,
+     "fils": 0,
+     "plat": 3,
+     "unit": "c. à soupe"
     }
    ]
   },
@@ -1656,8 +1746,8 @@
     {
      "item": "Pommes de terre",
      "toi": 150,
-     "vous": 250,
-     "fils": 150,
+     "vous": 220,
+     "fils": 130,
      "plat": 0,
      "unit": "g"
     },
@@ -1672,8 +1762,8 @@
     {
      "item": "Haricots verts",
      "toi": 75,
-     "vous": 100,
-     "fils": 60,
+     "vous": 180,
+     "fils": 120,
      "plat": 0,
      "unit": "g"
     }
@@ -1684,13 +1774,13 @@
    "courseLabel": "Jeudi",
    "day": "Vendredi",
    "moment": "Soir",
-   "title": "Kebab à la grecque : rôti de porc, tomates, concombre, oignon rouge, sauce yaourt",
-   "method": "Rôti tranché finement, doré 2 min à la poêle avec paprika, origan et cumin. Sauce : yaourt grec, concombre râpé et pressé, citron, menthe ou aneth, huile d'olive, sel. Pains tiédis, garnis de viande, tomates, concombre, oignon rouge, salade et sauce. Pour toi : un petit pain, sans oignon ni salade, avec des carottes rôties à côté.",
+   "title": "Kebab à la grecque : rôti de porc, tomates, concombre, vert d'oignon, sauce yaourt",
+   "method": "Rôti tranché finement, doré 2 min à la poêle avec paprika, origan et cumin. Sauce : yaourt grec, concombre râpé et pressé, citron, aneth, huile d'olive, sel. Pains tiédis, garnis de viande, tomates, concombre, vert d'oignon et persil ciselés, salade et sauce. Pour toi : un petit pain, sans salade, avec des carottes rôties à côté.",
    "steps": [
     "Rôti tranché finement, doré 2 min à la poêle avec paprika, origan et cumin.",
-    "Sauce : yaourt grec, concombre râpé et pressé, citron, menthe ou aneth, huile d'olive, sel.",
-    "Pains tiédis, garnis de viande, tomates, concombre, oignon rouge, salade et sauce.",
-    "Pour toi : un petit pain, sans oignon ni salade, avec des carottes rôties à côté."
+    "Sauce : yaourt grec, concombre râpé et pressé, citron, aneth, huile d'olive, sel.",
+    "Pains tiédis, garnis de viande, tomates, concombre, vert d'oignon et persil ciselés, salade et sauce.",
+    "Pour toi : un petit pain, sans salade, avec des carottes rôties à côté."
    ],
    "chef": "Grégoire",
    "items": [
@@ -1727,12 +1817,20 @@
      "unit": "g"
     },
     {
-     "item": "Oignon rouge",
+     "item": "Oignons verts (vert seulement)",
      "toi": 0,
-     "vous": 1,
+     "vous": 0,
      "fils": 0,
-     "plat": 0,
-     "unit": "pièce"
+     "plat": 2,
+     "unit": "c. à soupe"
+    },
+    {
+     "item": "Aneth",
+     "toi": 0,
+     "vous": 0,
+     "fils": 0,
+     "plat": 2,
+     "unit": "c. à soupe"
     },
     {
      "item": "Laitue",
@@ -1773,11 +1871,11 @@
    "courseLabel": "Jeudi",
    "day": "Samedi",
    "moment": "Midi",
-   "title": "Rôti de porc (2/4), purée céleri-rave et pommes de terre, carottes rôties",
-   "method": "Purée faite jeudi : céleri-rave et pommes de terre écrasés avec un filet d'huile d'olive et de la muscade. Rôti et carottes réchauffés 10 min au four.",
+   "title": "Rôti de porc (2/4), purée céleri-rave et pommes de terre, carottes rôties et brocoli",
+   "method": "Purée faite jeudi : céleri-rave et pommes de terre écrasés avec un filet d'huile d'olive et de la muscade. Rôti et carottes réchauffés 10 min au four. Brocoli du jour : les têtes, 6 min à la vapeur.",
    "steps": [
     "Purée faite jeudi : céleri-rave et pommes de terre écrasés avec un filet d'huile d'olive et de la muscade.",
-    "Rôti et carottes réchauffés 10 min au four."
+    "Rôti et carottes réchauffés 10 min au four. Brocoli du jour : les têtes, 6 min à la vapeur."
    ],
    "chef": "Emeline",
    "items": [
@@ -1792,24 +1890,32 @@
     {
      "item": "Céleri-rave",
      "toi": 75,
-     "vous": 100,
-     "fils": 60,
+     "vous": 200,
+     "fils": 130,
      "plat": 0,
      "unit": "g"
     },
     {
      "item": "Pommes de terre",
      "toi": 150,
-     "vous": 200,
-     "fils": 120,
+     "vous": 160,
+     "fils": 90,
      "plat": 0,
      "unit": "g"
     },
     {
      "item": "Carottes",
      "toi": 100,
-     "vous": 80,
-     "fils": 60,
+     "vous": 60,
+     "fils": 40,
+     "plat": 0,
+     "unit": "g"
+    },
+    {
+     "item": "Brocoli",
+     "toi": 75,
+     "vous": 150,
+     "fils": 100,
      "plat": 0,
      "unit": "g"
     }
@@ -1839,26 +1945,34 @@
     {
      "item": "Patate douce",
      "toi": 75,
-     "vous": 120,
-     "fils": 80,
+     "vous": 100,
+     "fils": 60,
      "plat": 0,
      "unit": "g"
     },
     {
      "item": "Panais",
-     "toi": 80,
-     "vous": 80,
-     "fils": 50,
+     "toi": 100,
+     "vous": 150,
+     "fils": 100,
      "plat": 0,
      "unit": "g"
     },
     {
      "item": "Haricots verts",
      "toi": 75,
-     "vous": 100,
-     "fils": 60,
+     "vous": 180,
+     "fils": 120,
      "plat": 0,
      "unit": "g"
+    },
+    {
+     "item": "Persil plat",
+     "toi": 0,
+     "vous": 0,
+     "fils": 0,
+     "plat": 2,
+     "unit": "c. à soupe"
     }
    ]
   }
@@ -2742,7 +2856,7 @@
   {
    "label": "Fruits et légumes · la semaine",
    "covers": "Une seule liste, le jeudi",
-   "note": "Légumes rôtis (pommes de terre, carottes, patates douces, céleri-rave, panais) : préparés en batch dimanche et jeudi. Haricots verts et brocoli : cuits le jour même. Les repas de Grégoire (halloumi, steak, chili, couscous, kebab) sont inclus. Ils tiennent 5 à 6 jours au frigo ; si tu passes au marché mardi, prends-y ceux de mercredi et jeudi.",
+   "note": "Légumes rôtis (pommes de terre, carottes, patates douces, céleri-rave, panais) : préparés en batch dimanche et jeudi. Haricots verts et brocoli (deux têtes) : cuits le jour même. Herbes et vert d'oignon à la place de l'oignon. Les repas de Grégoire (halloumi, steak, chili, couscous, kebab) sont inclus. Ils tiennent 5 à 6 jours au frigo ; si tu passes au marché mardi, prends-y ceux de mercredi et jeudi.",
    "groups": [
     {
      "name": "Fruits et légumes",
@@ -2755,6 +2869,13 @@
        null
       ],
       [
+       "Aneth",
+       1,
+       "botte",
+       "Sandwich de mardi, sauce du kebab",
+       null
+      ],
+      [
        "Bananes",
        14,
        "pièce",
@@ -2763,23 +2884,23 @@
       ],
       [
        "Brocoli",
-       1,
+       2,
        "pièce",
        "Une tête par repas. Pas de brocoli ? Pak choi (4 min à la poêle) ou épinards frais, même poids",
-       "1 brocoli"
+       "2 brocolis"
       ],
       [
        "Carottes",
-       2280,
+       2000,
        "g",
-       "",
+       "Un sac de 2 kg",
        null
       ],
       [
        "Céleri-rave",
-       470,
-       "g",
-       "Un céleri-rave moyen : légumes rôtis de dimanche et purée de samedi",
+       1,
+       "pièce",
+       "Un céleri-rave entier : mercredi midi et la purée de samedi",
        null
       ],
       [
@@ -2812,9 +2933,9 @@
       ],
       [
        "Haricots verts",
-       540,
+       1000,
        "g",
-       "Pas d'haricots verts ? Même poids de carottes ou de panais",
+       "Dimanche, mercredi, vendredi et samedi. Pas d'haricots verts ? Même poids de carottes ou de panais",
        null
       ],
       [
@@ -2832,17 +2953,10 @@
        null
       ],
       [
-       "Oignon",
+       "Oignons verts (vert seulement)",
        1,
-       "pièce",
-       "Chili, retiré de l'huile après cuisson",
-       null
-      ],
-      [
-       "Oignon rouge",
-       1,
-       "pièce",
-       "Kebab de Grégoire et Gabriel",
+       "botte",
+       "À la place de l'oignon : seul le vert, le blanc fait gonfler",
        null
       ],
       [
@@ -2854,16 +2968,23 @@
       ],
       [
        "Panais",
-       210,
+       1000,
        "g",
-       "Rôtis jeudi pour samedi soir",
+       "1 kg : rôtis dimanche (dimanche midi, pâtes de jeudi) et jeudi (samedi soir)",
        null
       ],
       [
        "Patate douce",
-       1250,
+       1500,
        "g",
-       "",
+       "Rôties dimanche et jeudi, halloumi de lundi, pizza",
+       null
+      ],
+      [
+       "Persil plat",
+       1,
+       "botte",
+       "Sauces, pâtes de jeudi, chili, couscous, légumes rôtis",
        null
       ],
       [
@@ -2875,9 +2996,9 @@
       ],
       [
        "Pommes de terre",
-       2170,
+       2000,
        "g",
-       "",
+       "Un sac de 2 kg",
        null
       ],
       [
@@ -2990,8 +3111,8 @@
   },
   {
    "label": "Mardi · boucher",
-   "covers": "Bœuf, œufs et buns",
-   "note": "Le steak de mardi soir, les œufs et les buns du sandwich de mardi midi.",
+   "covers": "Bœuf, jambon, œufs et buns",
+   "note": "Le steak de mardi soir, le jambon des pâtes de jeudi midi, les œufs et les buns du sandwich de mardi midi.",
    "groups": [
     {
      "name": "Viande, poisson et frais",
@@ -3001,6 +3122,13 @@
        240,
        "g",
        "≈ 4 buns, sandwich de mardi midi",
+       null
+      ],
+      [
+       "Jambon blanc",
+       250,
+       "g",
+       "≈ 8 tranches, pâtes de jeudi midi",
        null
       ],
       [
@@ -3032,7 +3160,7 @@
   {
    "label": "Commande « Autres »",
    "covers": "Livrée le jeudi",
-   "note": "Placard à vérifier : huile d'olive, huile infusée à l'ail, citrons, herbes fraîches (persil, ciboulette, aneth, basilic, menthe), gingembre frais, curcuma, cumin, paprika fumé, origan, thym, laurier, muscade, poivre, moutarde, câpres, levure chimique, tisane menthe poivrée, sirop d'érable.",
+   "note": "Placard à vérifier : huile d'olive, huile infusée à l'ail, citrons, basilic, menthe, gingembre frais, curcuma, cumin, paprika fumé, origan, thym, laurier, muscade, poivre, moutarde, câpres, levure chimique, tisane menthe poivrée, sirop d'érable.",
    "groups": [
     {
      "name": "Autres",
@@ -3136,13 +3264,6 @@
        null
       ],
       [
-       "Maquereau en boîte, égoutté",
-       280,
-       "g",
-       "≈ 3 boîtes, pour le repas paresseux de jeudi midi",
-       null
-      ],
-      [
        "Maïs en conserve, égoutté",
        280,
        "g",
@@ -3158,9 +3279,16 @@
       ],
       [
        "Pain au levain",
-       950,
+       700,
        "g",
-       "Petit-déjeuner de la famille, ta tranche du matin et les tartines de jeudi. Levain de blé ou d'épeautre plutôt que seigle",
+       "Petit-déjeuner de la famille et ta tranche du matin. Levain de blé ou d'épeautre plutôt que seigle",
+       null
+      ],
+      [
+       "Parmesan",
+       40,
+       "g",
+       "Pâtes de jeudi midi",
        null
       ],
       [
@@ -3182,6 +3310,13 @@
        1,
        "pièce",
        "Un petit pot s'il n'en reste plus, 1 c. à café avec ½ banane",
+       null
+      ],
+      [
+       "Pâtes complètes",
+       220,
+       "g",
+       "Pâtes de jeudi midi",
        null
       ],
       [
@@ -3207,7 +3342,7 @@
       ],
       [
        "Yaourt grec",
-       2490,
+       2390,
        "g",
        "Grand pot : ton petit-déjeuner, ton en-cas et les recettes",
        null
@@ -3242,23 +3377,28 @@
        "items": [
         [
          "Pommes de terre",
-         "550 g",
-         "Pour dimanche midi, le sandwich de lundi, mercredi midi et tes carottes des soirs de Grégoire"
+         "500 g",
+         "Pour dimanche midi, le sandwich de lundi, mercredi midi, les pâtes de jeudi midi et tes carottes des soirs de Grégoire"
         ],
         [
          "Carottes",
-         "960 g",
-         "Pour dimanche midi, le sandwich de lundi, mercredi midi et tes carottes des soirs de Grégoire"
+         "940 g",
+         "Pour dimanche midi, le sandwich de lundi, mercredi midi, les pâtes de jeudi midi et tes carottes des soirs de Grégoire"
+        ],
+        [
+         "Panais",
+         "650 g",
+         "Pour dimanche midi, le sandwich de lundi, mercredi midi, les pâtes de jeudi midi et tes carottes des soirs de Grégoire"
         ],
         [
          "Céleri-rave",
-         "240 g",
-         "Pour dimanche midi, le sandwich de lundi, mercredi midi et tes carottes des soirs de Grégoire"
+         "320 g",
+         "Pour dimanche midi, le sandwich de lundi, mercredi midi, les pâtes de jeudi midi et tes carottes des soirs de Grégoire"
         ],
         [
          "Patate douce",
-         "240 g",
-         "Pour dimanche midi, le sandwich de lundi, mercredi midi et tes carottes des soirs de Grégoire"
+         "510 g",
+         "Pour dimanche midi, le sandwich de lundi, mercredi midi, les pâtes de jeudi midi et tes carottes des soirs de Grégoire"
         ]
        ]
       },
@@ -3273,6 +3413,11 @@
         [
          "Lun. soir · haricots verts",
          "80 g",
+         "8 min à la vapeur. Pas d'haricots verts ? Même poids de carottes ou de panais."
+        ],
+        [
+         "Mer. midi · haricots verts",
+         "180 g",
          "8 min à la vapeur. Pas d'haricots verts ? Même poids de carottes ou de panais."
         ]
        ]
@@ -3326,22 +3471,22 @@
        "items": [
         [
          "Pommes de terre",
-         "550 g",
+         "500 g",
          "Pour vendredi midi, tes carottes du kebab, samedi midi et samedi soir"
         ],
         [
          "Carottes",
-         "600 g",
+         "560 g",
          "Pour vendredi midi, tes carottes du kebab, samedi midi et samedi soir"
         ],
         [
          "Patate douce",
-         "280 g",
+         "240 g",
          "Pour vendredi midi, tes carottes du kebab, samedi midi et samedi soir"
         ],
         [
          "Panais",
-         "210 g",
+         "350 g",
          "Pour vendredi midi, tes carottes du kebab, samedi midi et samedi soir"
         ]
        ]
@@ -3351,12 +3496,12 @@
        "items": [
         [
          "Céleri-rave",
-         "240 g",
+         "400 g",
          "Écrasés avec un filet d'huile d'olive et de la muscade"
         ],
         [
          "Pommes de terre",
-         "470 g",
+         "400 g",
          "Écrasés avec un filet d'huile d'olive et de la muscade"
         ]
        ]
@@ -3366,12 +3511,17 @@
        "items": [
         [
          "Ven. midi · haricots verts",
-         "240 g",
+         "380 g",
          "8 min à la vapeur. Pas d'haricots verts ? Même poids de carottes ou de panais."
         ],
         [
+         "Sam. midi · brocoli",
+         "1 tête",
+         "Les têtes, 6 min à la vapeur. Pas de brocoli ? Pak choi (4 min à la poêle) ou épinards frais, même poids."
+        ],
+        [
          "Sam. soir · haricots verts",
-         "240 g",
+         "380 g",
          "8 min à la vapeur. Pas d'haricots verts ? Même poids de carottes ou de panais."
         ]
        ]
